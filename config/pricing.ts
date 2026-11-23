@@ -8,6 +8,7 @@
  *
  * askForPriceAll: true shows "Ask for price" (WhatsApp) instead of a price on every product
  * and turns off add to cart. Set it to false and run npm run import:catalog to show prices again.
+ * Rows in data/prices.override.csv still win: those offer/variant ids show their override price.
  */
 export const pricing = {
   askForPriceAll: true,

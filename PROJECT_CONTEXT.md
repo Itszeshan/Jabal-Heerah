@@ -1,6 +1,6 @@
 # Project Context — Jabal Al Heerah Auto Paints
 
-Last updated: 2026-11-18
+Last updated: 2026-11-22
 
 ## What it is
 
@@ -108,6 +108,34 @@ Intro: Sharjah paint correction, colour matching, refinishing, detailing supplie
 
 ## Work log
 
+- 2026-11-23: **Deployed** all pending catalog/UI work via Netlify upload. Deploy `6b03a7d2845585ac69607d8a` live on https://jabalheerah.ae. Verified 200: home, brands, Alva G.P. Thinner, EasiCoat EC-800, Zeal clear, First NC thinner, Wellcoat 2K thinner; old Alva blue thinner URL 308 → G.P. Thinner.
+- 2026-11-22: Owner: rename supplier Alva Thinner Blue 1USG (`695`) + Drum (`697`) → **Alva G.P. Thinner** (1 US Gallon AED 40 / Drum 18 L AED 160). Hid offers, extras product `alva-gp-thinner`, redirects from old slugs. Not deployed.
+- 2026-11-22: Owner: 5 Alva products — Thinner LV-103 1 gal AED 60; Slow Thinner 3 L AED 40; N.C. Primer Surfacer Grey 1 L / 3.5 L AED 30 / 75; N.C. Putty Grey 1 L / 3.5 L AED 30 / 75; 2K Clear + Hardener AED 40. Photos → `alva-*.webp`. Alva brand count 5 (+ any prior). Visible ~875. Not deployed.
+- 2026-11-22: Owner: 5 more EasiCoat products — E-1 Standard Thinner 1 L / 1 gal AED 40 / 75; EC-5340 Plastic Primer 1 L AED 50; EC-5352 Epoxy Primer + hardener 1 L AED 70; EC-40 1K Primer Filler White 1 L AED 40; EC-5441 2K Fast Primer Filler + hardener 1 L AED 65. Photos → `easicoat-e1-*`, `easicoat-ec5340-*`, `easicoat-ec5352-*`, `easicoat-ec40-*`, `easicoat-ec5441-*`. EasiCoat brand count 6. Visible 870. Not deployed.
+- 2026-11-22: Owner: EasiCoat EC-800 Clear Coat (1 L) + EC-801 Fast Hardener (0.5 L) kit AED 70, clear-coats. Photos → `easicoat-ec800-clear-hardener{,-2,-3}.webp`. EasiCoat brand count 1. Visible 865. Not deployed.
+- 2026-11-22: Owner: EasiCoat brand logo added (official Yatu EasiCoat wordmark from easicoat.ru SVG; Russian tagline removed). `public/brands/easicoat.webp`, `brand-logos.csv` dark card (white logo). Not deployed.
+- 2026-11-22: Owner: Zeal 2K Acrylic Slow Thinner SH-105 (1 gallon) AED 50, thinners. Photo → `zeal-2k-acrylic-slow-thinner.webp`. Zeal brand count 2. Visible 864. Not deployed.
+- 2026-11-22: Owner: Zeal 2K Clear Coat & Hardener (ZS 200 + ZS 300 Standard) AED 50, clear-coats, brand Zeal Paints. Photos front + back → `zeal-2k-clear-hardener{,-2}.webp`. Zeal brand count 1. Visible 863. Not deployed.
+- 2026-11-22: Owner: Zeal logo was wrong (lubricants). Replaced with Zeal Paints logo (`Zeal-Logo-HD_page-0001.jpg` from zealpaints.com / Wayback — same Shaji group; shajipaints.com has no Zeal mark). `public/brands/zeal.webp`, brand display name `Zeal Paints`. Not deployed.
+- 2026-11-22: Owner: 8 First Paint products with photos + prices — NC Thinner 1 gal AED 40; Acrylic Slow / Extra Slow Thinner 1 gal AED 45 each; NC Putty 1 L / 3.5 L AED 30 / 70; NC Primer 1 L / 3.5 L AED 30 / 70; Plastic Primer 0.5 L / 1 L AED 25 / 45; 1K Primer 1 L AED 30; 2K Primer with hardener AED 50. Photos → `public/products/first-*.webp`. First brand now 9 products (incl. lacquer thinner). Visible 862. Not deployed.
+- 2026-11-22: Owner: Wellcoat logo from wellcoatpaints.com (`wellcoat_logo_hor_rgb.png` → `public/brands/wellcoat.webp`, `brand-logos.csv` light). Brand page now shows logo. Not deployed.
+- 2026-11-22: Owner: new brand Wellcoat (`brands-extra.csv`) + Wellcoat 2K Thinner AED 50 (`thinners`). Photo of Blazer Auto Refinish tin → `public/products/wellcoat-2k-thinner.webp`. Brand count 1. Not deployed.
+- 2026-11-22: Owner: First Lacquer Thinner AED 25 on First brand (`thinners`). Photo → `public/products/first-lacquer-thinner.webp`. First brand count 1. Not deployed.
+- 2026-11-22: Owner: Dixie 2K Filler AED 55 (`primers`) and Dixie Polyester Putty with sizes 2 KG AED 35 / 3.5 KG AED 50 (`body-fillers`). Photos → `dixie-2k-filler.webp`, `dixie-polyester-putty.webp`. Dixie brand now 4 products. Not deployed.
+- 2026-11-22: Owner: Dixie Fiber Putty 833 (1 kg) at AED 35, brand dixie, category body-fillers. Photos → `public/products/dixie-fiber-putty-833{,-2}.webp`. Dixie brand now 2 products. Not deployed.
+- 2026-11-22: Owner: Dixie brand logo (red banner wordmark from the can design → `public/brands/dixie.webp`, `brand-logos.csv`) and product "Dixie 555 Clear Coat & Hardener" (0.9 L clear + 0.45 L hardener) at AED 50 in clear-coats / brand dixie. Photos → `public/products/dixie-555-clear-coat-hardener{,-2,-3}.webp`. Extra product + price override. Import: Dixie count 1 with logo. Not deployed.
+- 2026-11-22: Owner: add Shaji Skorpion Bedliner Black 3.8L kit
+ (4×711 ml + 1 L hardener) to category `other`, brand `shaji`, price AED 399, featured as best deal. Photos from owner → `public/products/shaji-skorpion-bedliner-black-3-8l{,-2,-3}.webp`. Added via `products-extra.json`, `prices.override.csv`, `featured.csv`, `brands-extra.csv`. Home carousel now shows featured priced products as "Best deal" / "أفضل عرض" highlight slides (`page.tsx`, messages). Not deployed.
+- 2026-11-20: Owner: 3M Blue Tape 2 Inch 2090-2 (`512`) AED 35; Buffing Pad Double Face 05704 (`221`) AED 63 in `data/prices.override.csv`. Re-import verified. Not deployed.
+
+- 2026-11-20: Owner: where a product already has a price, hide "Ask for availability" (keep it only for price-on-request products; still show "In stock" when flagged). Updated `product-card.tsx`, `shop-browser.tsx`, `buy-box.tsx`. Not deployed.
+- 2026-11-20: Owner: hide "3M 2090-72A Scotch 2090 Painters Tape: 2.83 X 60 Yd, Blue" (offer `910`) via `data/hidden.csv`. Visible products 847. Not deployed.
+- 2026-11-20: Owner: more 3M prices in `data/prices.override.csv` — 50486 cloth `739` 65, double-side 06382 `506` 50 / 06383 `507` 65, booth coating 06839 `725` 290 (list also had 20 for same name; only one product exists, used 290), yellow cloth 50400 `212` 35, Cubitron P220 `100` 4, vapour cartridge 6001 `536` 65, fineline 6520 `508` 40, blue tape 2090-2A `510` 20. Re-import verified. Not deployed.
+- 2026-11-20: Owner: 3M "255P Hookit LD861A(100) P360 50452" (offer `99`) price AED 3 per piece in `data/prices.override.csv`. Re-import verified. Not deployed.
+- 2026-11-20: Owner: Asmaco tape prices — 1" (offer `530`) AED 5; both 1.5" (`531`, `532`) AED 6 in `data/prices.override.csv`. Re-import verified. Not deployed.
+- 2026-11-20: Owner: Asmaco spray paint prices — all Asmaco spray paints AED 5, except Chrome Silver 22 and Gold 17 at AED 8. Set in `data/prices.override.csv`. Importer now lets override prices win over `askForPriceAll` (other products stay "Ask for price"). Re-import verified. Not deployed.
+- 2026-11-20: Owner: Asmaco product photos from the net + 3 new spray paints. Downloaded real Asmaco cans (Goldex UAE / Anchor Allied) into `public/products/asmaco-*.webp` and set them on: tape 1" (`asmaco-masking-tape-24mm-30yrd-1-inch`), Black 02, Matt Black 20, Dark Blue 08 (only Light Blue can photo found), Chrome Silver 22, White 01. Added via `data/products-extra.json`: Yellow, Green (dark green can), Dark Gold (New Gold can) — all `spray-paints`, price on request. Import → 848 visible, Asmaco 14, spray-paints 17. Not deployed.
+- 2026-11-20: Owner: remove five 3M tapes from the shop. Offer ids `509` (6522 Fineline 12MM), `511`+`513` (Blue Tape 3434B 1"/2"), `518` (6523 19MM), `516` (6301 1/4), `515` (06303 1/2) added to `data/hidden.csv`; `npm run import:catalog` → 845 visible products, 3M brand count 93 (was 98). Not deployed.
 - 2026-11-18: Owner: keep the **live Jetour look**, only fix wavy alignment (side-angle experiment dropped). Restored `jetour-t2-base-3.jpg` pipeline at **971x660**, `SIDE_DROP = 0` (no body shear), hero contacts/reflections for the unsheared car. Saved and pushed to GitHub as `183ff80` (Zeal brand included). **Not deployed** — owner will say when to go live.
 - 2026-11-18: Owner: show more of the Jetour's **side angle** (front can be less). (dropped; owner preferred the live angle). New source `jetour-t2-side-angle-2.jpg` (assets); cut-out **1079x575**. Glass/roof/exclude SVGs re-measured. No side shear. Hero `aspect-[1079/575]`, contact points far 11.4%/92.5%, near 47%/99.8%, rear 90.1%/84%. Default still light grey, black roof. Not deployed.
 - 2026-11-18: Owner: keep the **Jetour T2** (not Patrol) and remove the wavy look. Cause was `SIDE_DROP` side-shear in `scripts/car-colours.ts` that bent the body. Fix: `SIDE_DROP = 0`, skip `lowerSide` when zero, outputs back to **971x660**. Hero contact points/reflections restored for the unsheared cut-out (`aspect-[971/660]`). Default colour again `lightGrey`. Zeal brand from the same session stays. Not deployed.

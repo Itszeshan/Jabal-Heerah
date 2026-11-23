@@ -412,16 +412,27 @@ function main() {
       const variants: Variant[] = chunk.map((row) => {
         seenOffers.add(String(row.offerId));
         const label = row.sizeLabel || "One";
-        if (pricing.askForPriceAll || requestIds.has(String(row.offerId))) {
-          return { id: String(row.offerId), label: { en: label, ar: label }, price: 0, priceOnRequest: true, sku: row.sku, inStock: stockIds.has(String(row.offerId)) };
+        const offerKey = String(row.offerId);
+        const forced = overrides.get(offerKey);
+        if (forced != null && Number.isFinite(forced)) {
+          return {
+            id: offerKey,
+            label: { en: label, ar: label },
+            price: roundPrice(forced),
+            sku: row.sku,
+            inStock: stockIds.has(offerKey),
+          };
+        }
+        if (pricing.askForPriceAll || requestIds.has(offerKey)) {
+          return { id: offerKey, label: { en: label, ar: label }, price: 0, priceOnRequest: true, sku: row.sku, inStock: stockIds.has(offerKey) };
         }
         return {
-          id: String(row.offerId),
+          id: offerKey,
           label: { en: label, ar: label },
           price: row.price,
           ...(row.compareAt != null ? { compareAtPrice: row.compareAt } : {}),
           sku: row.sku,
-          inStock: stockIds.has(String(row.offerId)),
+          inStock: stockIds.has(offerKey),
         };
       });
       const hidden = chunk.every((row) => hiddenIds.has(String(row.offerId)));
@@ -466,11 +477,18 @@ function main() {
       skipped.push(`${extra.id} ${extra.name.en} (id or slug already used)`);
       continue;
     }
-    const variants = extra.variants.map((variant) => ({
-      ...variant,
-      inStock: variant.inStock || stockIds.has(variant.id),
-      ...(pricing.askForPriceAll || variant.priceOnRequest || requestIds.has(variant.id) ? { price: 0, priceOnRequest: true } : {}),
-    }));
+    const variants = extra.variants.map((variant) => {
+      const forced = overrides.get(variant.id);
+      if (forced != null && Number.isFinite(forced)) {
+        const { priceOnRequest: _drop, ...rest } = variant;
+        return { ...rest, price: roundPrice(forced), inStock: variant.inStock || stockIds.has(variant.id) };
+      }
+      return {
+        ...variant,
+        inStock: variant.inStock || stockIds.has(variant.id),
+        ...(pricing.askForPriceAll || variant.priceOnRequest || requestIds.has(variant.id) ? { price: 0, priceOnRequest: true } : {}),
+      };
+    });
     products.push({
       ...extra,
       variants,

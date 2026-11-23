@@ -16,6 +16,16 @@ const nextConfig: NextConfig = {
         destination: "/:locale/product/kapci-polyester-putty-350-1-85kg",
         permanent: true,
       },
+      {
+        source: "/:locale(en|ar)/product/alva-thinner-blue-1usg",
+        destination: "/:locale/product/alva-gp-thinner",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ar)/product/alva-thinner-blue-drum",
+        destination: "/:locale/product/alva-gp-thinner",
+        permanent: true,
+      },
     ];
   },
 };

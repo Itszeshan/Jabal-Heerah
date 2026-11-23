@@ -74,7 +74,9 @@
     "carouselTitle": "Offers and highlights",
     "offersLabel": "Offers",
     "saleLabel": "Sale",
-    "highlightLabel": "Highlight",
+    "highlightLabel": "Best deal",
+    "bestDealCta": "View deal",
+
     "offersTitle": "Ask what is on offer",
     "offersBody": "The counter confirms this week's reductions. The price on the product is the WhatsApp price.",
     "accidentLabel": "Offer",

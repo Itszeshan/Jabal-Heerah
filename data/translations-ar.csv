@@ -5,15 +5,12 @@ jah-739,3 M 50486 Perfect-It III Anti Hologram Polishing Cloth,
 jah-506,3M 06382 Double Side Tape,
 jah-507,3M 06383 Double Side Tape,
 jah-725,3M 06839 Booth Coating - 1 Gallon,
-jah-910,"3M 2090-72A Scotch 2090 Painters Tape: 2.83 X 60 Yd, Blue",
 jah-212,3M 50400 Polishing Cloth Yellow,
 jah-100,3M 51312 Cubitron Purple+ P220 150MM,
 jah-536,3M 6001 Organic Vapour Cartridge,
 jah-508,3M 6520 Fineline Tape 3MM*55M,
-jah-509,3M 6522 Fineline Tape 12MM*55M,
 jah-510,3M Blue Tape 1 Inch 2090-2A,
 jah-512,3M Blue Tape 2 Inch 2090-2,
-jah-511,3M Blue Tape 3434B,
 jah-221,3M Buffing Pad Double Face 05704,
 jah-244,3M Car Wash Soap,
 jah-1157,3M Cleaner Clay,
@@ -27,10 +24,7 @@ jah-1150,3M Fast Cut Plus Extreme,
 jah-537,3M FFP2 Particulate Respirator 8822,
 jah-538,3M Filter Retainer 501,
 jah-344,3M Fine Compound Polish,
-jah-515,3M Fine Line Tape 06303 218GRN 1/2 60Y,
-jah-516,3M Fine Line Tape 6301 218GRN 1/4 60Y,
 jah-517,3M Fine Line Tape 6521 6MM*55M,
-jah-518,3M Fine Line Tape 6523 19MM/55MM,
 jah-1154,3M Glass Cleaner Aerosol,
 jah-488,3M Glass Sillicin 08690,
 jah-102,3M Hookit 50443 P80 150MM,
@@ -98,8 +92,12 @@ jah-245,3M Tire Restorer,
 jah-522,3M Trim Masking Tape 6349,
 jah-1153,3M Wheel And Tire Cleaner,
 jah-999,Air Purifier,
-jah-695,Alva Thinner Blue 1USG,
-jah-697,Alva Thinner Blue Drum,
+jah-alva-2k-clear-hardener,Alva 2K Clear Coat & Hardener,ألفا 2K كلير كوت وهاردنر
+jah-alva-gp-thinner,Alva G.P. Thinner,ألفا جي بي ثنر
+jah-alva-nc-primer-grey,Alva N.C. Primer Surfacer Grey,ألفا إن سي برايمر سيرفيسر رمادي
+jah-alva-nc-putty-grey,Alva N.C. Putty Grey,ألفا إن سي بوتي رمادي
+jah-alva-slow-thinner,Alva Slow Thinner,ألفا سلو ثنر
+jah-alva-thinner-lv-103,Alva Thinner LV-103,ألفا ثنر LV-103
 jah-997,Armor All 3 In 1 Leather Care,
 jah-1138,Armor All Air Freshening Protectant,
 jah-249,Armor All Carpet & Seat Foaming Cleaner 500 ML,
@@ -120,11 +118,14 @@ jah-532,Asmaco Masking Tape 36MM*30 Yrds 1.5 Inch,
 jah-474,Asmaco Spray Paint Black 02,
 jah-475,Asmaco Spray Paint Chrome Silver 22,
 jah-476,Asmaco Spray Paint Dark Blue 08,
+jah-asmaco-spray-dark-gold,Asmaco Spray Paint Dark Gold,بخاخ طلاء أسمكو ذهبي داكن
 jah-477,Asmaco Spray Paint Gold 17,
+jah-asmaco-spray-green,Asmaco Spray Paint Green,بخاخ طلاء أسمكو أخضر
 jah-478,Asmaco Spray Paint Matt Black 20,
 jah-479,Asmaco Spray Paint Red 04,
 jah-473,Asmaco Spray Paint Silver 03,
 jah-480,Asmaco Spray Paint White 01,
+jah-asmaco-spray-yellow,Asmaco Spray Paint Yellow,بخاخ طلاء أسمكو أصفر
 jah-765,"Black And White Air Foam Gun, 20",
 jah-228,Car Shine Wool Pad,
 jah-1378,Ceramic Coating Applicator,
@@ -167,8 +168,18 @@ jah-553,Devilbiss Spray Gun Primer 1.8MM GPR10,
 jah-554,Devilbiss Sripro Lite Gun TE5 0.8MM,
 jah-38,Devilbiss SRIPROL-HV5-10 Gun Kit,
 jah-67,Dewalt DWP849X-IN 7/9 Inch Electronic Sander And Polisher,
+jah-dixie-2k-filler,Dixie 2K Filler,ديكسي 2K فيلر
+jah-dixie-555-clear-hardener,Dixie 555 Clear Coat & Hardener,ديكسي 555 كلير كوت وهاردنر
+jah-dixie-fiber-putty-833,Dixie Fiber Putty 833,ديكسي فايبر بوتي 833
+jah-dixie-polyester-putty,Dixie Polyester Putty,ديكسي بوليستر بوتي
 jah-1345,Drying 1000 Crazy 1000GSM,
 jah-1346,Duo Twisted Drying Towel 1200GSM,
+jah-easicoat-e1-standard-thinner,EasiCoat E-1 Standard Thinner,إيزي كوت E-1 ستاندرد ثنر
+jah-easicoat-ec40-1k-primer,EasiCoat EC-40 1K Primer Filler White,إيزي كوت EC-40 برايمر فيلر 1K أبيض
+jah-easicoat-ec5340-plastic-primer,EasiCoat EC-5340 Plastic Primer,إيزي كوت EC-5340 بلاستيك برايمر
+jah-easicoat-ec5352-epoxy-primer,EasiCoat EC-5352 Epoxy Primer with Hardener,إيزي كوت EC-5352 إيبوكسي برايمر مع هاردنر
+jah-easicoat-ec5441-2k-primer,EasiCoat EC-5441 2K Fast Primer Filler with Hardener,إيزي كوت EC-5441 برايمر فيلر 2K فاست مع هاردنر
+jah-easicoat-ec800-clear-hardener,EasiCoat EC-800 Clear Coat & EC-801 Fast Hardener,إيزي كوت EC-800 كلير كوت و EC-801 فاست هاردنر
 jah-349,Farecla G10 Finishing Compound 1LTR,
 jah-350,Farecla G3 Fine Finishing Compound 1KG,
 jah-351,Farecla G3 Flexi Cut Compound 1KG,
@@ -176,6 +187,15 @@ jah-352,Farecla G3 Premium Abrasive Compound 1KG,
 jah-353,Farecla G3 Regular Grade Paste Compound,
 jah-355,Farecla G3 Wax Premium Liquid Protection 1LTR,
 jah-356,Farecla Universal Rubbing Compound 1KG,
+jah-first-1k-primer,First 1K Primer,فيرست 1K برايمر
+jah-first-2k-primer,First 2K Primer with Hardener,فيرست 2K برايمر مع هاردنر
+jah-first-acrylic-extra-slow-thinner,First Acrylic Extra Slow Thinner,فيرست أكريليك إكسترا سلو ثنر
+jah-first-acrylic-slow-thinner,First Acrylic Slow Thinner,فيرست أكريليك سلو ثنر
+jah-first-lacquer-thinner,First Lacquer Thinner,فيرست ثنر لاكر
+jah-first-nc-primer,First NC Primer,فيرست إن سي برايمر
+jah-first-nc-putty,First NC Putty,فيرست إن سي بوتي
+jah-first-nc-thinner,First NC Thinner,فيرست إن سي ثنر
+jah-first-plastic-primer,First Plastic Primer,فيرست بلاستيك برايمر
 jah-1336,Foam Interface Pad,
 jah-1331,Foam Pads Holder 3 Inch,
 jah-1372,Foam Waxing Applicator,
@@ -600,6 +620,7 @@ jah-1266,RUPES Wheel Fast Cleaner 5L,
 jah-1304,RUPES Wool Polishing Pad For Rotary 230MM,
 jah-738,Safety Pro 3 Ply Face Mask 50PCS,
 jah-909,Scotch Blue™ Original Multi-Surface Painter's Tape 2090,
+jah-shaji-skorpion-bedliner-black,Shaji Skorpion Bedliner Black 3.8L,شاجي سكوربيون بدلاينر أسود 3.8 لتر
 jah-495,Sikaflex Fix 529AT Ochre 290ML,
 jah-496,Sikaflex Fix Black 300ML,
 jah-497,Sikaflex Fix White 300ML,
@@ -806,6 +827,7 @@ jah-1165,Vixon Masking Tape,
 jah-744,Vixon Polishing Pad Yellow,
 jah-743,Vixon Tack Cloth 10 PCS,
 jah-1377,Wax And Sealant Applicator,
+jah-wellcoat-2k-thinner,Wellcoat 2K Thinner,ويلكوت 2K ثنر
 jah-1344,Wunder Drying Crazy 400GSM,
 jah-1175,Wurth Active Glass Cleaner 500 ML,
 jah-499,Wurth Bond Seal Kd Silicon Beige 310ML,
@@ -849,3 +871,5 @@ jah-823,X-Pro 99 Shines Protectant Strawberry Scent,
 jah-827,X-Pro 99 Tire Form & Cleaner,
 jah-818,X-Pro Headlight Restoration Polish,
 jah-814,X99 Pro - Carnauba Spray Cleaner Wax,
+jah-zeal-2k-acrylic-slow-thinner,Zeal 2K Acrylic Slow Thinner SH-105,زيل 2K أكريليك سلو ثنر SH-105
+jah-zeal-2k-clear-hardener,Zeal 2K Clear Coat & Hardener,زيل 2K كلير كوت وهاردنر

@@ -382,5 +382,1349 @@
     ],
     "example": false,
     "createdAt": "2026-10-30"
+  },
+  {
+    "id": "jah-asmaco-spray-yellow",
+    "slug": "asmaco-spray-paint-yellow",
+    "name": {
+      "en": "Asmaco Spray Paint Yellow",
+      "ar": "بخاخ طلاء أسمكو أصفر"
+    },
+    "brand": "asmaco",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Asmaco all-purpose acrylic spray paint, yellow. For interior and exterior use on metal, wood and plastic. For price, contact us on WhatsApp.",
+      "ar": "بخاخ طلاء أكريليك متعدد الاستخدامات من أسمكو، أصفر. للاستخدام الداخلي والخارجي على المعدن والخشب والبلاستيك. للسعر تواصل معنا على واتساب."
+    },
+    "images": [
+      "/products/asmaco-spray-paint-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "asmaco-spray-yellow",
+        "label": {
+          "en": "One",
+          "ar": "واحد"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-ASMACO-SPRAY-YELLOW",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "asmaco",
+      "spray-paints",
+      "yellow"
+    ],
+    "example": false,
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "jah-asmaco-spray-green",
+    "slug": "asmaco-spray-paint-green",
+    "name": {
+      "en": "Asmaco Spray Paint Green",
+      "ar": "بخاخ طلاء أسمكو أخضر"
+    },
+    "brand": "asmaco",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Asmaco all-purpose acrylic spray paint, dark green. For interior and exterior use on metal, wood and plastic. For price, contact us on WhatsApp.",
+      "ar": "بخاخ طلاء أكريليك متعدد الاستخدامات من أسمكو، أخضر داكن. للاستخدام الداخلي والخارجي على المعدن والخشب والبلاستيك. للسعر تواصل معنا على واتساب."
+    },
+    "images": [
+      "/products/asmaco-spray-paint-green.webp"
+    ],
+    "variants": [
+      {
+        "id": "asmaco-spray-green",
+        "label": {
+          "en": "One",
+          "ar": "واحد"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-ASMACO-SPRAY-GREEN",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "asmaco",
+      "spray-paints",
+      "green"
+    ],
+    "example": false,
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "jah-asmaco-spray-dark-gold",
+    "slug": "asmaco-spray-paint-dark-gold",
+    "name": {
+      "en": "Asmaco Spray Paint Dark Gold",
+      "ar": "بخاخ طلاء أسمكو ذهبي داكن"
+    },
+    "brand": "asmaco",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Asmaco all-purpose acrylic spray paint, dark gold (new gold). For interior and exterior use on metal, wood and plastic. For price, contact us on WhatsApp.",
+      "ar": "بخاخ طلاء أكريليك متعدد الاستخدامات من أسمكو، ذهبي داكن. للاستخدام الداخلي والخارجي على المعدن والخشب والبلاستيك. للسعر تواصل معنا على واتساب."
+    },
+    "images": [
+      "/products/asmaco-spray-paint-dark-gold.webp"
+    ],
+    "variants": [
+      {
+        "id": "asmaco-spray-dark-gold",
+        "label": {
+          "en": "One",
+          "ar": "واحد"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-ASMACO-SPRAY-DARK-GOLD",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "asmaco",
+      "spray-paints",
+      "dark-gold",
+      "gold"
+    ],
+    "example": false,
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "jah-shaji-skorpion-bedliner-black",
+    "slug": "shaji-skorpion-bedliner-black-3-8l",
+    "name": {
+      "en": "Shaji Skorpion Bedliner Black 3.8L",
+      "ar": "شاجي سكوربيون بدلاينر أسود 3.8 لتر"
+    },
+    "brand": "shaji",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Shaji Skorpion ultra-durable protective bedliner coating, black. Kit includes 4 x 711 ml bedliner and 1 L hardener (3.8 litres total). Best deal at the counter.",
+      "ar": "طلاء حماية بدلاينر شاجي سكوربيون فائق التحمل، أسود. الطقم يشمل 4 عبوات 711 مل بدلاينر و1 لتر هاردنر (المجموع 3.8 لتر). أفضل عرض على الكاونتر."
+    },
+    "images": [
+      "/products/shaji-skorpion-bedliner-black-3-8l.webp",
+      "/products/shaji-skorpion-bedliner-black-3-8l-2.webp",
+      "/products/shaji-skorpion-bedliner-black-3-8l-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "shaji-skorpion-bedliner-black",
+        "label": {
+          "en": "3.8 L kit",
+          "ar": "طقم 3.8 لتر"
+        },
+        "price": 399,
+        "sku": "JAH-SHAJI-SKORPION-BEDLINER-BLACK-3.8L",
+        "inStock": false
+      }
+    ],
+    "featured": true,
+    "tags": [
+      "shaji",
+      "skorpion",
+      "bedliner",
+      "other",
+      "best-deal"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-dixie-555-clear-hardener",
+    "slug": "dixie-555-clear-coat-hardener",
+    "name": {
+      "en": "Dixie 555 Clear Coat & Hardener",
+      "ar": "ديكسي 555 كلير كوت وهاردنر"
+    },
+    "brand": "dixie",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Dixie 555 acrylic 2K clear coat kit for a durable gloss finish. Includes Clear Coat C 555 (0.9 L) and Hardener H 555 Standard (0.45 L). Mix ratio on the can: 100 : 50 : 30 with acrylic 2K thinner.",
+      "ar": "طقم كلير كوت أكريليك 2K ديكسي 555 لطلاء لامع ومتين. يشمل كلير كوت C 555 (0.9 لتر) وهاردنر H 555 ستاندرد (0.45 لتر). نسبة الخلط على العبوة: 100 : 50 : 30 مع تِنر أكريليك 2K."
+    },
+    "images": [
+      "/products/dixie-555-clear-coat-hardener.webp",
+      "/products/dixie-555-clear-coat-hardener-2.webp",
+      "/products/dixie-555-clear-coat-hardener-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "dixie-555-clear-hardener",
+        "label": {
+          "en": "0.9 L + 0.45 L",
+          "ar": "0.9 لتر + 0.45 لتر"
+        },
+        "price": 50,
+        "sku": "JAH-DIXIE-555-CLEAR-HARDENER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "dixie",
+      "clear-coats",
+      "555",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-dixie-fiber-putty-833",
+    "slug": "dixie-fiber-putty-833",
+    "name": {
+      "en": "Dixie Fiber Putty 833",
+      "ar": "ديكسي فايبر بوتي 833"
+    },
+    "brand": "dixie",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Dixie Fiber Putty 833 body filler with fibre reinforcement, 1 kg tin. For filling and repairing bodywork before paint.",
+      "ar": "معجون فايبر ديكسي 833 لتقوية وتعبئة الهيكل، علبة 1 كغ. لتعبئة وإصلاح الهيكل قبل الطلاء."
+    },
+    "images": [
+      "/products/dixie-fiber-putty-833.webp",
+      "/products/dixie-fiber-putty-833-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "dixie-fiber-putty-833",
+        "label": {
+          "en": "1 KG",
+          "ar": "1 كغ"
+        },
+        "price": 35,
+        "sku": "JAH-DIXIE-FIBER-PUTTY-833",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "dixie",
+      "body-fillers",
+      "putty",
+      "833"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-dixie-2k-filler",
+    "slug": "dixie-2k-filler",
+    "name": {
+      "en": "Dixie 2K Filler",
+      "ar": "ديكسي 2K فيلر"
+    },
+    "brand": "dixie",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Dixie 2K Filler for the automotive refinish system. Choice of professionals industrial coating.",
+      "ar": "فيلر 2K من ديكسي لنظام طلاء السيارات. طلاء صناعي لمحترفي الدهان."
+    },
+    "images": [
+      "/products/dixie-2k-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "dixie-2k-filler",
+        "label": {
+          "en": "One",
+          "ar": "واحد"
+        },
+        "price": 55,
+        "sku": "JAH-DIXIE-2K-FILLER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "dixie",
+      "primers",
+      "2k",
+      "filler"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-dixie-polyester-putty",
+    "slug": "dixie-polyester-putty",
+    "name": {
+      "en": "Dixie Polyester Putty",
+      "ar": "ديكسي بوليستر بوتي"
+    },
+    "brand": "dixie",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Dixie Polyester Putty body filler. Available in 2 KG and 3.5 KG. Choice of professionals.",
+      "ar": "معجون بوليستر ديكسي لتعبئة الهيكل. متوفر بوزني 2 كغ و 3.5 كغ."
+    },
+    "images": [
+      "/products/dixie-polyester-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "dixie-polyester-putty-2kg",
+        "label": {
+          "en": "2 KG",
+          "ar": "2 كغ"
+        },
+        "price": 35,
+        "sku": "JAH-DIXIE-POLYESTER-PUTTY-2KG",
+        "inStock": false
+      },
+      {
+        "id": "dixie-polyester-putty-3-5kg",
+        "label": {
+          "en": "3.5 KG",
+          "ar": "3.5 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-DIXIE-POLYESTER-PUTTY-3.5KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "dixie",
+      "body-fillers",
+      "putty",
+      "polyester"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-lacquer-thinner",
+    "slug": "first-lacquer-thinner",
+    "name": {
+      "en": "First Lacquer Thinner",
+      "ar": "فيرست ثنر لاكر"
+    },
+    "brand": "first",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint lacquer thinner, standard specification. Contains 100% new chemicals. For mixing and thinning lacquer systems.",
+      "ar": "ثنر لاكر فيرست بينت بمواصفات قياسية. يحتوي على مواد كيميائية جديدة 100%. لخلط وتخفيف أنظمة اللاكر."
+    },
+    "images": [
+      "/products/first-lacquer-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-lacquer-thinner",
+        "label": {
+          "en": "One",
+          "ar": "واحد"
+        },
+        "price": 25,
+        "sku": "JAH-FIRST-LACQUER-THINNER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "thinners",
+      "lacquer"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-wellcoat-2k-thinner",
+    "slug": "wellcoat-2k-thinner",
+    "name": {
+      "en": "Wellcoat 2K Thinner",
+      "ar": "ويلكوت 2K ثنر"
+    },
+    "brand": "wellcoat",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Wellcoat Blazer Auto Refinish 2K thinner for mixing 2K clear coats and fillers.",
+      "ar": "ثنر 2K من ويلكوت بليزر أوتو رفنش لخلط كلير كوت والفيلر 2K."
+    },
+    "images": [
+      "/products/wellcoat-2k-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "wellcoat-2k-thinner",
+        "label": {
+          "en": "One",
+          "ar": "واحد"
+        },
+        "price": 50,
+        "sku": "JAH-WELLCOAT-2K-THINNER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "wellcoat",
+      "thinners",
+      "2k",
+      "blazer"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-nc-thinner",
+    "slug": "first-nc-thinner",
+    "name": {
+      "en": "First NC Thinner",
+      "ar": "فيرست إن سي ثنر"
+    },
+    "brand": "first",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint NC thinner for nitrocellulose systems. 1 US Gallon (3.6 L).",
+      "ar": "ثنر إن سي من فيرست بينت لأنظمة النيتروسيلولوز. جالون أمريكي واحد (3.6 لتر)."
+    },
+    "images": [
+      "/products/first-nc-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-nc-thinner",
+        "label": {
+          "en": "1 US Gallon (3.6 L)",
+          "ar": "جالون أمريكي (3.6 لتر)"
+        },
+        "price": 40,
+        "sku": "JAH-FIRST-NC-THINNER-1GAL",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "thinners",
+      "nc"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-acrylic-slow-thinner",
+    "slug": "first-acrylic-slow-thinner",
+    "name": {
+      "en": "First Acrylic Slow Thinner",
+      "ar": "فيرست أكريليك سلو ثنر"
+    },
+    "brand": "first",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint acrylic slow thinner for acrylic refinish systems. 1 US Gallon (3.6 L).",
+      "ar": "ثنر أكريليك بطيء من فيرست بينت لأنظمة الأكريليك. جالون أمريكي واحد (3.6 لتر)."
+    },
+    "images": [
+      "/products/first-acrylic-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-acrylic-slow-thinner",
+        "label": {
+          "en": "1 US Gallon (3.6 L)",
+          "ar": "جالون أمريكي (3.6 لتر)"
+        },
+        "price": 45,
+        "sku": "JAH-FIRST-ACRYLIC-SLOW-THINNER-1GAL",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "thinners",
+      "acrylic",
+      "slow"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-acrylic-extra-slow-thinner",
+    "slug": "first-acrylic-extra-slow-thinner",
+    "name": {
+      "en": "First Acrylic Extra Slow Thinner",
+      "ar": "فيرست أكريليك إكسترا سلو ثنر"
+    },
+    "brand": "first",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint acrylic extra slow thinner for hot conditions and large panels. 1 US Gallon (3.6 L).",
+      "ar": "ثنر أكريليك إكسترا سلو من فيرست بينت للأجواء الحارة والألواح الكبيرة. جالون أمريكي واحد (3.6 لتر)."
+    },
+    "images": [
+      "/products/first-acrylic-extra-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-acrylic-extra-slow-thinner",
+        "label": {
+          "en": "1 US Gallon (3.6 L)",
+          "ar": "جالون أمريكي (3.6 لتر)"
+        },
+        "price": 45,
+        "sku": "JAH-FIRST-ACRYLIC-EXTRA-SLOW-THINNER-1GAL",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "thinners",
+      "acrylic",
+      "extra-slow"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-nc-putty",
+    "slug": "first-nc-putty",
+    "name": {
+      "en": "First NC Putty",
+      "ar": "فيرست إن سي بوتي"
+    },
+    "brand": "first",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint NC putty for filling and levelling before paint. Available in 1 L and 3.5 L.",
+      "ar": "معجون إن سي من فيرست بينت للتعبئة والتسوية قبل الطلاء. متوفر بعبوتي 1 لتر و 3.5 لتر."
+    },
+    "images": [
+      "/products/first-nc-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-nc-putty-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 30,
+        "sku": "JAH-FIRST-NC-PUTTY-1L",
+        "inStock": false
+      },
+      {
+        "id": "first-nc-putty-3-5l",
+        "label": {
+          "en": "3.5 L",
+          "ar": "3.5 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-FIRST-NC-PUTTY-3.5L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "body-fillers",
+      "nc",
+      "putty"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-nc-primer",
+    "slug": "first-nc-primer",
+    "name": {
+      "en": "First NC Primer",
+      "ar": "فيرست إن سي برايمر"
+    },
+    "brand": "first",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint NC primer for nitrocellulose systems. Available in 1 L and 3.5 L.",
+      "ar": "برايمر إن سي من فيرست بينت لأنظمة النيتروسيلولوز. متوفر بعبوتي 1 لتر و 3.5 لتر."
+    },
+    "images": [
+      "/products/first-nc-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-nc-primer-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 30,
+        "sku": "JAH-FIRST-NC-PRIMER-1L",
+        "inStock": false
+      },
+      {
+        "id": "first-nc-primer-3-5l",
+        "label": {
+          "en": "3.5 L",
+          "ar": "3.5 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-FIRST-NC-PRIMER-3.5L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "primers",
+      "nc"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-plastic-primer",
+    "slug": "first-plastic-primer",
+    "name": {
+      "en": "First Plastic Primer",
+      "ar": "فيرست بلاستيك برايمر"
+    },
+    "brand": "first",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint plastic primer for bumper and plastic parts adhesion. Available in 0.5 L and 1 L.",
+      "ar": "برايمر بلاستيك من فيرست بينت لالتصاق المصدات والأجزاء البلاستيكية. متوفر بعبوتي 0.5 لتر و 1 لتر."
+    },
+    "images": [
+      "/products/first-plastic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-plastic-primer-0-5l",
+        "label": {
+          "en": "0.5 L",
+          "ar": "0.5 لتر"
+        },
+        "price": 25,
+        "sku": "JAH-FIRST-PLASTIC-PRIMER-0.5L",
+        "inStock": false
+      },
+      {
+        "id": "first-plastic-primer-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 45,
+        "sku": "JAH-FIRST-PLASTIC-PRIMER-1L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "primers",
+      "plastic"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-1k-primer",
+    "slug": "first-1k-primer",
+    "name": {
+      "en": "First 1K Primer",
+      "ar": "فيرست 1K برايمر"
+    },
+    "brand": "first",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint 1K primer for automotive refinish. 1 L tin.",
+      "ar": "برايمر 1K من فيرست بينت لطلاء السيارات. علبة 1 لتر."
+    },
+    "images": [
+      "/products/first-1k-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-1k-primer",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 30,
+        "sku": "JAH-FIRST-1K-PRIMER-1L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "primers",
+      "1k"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-first-2k-primer",
+    "slug": "first-2k-primer",
+    "name": {
+      "en": "First 2K Primer with Hardener",
+      "ar": "فيرست 2K برايمر مع هاردنر"
+    },
+    "brand": "first",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "First Paint 2K primer kit with hardener for a durable undercoat before topcoat.",
+      "ar": "طقم برايمر 2K من فيرست بينت مع هاردنر لطبقة أساس متينة قبل الطلاء النهائي."
+    },
+    "images": [
+      "/products/first-2k-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "first-2k-primer",
+        "label": {
+          "en": "With hardener",
+          "ar": "مع هاردنر"
+        },
+        "price": 50,
+        "sku": "JAH-FIRST-2K-PRIMER-HARDENER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "first",
+      "primers",
+      "2k",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-zeal-2k-clear-hardener",
+    "slug": "zeal-2k-clear-coat-hardener",
+    "name": {
+      "en": "Zeal 2K Clear Coat & Hardener",
+      "ar": "زيل 2K كلير كوت وهاردنر"
+    },
+    "brand": "zeal",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Zeal Paints 2K clear coat kit for a durable gloss finish on car bodies and metal. Includes 2K Clear ZS 200 and 2K Hardener Standard ZS 300. Premium quality automotive refinish — follow the product data sheet for mix ratio and application.",
+      "ar": "طقم كلير كوت 2K من زيل بينتس لطلاء لامع ومتين على هياكل السيارات والمعادن. يشمل كلير 2K موديل ZS 200 وهاردنر ستاندرد 2K موديل ZS 300. جودة عالية لطلاء السيارات — نسبة الخلط والتطبيق حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/zeal-2k-clear-hardener.webp",
+      "/products/zeal-2k-clear-hardener-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "zeal-2k-clear-hardener",
+        "label": {
+          "en": "ZS 200 + ZS 300",
+          "ar": "ZS 200 + ZS 300"
+        },
+        "price": 50,
+        "sku": "JAH-ZEAL-2K-CLEAR-HARDENER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "zeal",
+      "clear-coats",
+      "2k",
+      "zs-200",
+      "zs-300",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-zeal-2k-acrylic-slow-thinner",
+    "slug": "zeal-2k-acrylic-slow-thinner-sh-105",
+    "name": {
+      "en": "Zeal 2K Acrylic Slow Thinner SH-105",
+      "ar": "زيل 2K أكريليك سلو ثنر SH-105"
+    },
+    "brand": "zeal",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Zeal Paints SH-105 2K acrylic slow thinner for mixing 2K acrylic clear coats and topcoats. One gallon tin — slower evaporation for large panels and warmer conditions. Follow the product data sheet for mix ratios.",
+      "ar": "ثنر أكريليك 2K بطيء SH-105 من زيل بينتس لخلط كلير كوت والأصباغ 2K. علبة جالون واحد — تبخر أبطأ للألواح الكبيرة والأجواء الحارة. نسبة الخلط حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/zeal-2k-acrylic-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "zeal-2k-acrylic-slow-thinner",
+        "label": {
+          "en": "1 Gallon",
+          "ar": "جالون واحد"
+        },
+        "price": 50,
+        "sku": "JAH-ZEAL-SH-105-1GAL",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "zeal",
+      "thinners",
+      "2k",
+      "acrylic",
+      "slow",
+      "sh-105"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-easicoat-ec800-clear-hardener",
+    "slug": "easicoat-ec800-clear-coat-hardener",
+    "name": {
+      "en": "EasiCoat EC-800 Clear Coat & EC-801 Fast Hardener",
+      "ar": "إيزي كوت EC-800 كلير كوت و EC-801 فاست هاردنر"
+    },
+    "brand": "easicoat",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "EasiCoat professional automotive refinish kit: EC-800 Clear Coat (1 L) with EC-801 Fast Hardener (0.5 L). High-performance clear for a durable gloss finish. International technology, advanced formula — follow the product data sheet for mix ratio and application.",
+      "ar": "طقم طلاء سيارات احترافي من إيزي كوت: كلير كوت EC-800 (1 لتر) مع فاست هاردنر EC-801 (0.5 لتر). كلير عالي الأداء لطلاء لامع ومتين. تقنية دولية وتركيبة متقدمة — نسبة الخلط والتطبيق حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/easicoat-ec800-clear-hardener.webp",
+      "/products/easicoat-ec800-clear-hardener-2.webp",
+      "/products/easicoat-ec800-clear-hardener-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "easicoat-ec800-clear-hardener",
+        "label": {
+          "en": "1 L + 0.5 L",
+          "ar": "1 لتر + 0.5 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-EASICOAT-EC800-EC801",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "easicoat",
+      "clear-coats",
+      "ec-800",
+      "ec-801",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-easicoat-e1-standard-thinner",
+    "slug": "easicoat-e1-standard-thinner",
+    "name": {
+      "en": "EasiCoat E-1 Standard Thinner",
+      "ar": "إيزي كوت E-1 ستاندرد ثنر"
+    },
+    "brand": "easicoat",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "EasiCoat E-1 Standard Thinner for automotive refinish mixing and cleaning. High-performance formula from the EasiCoat professional system. Available in 1 L and 1 US Gallon.",
+      "ar": "ثنر ستاندرد E-1 من إيزي كوت لخلط وتنظيف طلاء السيارات. تركيبة عالية الأداء من نظام إيزي كوت الاحترافي. متوفر بعبوتي 1 لتر وجالون أمريكي."
+    },
+    "images": [
+      "/products/easicoat-e1-standard-thinner.webp",
+      "/products/easicoat-e1-standard-thinner-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "easicoat-e1-standard-thinner-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-EASICOAT-E1-THINNER-1L",
+        "inStock": false
+      },
+      {
+        "id": "easicoat-e1-standard-thinner-1gal",
+        "label": {
+          "en": "1 US Gallon",
+          "ar": "جالون أمريكي"
+        },
+        "price": 75,
+        "sku": "JAH-EASICOAT-E1-THINNER-1GAL",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "easicoat",
+      "thinners",
+      "e-1",
+      "standard"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-easicoat-ec5340-plastic-primer",
+    "slug": "easicoat-ec5340-plastic-primer",
+    "name": {
+      "en": "EasiCoat EC-5340 Plastic Primer",
+      "ar": "إيزي كوت EC-5340 بلاستيك برايمر"
+    },
+    "brand": "easicoat",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "EasiCoat EC-5340 Plastic Primer, 1 L. Adhesion primer for bumper and plastic parts in the EasiCoat automotive refinish system. High-performance, advanced formula.",
+      "ar": "برايمر بلاستيك إيزي كوت EC-5340، 1 لتر. برايمر التصاق للمصدات والأجزاء البلاستيكية ضمن نظام إيزي كوت. تركيبة عالية الأداء ومتقدمة."
+    },
+    "images": [
+      "/products/easicoat-ec5340-plastic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "easicoat-ec5340-plastic-primer",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 50,
+        "sku": "JAH-EASICOAT-EC5340-1L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "easicoat",
+      "primers",
+      "plastic",
+      "ec-5340"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-easicoat-ec5352-epoxy-primer",
+    "slug": "easicoat-ec5352-epoxy-primer-hardener",
+    "name": {
+      "en": "EasiCoat EC-5352 Epoxy Primer with Hardener",
+      "ar": "إيزي كوت EC-5352 إيبوكسي برايمر مع هاردنر"
+    },
+    "brand": "easicoat",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "EasiCoat EC-5352 Epoxy Primer Grey (3:1) with hardener, 1 L. Corrosion-resistant epoxy undercoat for automotive and metal surfaces. Mix 3:1 — follow the product data sheet.",
+      "ar": "إيبوكسي برايمر رمادي إيزي كوت EC-5352 (3:1) مع هاردنر، 1 لتر. طبقة أساس إيبوكسي مقاومة للتآكل للسيارات والمعادن. الخلط 3:1 — حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/easicoat-ec5352-epoxy-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "easicoat-ec5352-epoxy-primer",
+        "label": {
+          "en": "1 L with hardener",
+          "ar": "1 لتر مع هاردنر"
+        },
+        "price": 70,
+        "sku": "JAH-EASICOAT-EC5352-1L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "easicoat",
+      "primers",
+      "epoxy",
+      "ec-5352",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-easicoat-ec40-1k-primer",
+    "slug": "easicoat-ec40-1k-primer-filler-white",
+    "name": {
+      "en": "EasiCoat EC-40 1K Primer Filler White",
+      "ar": "إيزي كوت EC-40 برايمر فيلر 1K أبيض"
+    },
+    "brand": "easicoat",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "EasiCoat EC-40 1K Primer Filler White, 1 L. Single-component primer filler for filling and levelling before topcoat in the EasiCoat professional refinish system.",
+      "ar": "برايمر فيلر 1K أبيض إيزي كوت EC-40، 1 لتر. برايمر أحادي المكون للتعبئة والتسوية قبل الطلاء النهائي ضمن نظام إيزي كوت الاحترافي."
+    },
+    "images": [
+      "/products/easicoat-ec40-1k-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "easicoat-ec40-1k-primer",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-EASICOAT-EC40-1L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "easicoat",
+      "primers",
+      "1k",
+      "ec-40",
+      "filler"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-easicoat-ec5441-2k-primer",
+    "slug": "easicoat-ec5441-2k-primer-filler-hardener",
+    "name": {
+      "en": "EasiCoat EC-5441 2K Fast Primer Filler with Hardener",
+      "ar": "إيزي كوت EC-5441 برايمر فيلر 2K فاست مع هاردنر"
+    },
+    "brand": "easicoat",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "EasiCoat EC-5441 2K Fast Primer Filler Grey (3:1) with hardener, 1 L. Fast-drying two-component primer filler for a durable undercoat before topcoat. Follow the product data sheet for mix ratio.",
+      "ar": "برايمر فيلر 2K فاست رمادي إيزي كوت EC-5441 (3:1) مع هاردنر، 1 لتر. برايمر ثنائي المكون سريع الجفاف لطبقة أساس متينة قبل الطلاء النهائي. نسبة الخلط حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/easicoat-ec5441-2k-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "easicoat-ec5441-2k-primer",
+        "label": {
+          "en": "1 L with hardener",
+          "ar": "1 لتر مع هاردنر"
+        },
+        "price": 65,
+        "sku": "JAH-EASICOAT-EC5441-1L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "easicoat",
+      "primers",
+      "2k",
+      "ec-5441",
+      "hardener",
+      "filler"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-alva-gp-thinner",
+    "slug": "alva-gp-thinner",
+    "name": {
+      "en": "Alva G.P. Thinner",
+      "ar": "ألفا جي بي ثنر"
+    },
+    "brand": "alva",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Alva G.P. (general purpose) thinner for automotive refinish mixing and cleaning. Available in 1 US Gallon and 18 L drum.",
+      "ar": "ثنر جي بي (عام الاستخدام) من ألفا لخلط وتنظيف طلاء السيارات. متوفر بجالون أمريكي وطبل 18 لتر."
+    },
+    "images": [
+      "/products/alva-thinner-blue-1usg.webp",
+      "/products/alva-thinner-blue-drum.webp"
+    ],
+    "variants": [
+      {
+        "id": "alva-gp-thinner-1gal",
+        "label": {
+          "en": "1 US Gallon",
+          "ar": "جالون أمريكي"
+        },
+        "price": 40,
+        "sku": "JAH-ALVA-GP-THINNER-1GAL",
+        "inStock": false
+      },
+      {
+        "id": "alva-gp-thinner-18l",
+        "label": {
+          "en": "Drum 18 L",
+          "ar": "طبل 18 لتر"
+        },
+        "price": 160,
+        "sku": "JAH-ALVA-GP-THINNER-18L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "alva",
+      "thinners",
+      "gp",
+      "general-purpose"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-alva-thinner-lv-103",
+    "slug": "alva-thinner-lv-103",
+    "name": {
+      "en": "Alva Thinner LV-103",
+      "ar": "ألفا ثنر LV-103"
+    },
+    "brand": "alva",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Alva Paints LV-103 thinner for automotive refinish mixing. Blue gallon tin from Alva Paints Co. L.L.C., Dubai.",
+      "ar": "ثنر LV-103 من ألفا بينتس لخلط طلاء السيارات. علبة جالون زرقاء من ألفا بينتس، دبي."
+    },
+    "images": [
+      "/products/alva-thinner-lv-103.webp"
+    ],
+    "variants": [
+      {
+        "id": "alva-thinner-lv-103",
+        "label": {
+          "en": "1 US Gallon",
+          "ar": "جالون أمريكي"
+        },
+        "price": 60,
+        "sku": "JAH-ALVA-LV-103",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "alva",
+      "thinners",
+      "lv-103"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-alva-slow-thinner",
+    "slug": "alva-slow-thinner",
+    "name": {
+      "en": "Alva Slow Thinner",
+      "ar": "ألفا سلو ثنر"
+    },
+    "brand": "alva",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Alva Automotive Paints slow thinner for acrylic and 2K systems in warmer conditions and large panels. 3 L tin.",
+      "ar": "ثنر بطيء من ألفا أوتوموتيف بينتس لأنظمة الأكريليك و2K في الأجواء الحارة والألواح الكبيرة. علبة 3 لتر."
+    },
+    "images": [
+      "/products/alva-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "alva-slow-thinner",
+        "label": {
+          "en": "3 L",
+          "ar": "3 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-ALVA-SLOW-THINNER-3L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "alva",
+      "thinners",
+      "slow"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-alva-nc-primer-grey",
+    "slug": "alva-nc-primer-surfacer-grey",
+    "name": {
+      "en": "Alva N.C. Primer Surfacer Grey",
+      "ar": "ألفا إن سي برايمر سيرفيسر رمادي"
+    },
+    "brand": "alva",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Alva Paints N.C. Primer Surfacer Grey for nitrocellulose systems. Available in 1 L and 3.5 L.",
+      "ar": "برايمر سيرفيسر إن سي رمادي من ألفا بينتس لأنظمة النيتروسيلولوز. متوفر بعبوتي 1 لتر و 3.5 لتر."
+    },
+    "images": [
+      "/products/alva-nc-primer-grey.webp"
+    ],
+    "variants": [
+      {
+        "id": "alva-nc-primer-grey-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 30,
+        "sku": "JAH-ALVA-NC-PRIMER-GREY-1L",
+        "inStock": false
+      },
+      {
+        "id": "alva-nc-primer-grey-3-5l",
+        "label": {
+          "en": "3.5 L",
+          "ar": "3.5 لتر"
+        },
+        "price": 75,
+        "sku": "JAH-ALVA-NC-PRIMER-GREY-3.5L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "alva",
+      "primers",
+      "nc",
+      "grey"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-alva-nc-putty-grey",
+    "slug": "alva-nc-putty-grey",
+    "name": {
+      "en": "Alva N.C. Putty Grey",
+      "ar": "ألفا إن سي بوتي رمادي"
+    },
+    "brand": "alva",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Alva Paints N.C. Putty Grey for filling and levelling before paint. Available in 1 L and 3.5 L.",
+      "ar": "معجون إن سي رمادي من ألفا بينتس للتعبئة والتسوية قبل الطلاء. متوفر بعبوتي 1 لتر و 3.5 لتر."
+    },
+    "images": [
+      "/products/alva-nc-putty-grey.webp"
+    ],
+    "variants": [
+      {
+        "id": "alva-nc-putty-grey-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 30,
+        "sku": "JAH-ALVA-NC-PUTTY-GREY-1L",
+        "inStock": false
+      },
+      {
+        "id": "alva-nc-putty-grey-3-5l",
+        "label": {
+          "en": "3.5 L",
+          "ar": "3.5 لتر"
+        },
+        "price": 75,
+        "sku": "JAH-ALVA-NC-PUTTY-GREY-3.5L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "alva",
+      "body-fillers",
+      "nc",
+      "putty",
+      "grey"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "jah-alva-2k-clear-hardener",
+    "slug": "alva-2k-clear-coat-hardener",
+    "name": {
+      "en": "Alva 2K Clear Coat & Hardener",
+      "ar": "ألفا 2K كلير كوت وهاردنر"
+    },
+    "brand": "alva",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Alva Automotive Paints 2K clear coat kit with hardener for a durable gloss finish. Includes 2K Clear Coat and 2K Clear Coat Hardener. Made in Dubai, UAE — follow Alva mix recommendations.",
+      "ar": "طقم كلير كوت 2K من ألفا أوتوموتيف بينتس مع هاردنر لطلاء لامع ومتين. يشمل كلير كوت 2K وهاردنر كلير كوت 2K. صنع في دبي، الإمارات — نسبة الخلط حسب توصيات ألفا."
+    },
+    "images": [
+      "/products/alva-2k-clear-hardener.webp",
+      "/products/alva-2k-clear-hardener-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "alva-2k-clear-hardener",
+        "label": {
+          "en": "Clear + hardener",
+          "ar": "كلير + هاردنر"
+        },
+        "price": 40,
+        "sku": "JAH-ALVA-2K-CLEAR-HARDENER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "alva",
+      "clear-coats",
+      "2k",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-22"
   }
 ]

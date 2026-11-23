@@ -106,7 +106,11 @@ export function BuyBox({ product, brand }: { product: Product; brand: string }) 
       ) : (
         <p className="text-2xl font-semibold">{priceText}</p>
       )}
-      <p className="text-sm">{variant.inStock ? common("inStock") : common("askAvailability")}</p>
+      {variant.inStock ? (
+        <p className="text-sm">{common("inStock")}</p>
+      ) : onRequest ? (
+        <p className="text-sm">{common("askAvailability")}</p>
+      ) : null}
 
       {product.variants.length > 1 ? (
         <fieldset className="grid gap-2">
@@ -191,7 +195,11 @@ export function BuyBox({ product, brand }: { product: Product; brand: string }) 
         <div className="mx-auto flex max-w-7xl items-center gap-3 pe-28">
           <div className="min-w-0">
             {onRequest ? null : <p className="truncate text-sm font-semibold">{priceText}</p>}
-            <p className="text-xs text-muted">{variant.inStock ? common("inStock") : common("askAvailability")}</p>
+            {variant.inStock ? (
+              <p className="text-xs text-muted">{common("inStock")}</p>
+            ) : onRequest ? (
+              <p className="text-xs text-muted">{common("askAvailability")}</p>
+            ) : null}
           </div>
           {onRequest ? (
             <a

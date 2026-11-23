@@ -83,6 +83,19 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     .filter((product) => product.images.some((image) => image.startsWith("/")) && product.brand !== "other" && product.brand !== "generic")
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt) || Number(b.id.replace(/\D/g, "")) - Number(a.id.replace(/\D/g, "")))[0];
   const slides: HomeSlide[] = [
+    ...products
+      .filter((product) => product.images.some((image) => image.startsWith("/")) && minPrice(product) != null)
+      .slice(0, 2)
+      .map((product) => ({
+        id: `deal-${product.id}`,
+        kind: "highlight" as const,
+        href: `/product/${product.slug}`,
+        title: text(product.name, loc),
+        body: brandName(product.brand),
+        image: product.images.find((image) => image.startsWith("/")) ?? "",
+        meta: formatAed(minPrice(product) ?? 0, loc),
+        cta: t("bestDealCta"),
+      })),
     ...sales.map((product) => {
       const variant = product.variants.find((item) => item.compareAtPrice != null && item.compareAtPrice > item.price) ?? product.variants[0];
       return {

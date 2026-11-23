@@ -7,7 +7,7 @@
       "en": "",
       "ar": ""
     },
-    "count": 98,
+    "count": 92,
     "logo": "/brands/3m.webp",
     "logoBackground": "light"
   },
@@ -19,7 +19,7 @@
       "en": "",
       "ar": ""
     },
-    "count": 2,
+    "count": 6,
     "logo": "/brands/alva.webp",
     "logoBackground": "light"
   },
@@ -43,7 +43,7 @@
       "en": "",
       "ar": ""
     },
-    "count": 11,
+    "count": 14,
     "logo": "/brands/asmaco.webp",
     "logoBackground": "light"
   },
@@ -91,7 +91,9 @@
       "en": "",
       "ar": ""
     },
-    "count": 0
+    "count": 4,
+    "logo": "/brands/dixie.webp",
+    "logoBackground": "light"
   },
   {
     "id": "e2",
@@ -111,7 +113,9 @@
       "en": "",
       "ar": ""
     },
-    "count": 0
+    "count": 6,
+    "logo": "/brands/easicoat.webp",
+    "logoBackground": "dark"
   },
   {
     "id": "farecla",
@@ -133,7 +137,7 @@
       "en": "",
       "ar": ""
     },
-    "count": 0,
+    "count": 9,
     "logo": "/brands/first.webp",
     "logoBackground": "light"
   },
@@ -394,6 +398,16 @@
     "count": 1
   },
   {
+    "id": "shaji",
+    "slug": "shaji",
+    "name": "Shaji",
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "count": 1
+  },
+  {
     "id": "sikaflex",
     "slug": "sikaflex",
     "name": "Sikaflex",
@@ -502,6 +516,18 @@
     "logoBackground": "light"
   },
   {
+    "id": "wellcoat",
+    "slug": "wellcoat",
+    "name": "Wellcoat",
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "count": 1,
+    "logo": "/brands/wellcoat.webp",
+    "logoBackground": "light"
+  },
+  {
     "id": "wurth",
     "slug": "wurth",
     "name": "Wurth",
@@ -526,12 +552,12 @@
   {
     "id": "zeal",
     "slug": "zeal",
-    "name": "Zeal",
+    "name": "Zeal Paints",
     "description": {
       "en": "",
       "ar": ""
     },
-    "count": 0,
+    "count": 2,
     "logo": "/brands/zeal.webp",
     "logoBackground": "light"
   }
