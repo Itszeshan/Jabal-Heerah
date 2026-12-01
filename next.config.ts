@@ -13,7 +13,17 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:locale(en|ar)/product/kapci-polyester-putty-grey-350-1-85kg",
-        destination: "/:locale/product/kapci-polyester-putty-350-1-85kg",
+        destination: "/:locale/product/kapci-polyester-putty-3-5kg",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ar)/product/kapci-polyester-putty-350-1-85kg",
+        destination: "/:locale/product/kapci-polyester-putty-3-5kg",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ar)/product/kapci-polyester-putty-lw-white-4kg",
+        destination: "/:locale/shop/body-fillers",
         permanent: true,
       },
     ];

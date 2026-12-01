@@ -3,9 +3,9 @@
 Date: 2026-12-01
 
 - Source rows: 1285
-- Products written: 1272
-- Visible in the shop: 894
-- Hidden: 378
+- Products written: 1271
+- Visible in the shop: 892
+- Hidden: 379
 - Variant groups: 32
 - Skipped (price was zero or below): 2
 - New items: 0
@@ -21,7 +21,7 @@ None. Every source category is in data/category-map.json.
 
 - Clear coats & hardeners: 36
 - Primers: 10
-- Body fillers & putty: 22
+- Body fillers & putty: 20
 - Thinners: 18
 - Spray paints & aerosols: 14
 - Abrasives & sanding: 41
