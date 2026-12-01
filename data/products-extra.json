@@ -402,14 +402,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-800-default",
+        "id": "jah-kapci-800-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-800",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-800-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-800-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 125,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-800-3.6LT",
         "inStock": false
       }
     ],
@@ -445,14 +456,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-805-default",
+        "id": "jah-kapci-805-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-805",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-805-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-805-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 130,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-805-3.6LT",
         "inStock": false
       }
     ],
@@ -467,178 +489,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "805",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-810",
-    "slug": "kapci-810-zinc-rich-2k-epoxy-primer",
-    "name": {
-      "en": "Kapci 810 Zinc Rich 2K epoxy primer",
-      "ar": "[AR_PLACEHOLDER] Kapci 810 Zinc Rich 2K epoxy primer"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "2K epoxy primer with high content of zinc. It delivers excellent anticorrosion…",
-      "ar": "[AR_PLACEHOLDER] 2K epoxy primer with high content of zinc. It delivers excellent anticorrosion…"
-    },
-    "images": [
-      "/products/kapci/kapci-810-zinc-rich-2k-epoxy-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-810-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-810",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "kapci",
-      "810"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "810",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-830",
-    "slug": "kapci-830-1k-oxidative-alkyd-primer",
-    "name": {
-      "en": "Kapci 830 1K Oxidative Alkyd Primer",
-      "ar": "[AR_PLACEHOLDER] Kapci 830 1K Oxidative Alkyd Primer"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "1K oxidative alkyd primer with good anticorrosion properties and adhesion.",
-      "ar": "[AR_PLACEHOLDER] 1K oxidative alkyd primer with good anticorrosion properties and adhesion."
-    },
-    "images": [
-      "/products/kapci/kapci-830-1k-oxidative-alkyd-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-830-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-830",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "kapci",
-      "830"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "830",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-820",
-    "slug": "kapci-820-2k-weldable-primer",
-    "name": {
-      "en": "Kapci 820 2K weldable Primer",
-      "ar": "[AR_PLACEHOLDER] Kapci 820 2K weldable Primer"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "2K weldable primer based on epoxy resin which delivers excellent corrosion protection..",
-      "ar": "[AR_PLACEHOLDER] 2K weldable primer based on epoxy resin which delivers excellent corrosion protection.."
-    },
-    "images": [
-      "/products/kapci/kapci-820-2k-weldable-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-820-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-820",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "kapci",
-      "820"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "820",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-870",
-    "slug": "kapci-870-2k-epoxy-primer",
-    "name": {
-      "en": "Kapci 870 2K Epoxy Primer",
-      "ar": "[AR_PLACEHOLDER] Kapci 870 2K Epoxy Primer"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "2K epoxy primer with high anticorrosion properties, fast drying, outstanding chemical resistance and…",
-      "ar": "[AR_PLACEHOLDER] 2K epoxy primer with high anticorrosion properties, fast drying, outstanding chemical resistance and…"
-    },
-    "images": [
-      "/products/kapci/kapci-870-2k-epoxy-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-870-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-870",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "kapci",
-      "870"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "870",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -660,14 +510,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-835-default",
+        "id": "jah-kapci-835-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-835",
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-835-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-835-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 150,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-835-3.6LT",
         "inStock": false
       }
     ],
@@ -703,14 +564,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-880-default",
+        "id": "jah-kapci-880-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-880",
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-880-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-880-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 215,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-880-3.6LT",
         "inStock": false
       }
     ],
@@ -746,14 +618,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-850-default",
+        "id": "jah-kapci-850-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-850",
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-850-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-850-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 150,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-850-3.6LT",
         "inStock": false
       }
     ],
@@ -768,178 +651,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "850",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-873",
-    "slug": "kapci-873-2k-epoxy-primer-high-build",
-    "name": {
-      "en": "Kapci 873 2K epoxy Primer High Build",
-      "ar": "[AR_PLACEHOLDER] Kapci 873 2K epoxy Primer High Build"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "a high build fast dry 2K epoxy primer especially designed for one coat application over blast cleaned steel. It can also…",
-      "ar": "[AR_PLACEHOLDER] a high build fast dry 2K epoxy primer especially designed for one coat application over blast cleaned steel. It can also…"
-    },
-    "images": [
-      "/products/kapci/kapci-873-2k-epoxy-primer-high-build.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-873-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-873",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "kapci",
-      "873"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "873",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-875",
-    "slug": "kapci-875-2k-epoxy-primer",
-    "name": {
-      "en": "Kapci 875 2K Epoxy Primer",
-      "ar": "[AR_PLACEHOLDER] Kapci 875 2K Epoxy Primer"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "2K epoxy primer with high anticorrosion properties, fast drying, outstanding chemical resistance and…",
-      "ar": "[AR_PLACEHOLDER] 2K epoxy primer with high anticorrosion properties, fast drying, outstanding chemical resistance and…"
-    },
-    "images": [
-      "/products/kapci/kapci-875-2k-epoxy-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-875-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-875",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "kapci",
-      "875"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "875",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-350",
-    "slug": "kapci-350-pe-putty",
-    "name": {
-      "en": "Kapci 350 PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci 350 PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "general purpose putty based on polyester resins. It provides the best foundation for all…",
-      "ar": "[AR_PLACEHOLDER] general purpose putty based on polyester resins. It provides the best foundation for all…"
-    },
-    "images": [
-      "/products/kapci/kapci-350-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-350-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-350",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "350"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "350",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-355",
-    "slug": "kapci-355-elastic-pe-putty",
-    "name": {
-      "en": "Kapci 355 Elastic PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci 355 Elastic PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "polyester-based elastic putty especially designed for applicant over plastics…",
-      "ar": "[AR_PLACEHOLDER] polyester-based elastic putty especially designed for applicant over plastics…"
-    },
-    "images": [
-      "/products/kapci/kapci-355-elastic-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-355-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-355",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "355"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "355",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -961,14 +672,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-360-default",
+        "id": "jah-kapci-360-2kg",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2 KG",
+          "ar": "2 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-360",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-360-2KG",
         "inStock": false
       }
     ],
@@ -1029,178 +740,6 @@
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
-    "id": "jah-kapci-373",
-    "slug": "kapci-373-lightweight-filler",
-    "name": {
-      "en": "Kapci 373 Lightweight Filler",
-      "ar": "[AR_PLACEHOLDER] Kapci 373 Lightweight Filler"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "lightweight general purpose body filler based on polyester resin. It is particularly suitable…",
-      "ar": "[AR_PLACEHOLDER] lightweight general purpose body filler based on polyester resin. It is particularly suitable…"
-    },
-    "images": [
-      "/products/kapci/kapci-373-lightweight-filler.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-373-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-373",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "373"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "373",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-374",
-    "slug": "kapci-374-lightweight-fine-body-filler",
-    "name": {
-      "en": "Kapci 374 Lightweight Fine Body Filler",
-      "ar": "[AR_PLACEHOLDER] Kapci 374 Lightweight Fine Body Filler"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "lightweight fine body filler based on polyester resin.",
-      "ar": "[AR_PLACEHOLDER] lightweight fine body filler based on polyester resin."
-    },
-    "images": [
-      "/products/kapci/kapci-374-lightweight-fine-body-filler.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-374-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-374",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "374"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "374",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-375",
-    "slug": "kapci-375-lightweight-filler",
-    "name": {
-      "en": "Kapci 375 Lightweight Filler",
-      "ar": "[AR_PLACEHOLDER] Kapci 375 Lightweight Filler"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "lightweight low viscosity general purpose body filler based on polyester resins. Due to lower…",
-      "ar": "[AR_PLACEHOLDER] lightweight low viscosity general purpose body filler based on polyester resins. Due to lower…"
-    },
-    "images": [
-      "/products/kapci/kapci-375-lightweight-filler.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-375-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-375",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "375"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "375",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-377",
-    "slug": "kapci-377-pe-filling-primer",
-    "name": {
-      "en": "Kapci 377 PE Filling Primer",
-      "ar": "[AR_PLACEHOLDER] Kapci 377 PE Filling Primer"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "Polyester (PE) filling primer used for filling of irregularities on car body.",
-      "ar": "[AR_PLACEHOLDER] Polyester (PE) filling primer used for filling of irregularities on car body."
-    },
-    "images": [
-      "/products/kapci/kapci-377-pe-filling-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-377-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-377",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "377"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "377",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
     "id": "jah-kapci-380",
     "slug": "kapci-380-aluminum-pe-putty",
     "name": {
@@ -1219,14 +758,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-380-default",
+        "id": "jah-kapci-380-2kg",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2 KG",
+          "ar": "2 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-380",
+        "price": 80,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-380-2KG",
         "inStock": false
       }
     ],
@@ -1262,14 +801,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-400-default",
+        "id": "jah-kapci-400-2kg",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2 KG",
+          "ar": "2 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-400",
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-400-2KG",
         "inStock": false
       }
     ],
@@ -1284,92 +823,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "400",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-410",
-    "slug": "kapci-410-nc-putty",
-    "name": {
-      "en": "Kapci 410 NC Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci 410 NC Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "an extra rapid 1K putty based on a nitrocellulose resins blend. It delivers excellent filling…",
-      "ar": "[AR_PLACEHOLDER] an extra rapid 1K putty based on a nitrocellulose resins blend. It delivers excellent filling…"
-    },
-    "images": [
-      "/products/kapci/kapci-410-nc-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-410-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-410",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "410"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "410",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-450",
-    "slug": "kapci-450-nc-putty",
-    "name": {
-      "en": "Kapci 450 NC Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci 450 NC Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "extra rapid 1K putty based on a nitrocellulose resins blend. It delivers excellent filling…",
-      "ar": "[AR_PLACEHOLDER] extra rapid 1K putty based on a nitrocellulose resins blend. It delivers excellent filling…"
-    },
-    "images": [
-      "/products/kapci/kapci-450-nc-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-450-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-450",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "kapci",
-      "450"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "450",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -1391,14 +844,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-1k-default",
+        "id": "jah-kapci-1k-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-1K",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-1K-1LT",
         "inStock": false
       }
     ],
@@ -1434,14 +887,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-625-default",
+        "id": "jah-kapci-625-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-625",
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-625-1LT",
         "inStock": false
       }
     ],
@@ -1477,14 +930,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-630-default",
+        "id": "jah-kapci-630-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-630",
+        "price": 95,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-630-1LT",
         "inStock": false
       }
     ],
@@ -1520,14 +973,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-635-default",
+        "id": "jah-kapci-635-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-635",
+        "price": 80,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-635-1LT",
         "inStock": false
       }
     ],
@@ -1542,49 +995,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "635",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-003",
-    "slug": "kapci-003-paint-remover",
-    "name": {
-      "en": "Kapci 003 Paint Remover",
-      "ar": "[AR_PLACEHOLDER] Kapci 003 Paint Remover"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 003 is solvent-based paint remover designed for removal of paints from metal surfaces…",
-      "ar": "[AR_PLACEHOLDER] Kapci 003 is solvent-based paint remover designed for removal of paints from metal surfaces…"
-    },
-    "images": [
-      "/products/kapci/kapci-003-paint-remover.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-003-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-003",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "kapci",
-      "003"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "003",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -1606,14 +1016,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-100-default",
+        "id": "jah-kapci-100-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-100",
+        "price": 50,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-100-1LT",
         "inStock": false
       }
     ],
@@ -1628,49 +1038,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "100",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-100s",
-    "slug": "kapci-100s-underbody-ready-to-spray",
-    "name": {
-      "en": "Kapci 100S Underbody Ready to Spray",
-      "ar": "[AR_PLACEHOLDER] Kapci 100S Underbody Ready to Spray"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "Ready-to-spray underbody product based on modified alkyd, designed to protect the car underbody from stone chipping and corrosion.",
-      "ar": "[AR_PLACEHOLDER] Ready-to-spray underbody product based on modified alkyd, designed to protect the car underbody from stone chipping and corrosion."
-    },
-    "images": [
-      "/products/kapci/kapci-100s-underbody-ready-to-spray.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-100s-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-100S",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "kapci",
-      "100s"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "100S",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -1692,14 +1059,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-222-default",
+        "id": "jah-kapci-222-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-222",
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-222-1LT",
         "inStock": false
       }
     ],
@@ -1735,14 +1102,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-605-default",
+        "id": "jah-kapci-605-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-605",
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-605-1LT",
         "inStock": false
       }
     ],
@@ -1757,49 +1124,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "605",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-606",
-    "slug": "kapci-606-degreaser",
-    "name": {
-      "en": "Kapci 606 Degreaser",
-      "ar": "[AR_PLACEHOLDER] Kapci 606 Degreaser"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "606 Degreaser is a product used as a step of the preparatory process for removing of grease, wax, dirt and…",
-      "ar": "[AR_PLACEHOLDER] 606 Degreaser is a product used as a step of the preparatory process for removing of grease, wax, dirt and…"
-    },
-    "images": [
-      "/products/kapci/kapci-606-degreaser.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-606-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-606",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "kapci",
-      "606"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "606",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -1821,14 +1145,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-615-default",
+        "id": "jah-kapci-615-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-615",
+        "price": 60,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-615-1LT",
         "inStock": false
       }
     ],
@@ -1864,14 +1188,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-616-default",
+        "id": "jah-kapci-616-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-616",
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-616-1LT",
         "inStock": false
       }
     ],
@@ -1886,307 +1210,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "616",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-619",
-    "slug": "kapci-619-1k-sealer",
-    "name": {
-      "en": "Kapci 619 1K Sealer",
-      "ar": "[AR_PLACEHOLDER] Kapci 619 1K Sealer"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "1K acrylic sealer ready-for-use. This non-sanding sealer is used for wet-on-wet spot and panel repair and…",
-      "ar": "[AR_PLACEHOLDER] 1K acrylic sealer ready-for-use. This non-sanding sealer is used for wet-on-wet spot and panel repair and…"
-    },
-    "images": [
-      "/products/kapci/kapci-619-1k-sealer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-619-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-619",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "kapci",
-      "619"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "619",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-620",
-    "slug": "kapci-620-2k-transparent-sealer",
-    "name": {
-      "en": "Kapci 620 2K Transparent Sealer",
-      "ar": "[AR_PLACEHOLDER] Kapci 620 2K Transparent Sealer"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "extraordinary 2K transparent acrylic sealer with excellent adhesion properties over non-sanded areas…",
-      "ar": "[AR_PLACEHOLDER] extraordinary 2K transparent acrylic sealer with excellent adhesion properties over non-sanded areas…"
-    },
-    "images": [
-      "/products/kapci/kapci-620-2k-transparent-sealer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-620-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-620",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "kapci",
-      "620"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "620",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-6510",
-    "slug": "kapci-6510-conventional-accelerator",
-    "name": {
-      "en": "Kapci 6510 Conventional Accelerator",
-      "ar": "[AR_PLACEHOLDER] Kapci 6510 Conventional Accelerator"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "conventional accelerator intended to speed cure time, dry to handle time…",
-      "ar": "[AR_PLACEHOLDER] conventional accelerator intended to speed cure time, dry to handle time…"
-    },
-    "images": [
-      "/products/kapci/kapci-6510-conventional-accelerator.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-6510-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-6510",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "kapci",
-      "6510"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "6510",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-641",
-    "slug": "kapci-641-ready-mixed-2k-acrylic-topcoats",
-    "name": {
-      "en": "Kapci 641 Ready Mixed 2K Acrylic Topcoats",
-      "ar": "[AR_PLACEHOLDER] Kapci 641 Ready Mixed 2K Acrylic Topcoats"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapcicryl 641 is a 2K acrylic ready mixed topcoat for repainting of passenger cars and…",
-      "ar": "[AR_PLACEHOLDER] Kapcicryl 641 is a 2K acrylic ready mixed topcoat for repainting of passenger cars and…"
-    },
-    "images": [
-      "/products/kapci/kapci-641-ready-mixed-2k-acrylic-topcoats.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-641-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-641",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "641"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "641",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-660",
-    "slug": "kapci-660-2k-acrylic-mixing-system",
-    "name": {
-      "en": "Kapci 660 2K Acrylic Mixing System",
-      "ar": "[AR_PLACEHOLDER] Kapci 660 2K Acrylic Mixing System"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "2K acrylic mixing system for repainting of passenger cars and commercial vehicles…",
-      "ar": "[AR_PLACEHOLDER] 2K acrylic mixing system for repainting of passenger cars and commercial vehicles…"
-    },
-    "images": [
-      "/products/kapci/kapci-660-2k-acrylic-mixing-system.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-660-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-660",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "660"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "660",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-640",
-    "slug": "kapci-640-ready-mixed-basecoats",
-    "name": {
-      "en": "Kapci 640 Ready Mixed Basecoats",
-      "ar": "[AR_PLACEHOLDER] Kapci 640 Ready Mixed Basecoats"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "offers ready mixed solid color, metallic, pearlescent…",
-      "ar": "[AR_PLACEHOLDER] offers ready mixed solid color, metallic, pearlescent…"
-    },
-    "images": [
-      "/products/kapci/kapci-640-ready-mixed-basecoats.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-640-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-640",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "640"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "640",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-670",
-    "slug": "kapci-670-basecoat-mixing-system",
-    "name": {
-      "en": "Kapci 670 Basecoat Mixing System",
-      "ar": "[AR_PLACEHOLDER] Kapci 670 Basecoat Mixing System"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "It offers solid color basecoats, metallic basecoats, pearlescent…",
-      "ar": "[AR_PLACEHOLDER] It offers solid color basecoats, metallic basecoats, pearlescent…"
-    },
-    "images": [
-      "/products/kapci/kapci-670-basecoat-mixing-system.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-670-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-670",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "670"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "670",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -2208,14 +1231,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-652-default",
+        "id": "jah-kapci-652-0-5lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-652",
+        "price": 35,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-652-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-652-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-652-1LT",
         "inStock": false
       }
     ],
@@ -2251,14 +1285,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-651-default",
+        "id": "jah-kapci-651-0-5lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-651",
+        "price": 35,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-651-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-651-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-651-1LT",
         "inStock": false
       }
     ],
@@ -2294,14 +1339,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-656-default",
+        "id": "jah-kapci-656-0-5lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-656",
+        "price": 35,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-656-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-656-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-656-1LT",
         "inStock": false
       }
     ],
@@ -2337,14 +1393,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-600-default",
+        "id": "jah-kapci-600-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-600",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-600-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-600-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 160,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-600-5LT",
         "inStock": false
       }
     ],
@@ -2380,14 +1447,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-600f-default",
+        "id": "jah-kapci-600f-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-600F",
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-600F-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-600f-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 170,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-600F-5LT",
         "inStock": false
       }
     ],
@@ -2423,14 +1501,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-601-default",
+        "id": "jah-kapci-601-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-601",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-601-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-601-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 160,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-601-5LT",
         "inStock": false
       }
     ],
@@ -2466,14 +1555,25 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-602-default",
+        "id": "jah-kapci-602-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-602",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-602-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-602-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 160,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-602-5LT",
         "inStock": false
       }
     ],
@@ -2509,14 +1609,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-608-default",
+        "id": "jah-kapci-608-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-608",
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-608-1LT",
         "inStock": false
       }
     ],
@@ -2552,14 +1652,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-611-default",
+        "id": "jah-kapci-611-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-611",
+        "price": 50,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-611-1LT",
         "inStock": false
       }
     ],
@@ -2595,14 +1695,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-610-default",
+        "id": "jah-kapci-610-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-610",
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-610-1LT",
         "inStock": false
       }
     ],
@@ -2617,178 +1717,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "KAPCI",
     "kapciCode": "610",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-888",
-    "slug": "kapci-888-2k-ms-clearcoat",
-    "name": {
-      "en": "Kapci 888 2K MS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 888 2K MS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "formulated for applying over solvent-based basecoats. It delivers high gloss…",
-      "ar": "[AR_PLACEHOLDER] formulated for applying over solvent-based basecoats. It delivers high gloss…"
-    },
-    "images": [
-      "/products/kapci/kapci-888-2k-ms-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-888-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-888",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "kapci",
-      "888"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "888",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-3001",
-    "slug": "kapci-3001-2k-ms-clearcoat",
-    "name": {
-      "en": "Kapci 3001 2K MS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 3001 2K MS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "2K medium solids acrylic clearcoat especially formulated for applying over solvent-based basecoats.",
-      "ar": "[AR_PLACEHOLDER] 2K medium solids acrylic clearcoat especially formulated for applying over solvent-based basecoats."
-    },
-    "images": [
-      "/products/kapci/kapci-3001-2k-ms-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-3001-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3001",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "kapci",
-      "3001"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "3001",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-3100",
-    "slug": "kapci-3100-2k-ms-clearcoat",
-    "name": {
-      "en": "Kapci 3100 2K MS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 3100 2K MS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "2K medium solids acrylic clearcoat especially formulated for applying over solvent-based…",
-      "ar": "[AR_PLACEHOLDER] 2K medium solids acrylic clearcoat especially formulated for applying over solvent-based…"
-    },
-    "images": [
-      "/products/kapci/kapci-3100-2k-ms-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-3100-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3100",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "kapci",
-      "3100"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "3100",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-3100",
-    "slug": "kapci-3100-matt-2k-ms-clearcoat",
-    "name": {
-      "en": "Kapci 3100 Matt 2K MS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 3100 Matt 2K MS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K acrylic clearcoat designed for repairs of surfaces requiring satin finish. It offers…",
-      "ar": "[AR_PLACEHOLDER] is a 2K acrylic clearcoat designed for repairs of surfaces requiring satin finish. It offers…"
-    },
-    "images": [
-      "/products/kapci/kapci-3100-matt-2k-ms-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-3100-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3100",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "kapci",
-      "3100"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "3100",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
   },
   {
@@ -2853,14 +1781,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-3200-default",
+        "id": "jah-kapci-3200-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3200",
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-3200-1LT",
         "inStock": false
       }
     ],
@@ -2876,823 +1804,6 @@
     "kapciSystem": "KAPCI",
     "kapciCode": "3200",
     "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-3300",
-    "slug": "kapci-3300-2k-fast-drying-clearcoat",
-    "name": {
-      "en": "Kapci 3300 2K Fast Drying Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 3300 2K Fast Drying Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 3300 is a fast drying 2K medium solids acrylic clearcoat.",
-      "ar": "[AR_PLACEHOLDER] Kapci 3300 is a fast drying 2K medium solids acrylic clearcoat."
-    },
-    "images": [
-      "/products/kapci/kapci-3300-2k-fast-drying-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-3300-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3300",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "kapci",
-      "3300"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "3300",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-200",
-    "slug": "kapci-200-nitrocellulose-topcoat",
-    "name": {
-      "en": "Kapci 200 Nitrocellulose Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 200 Nitrocellulose Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 200 is a high gloss topcoat based on nitrocellulose resin…",
-      "ar": "[AR_PLACEHOLDER] Kapci 200 is a high gloss topcoat based on nitrocellulose resin…"
-    },
-    "images": [
-      "/products/kapci/kapci-200-nitrocellulose-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-200-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-200",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "200"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "200",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-201",
-    "slug": "kapci-201-nitrocellulose-topcoat",
-    "name": {
-      "en": "Kapci 201 Nitrocellulose Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 201 Nitrocellulose Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 201 is a high gloss topcoat based on nitrocellulose resin.",
-      "ar": "[AR_PLACEHOLDER] Kapci 201 is a high gloss topcoat based on nitrocellulose resin."
-    },
-    "images": [
-      "/products/kapci/kapci-201-nitrocellulose-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-201-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-201",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "201"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "201",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-205",
-    "slug": "kapci-205-nitrocellulose-topcoat",
-    "name": {
-      "en": "Kapci 205 Nitrocellulose Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 205 Nitrocellulose Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 205 is a high gloss topcoat based on nitrocellulose resins…",
-      "ar": "[AR_PLACEHOLDER] Kapci 205 is a high gloss topcoat based on nitrocellulose resins…"
-    },
-    "images": [
-      "/products/kapci/kapci-205-nitrocellulose-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-205-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-205",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "205"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "205",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-250",
-    "slug": "kapci-250-nitrocellulose-topcoat",
-    "name": {
-      "en": "Kapci 250 Nitrocellulose Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 250 Nitrocellulose Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 250 is a high gloss topcoat based on nitrocellulose resins…",
-      "ar": "[AR_PLACEHOLDER] Kapci 250 is a high gloss topcoat based on nitrocellulose resins…"
-    },
-    "images": [
-      "/products/kapci/kapci-250-nitrocellulose-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-250-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-250",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "250"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "250",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-255",
-    "slug": "kapci-255-nitrocellulose-topcoat",
-    "name": {
-      "en": "Kapci 255 Nitrocellulose Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 255 Nitrocellulose Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 255 is a high gloss topcoat based on nitrocellulose resins.",
-      "ar": "[AR_PLACEHOLDER] Kapci 255 is a high gloss topcoat based on nitrocellulose resins."
-    },
-    "images": [
-      "/products/kapci/kapci-255-nitrocellulose-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-255-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-255",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "255"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "255",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-3500",
-    "slug": "kapci-3500-nitrocellulose-topcoat",
-    "name": {
-      "en": "Kapci 3500 Nitrocellulose Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci 3500 Nitrocellulose Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 3500 is a high gloss topcoat based on nitrocellulose resins…",
-      "ar": "[AR_PLACEHOLDER] Kapci 3500 is a high gloss topcoat based on nitrocellulose resins…"
-    },
-    "images": [
-      "/products/kapci/kapci-3500-nitrocellulose-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-3500-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3500",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "3500"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "3500",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-tpa",
-    "slug": "kapci-tpa-tpa-1k-acrylic-topcoat",
-    "name": {
-      "en": "Kapci TPA TPA 1K Acrylic Topcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci TPA TPA 1K Acrylic Topcoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "1K Acrylic Topcoat fast drying 1K acrylic product that can be used for both car refinishing and complete car re-spray…",
-      "ar": "[AR_PLACEHOLDER] 1K Acrylic Topcoat fast drying 1K acrylic product that can be used for both car refinishing and complete car re-spray…"
-    },
-    "images": [
-      "/products/kapci/kapci-tpa-tpa-1k-acrylic-topcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-tpa-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-TPA",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "tpa"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "TPA",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-se",
-    "slug": "kapci-se-synthetic-enamel",
-    "name": {
-      "en": "Kapci SE Synthetic Enamel",
-      "ar": "[AR_PLACEHOLDER] Kapci SE Synthetic Enamel"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci SE is a 1K fast drying high gloss enamel based on alkyd resins It is especially designed…",
-      "ar": "[AR_PLACEHOLDER] Kapci SE is a 1K fast drying high gloss enamel based on alkyd resins It is especially designed…"
-    },
-    "images": [
-      "/products/kapci/kapci-se-synthetic-enamel.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-se-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-SE",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "kapci",
-      "se"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "SE",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k20",
-    "slug": "kapci-k20-fast-cut-compound",
-    "name": {
-      "en": "Kapci K20 Fast Cut Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci K20 Fast Cut Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "a high-performance water-based fast cut compound used for the removal of…",
-      "ar": "[AR_PLACEHOLDER] a high-performance water-based fast cut compound used for the removal of…"
-    },
-    "images": [
-      "/products/kapci/kapci-k20-fast-cut-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k20-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K20",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k20"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K20",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k40",
-    "slug": "kapci-k40-medium-cut-compound",
-    "name": {
-      "en": "Kapci K40 Medium Cut Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci K40 Medium Cut Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "a high performance water-based medium cut compound used for…",
-      "ar": "[AR_PLACEHOLDER] a high performance water-based medium cut compound used for…"
-    },
-    "images": [
-      "/products/kapci/kapci-k40-medium-cut-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k40-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K40",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k40"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K40",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k60",
-    "slug": "kapci-k60-fine-cut-compound",
-    "name": {
-      "en": "Kapci K60 Fine Cut Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci K60 Fine Cut Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "a high-performance water-based fine cut compound used as a third step after K20…",
-      "ar": "[AR_PLACEHOLDER] a high-performance water-based fine cut compound used as a third step after K20…"
-    },
-    "images": [
-      "/products/kapci/kapci-k60-fine-cut-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k60-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K60",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k60"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K60",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k80",
-    "slug": "kapci-k80-wax-polish",
-    "name": {
-      "en": "Kapci K80 Wax Polish",
-      "ar": "[AR_PLACEHOLDER] Kapci K80 Wax Polish"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "a wax Polish used to delivers a high gloss finish after applying compound Kapci…",
-      "ar": "[AR_PLACEHOLDER] a wax Polish used to delivers a high gloss finish after applying compound Kapci…"
-    },
-    "images": [
-      "/products/kapci/kapci-k80-wax-polish.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k80-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K80",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k80"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K80",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k10",
-    "slug": "kapci-k10-paste-fast-cut-compound",
-    "name": {
-      "en": "Kapci K10 Paste Fast Cut Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci K10 Paste Fast Cut Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "a fast cut compound used for the removal of P1500 or finer sanding…",
-      "ar": "[AR_PLACEHOLDER] a fast cut compound used for the removal of P1500 or finer sanding…"
-    },
-    "images": [
-      "/products/kapci/kapci-k10-paste-fast-cut-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k10-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K10",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k10"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K10",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k15",
-    "slug": "kapci-k15-paste-fast-cut-polish-compound",
-    "name": {
-      "en": "Kapci K15 Paste Fast Cut Polish Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci K15 Paste Fast Cut Polish Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "a paste fast cut compound used for the removal of P1500 or finer sanding scratches..",
-      "ar": "[AR_PLACEHOLDER] a paste fast cut compound used for the removal of P1500 or finer sanding scratches.."
-    },
-    "images": [
-      "/products/kapci/kapci-k15-paste-fast-cut-polish-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k15-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K15",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k15"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K15",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k16",
-    "slug": "kapci-k16-paste-fast-cut-polish-compound",
-    "name": {
-      "en": "Kapci K16 Paste Fast Cut Polish Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci K16 Paste Fast Cut Polish Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "is a paste fast cut compound used for the removal of P1200 or finer sanding scratches.",
-      "ar": "[AR_PLACEHOLDER] is a paste fast cut compound used for the removal of P1200 or finer sanding scratches."
-    },
-    "images": [
-      "/products/kapci/kapci-k16-paste-fast-cut-polish-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k16-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K16",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k16"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K16",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-kapci-k90",
-    "slug": "kapci-k90-wax-polish",
-    "name": {
-      "en": "Kapci K90 Wax Polish",
-      "ar": "[AR_PLACEHOLDER] Kapci K90 Wax Polish"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci K90 is a wax Polish used to delivers a high gloss finish after applying compound Kapci K10…",
-      "ar": "[AR_PLACEHOLDER] Kapci K90 is a wax Polish used to delivers a high gloss finish after applying compound Kapci K10…"
-    },
-    "images": [
-      "/products/kapci/kapci-k90-wax-polish.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-kapci-k90-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-K90",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "kapci",
-      "k90"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "KAPCI",
-    "kapciCode": "K90",
-    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/"
-  },
-  {
-    "id": "jah-prima-8200",
-    "slug": "prima-8200-rapid-soft-pe-putty",
-    "name": {
-      "en": "Kapci Prima 8200 Rapid Soft PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8200 Rapid Soft PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is a general-purpose fine pigmented Rapid putty based on polyester resins.",
-      "ar": "[AR_PLACEHOLDER] is a general-purpose fine pigmented Rapid putty based on polyester resins."
-    },
-    "images": [
-      "/products/kapci/prima-8200-rapid-soft-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8200-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8200",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "prima",
-      "8200"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8200",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8350",
-    "slug": "prima-8350-2k-hs-high-build-fast-drying-filler-voc-compliant",
-    "name": {
-      "en": "Kapci Prima 8350 2K HS High Build Fast Drying Filler VOC Compliant",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8350 2K HS High Build Fast Drying Filler VOC Compliant"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "fast drying 2K HS acrylic filler developed for use under waterborne basecoats, solvent-based basecoats, and 2K acrylic topcoats.",
-      "ar": "[AR_PLACEHOLDER] fast drying 2K HS acrylic filler developed for use under waterborne basecoats, solvent-based basecoats, and 2K acrylic topcoats."
-    },
-    "images": [
-      "/products/kapci/prima-8350-2k-hs-high-build-fast-drying-filler-voc-compliant.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8350-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8350",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "prima",
-      "8350"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8350",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
   },
   {
     "id": "jah-prima-8080",
@@ -3713,14 +1824,14 @@
     ],
     "variants": [
       {
-        "id": "jah-prima-8080-default",
+        "id": "jah-prima-8080-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8080",
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-PRIMA-8080-1LT",
         "inStock": false
       }
     ],
@@ -3736,694 +1847,6 @@
     "kapciSystem": "PRIMA",
     "kapciCode": "8080",
     "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8600",
-    "slug": "prima-8600-2k-acrylic-mixing-system",
-    "name": {
-      "en": "Kapci Prima 8600 2K Acrylic Mixing System",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8600 2K Acrylic Mixing System"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K acrylic mixing system for repainting of passenger cars and commercial…",
-      "ar": "[AR_PLACEHOLDER] is a 2K acrylic mixing system for repainting of passenger cars and commercial…"
-    },
-    "images": [
-      "/products/kapci/prima-8600-2k-acrylic-mixing-system.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8600-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8600",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "prima",
-      "8600"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8600",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8700",
-    "slug": "prima-8700-basecoat-mixing-system",
-    "name": {
-      "en": "Kapci Prima 8700 Basecoat Mixing System",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8700 Basecoat Mixing System"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a solvent-based basecoat mixing system for repainting of passenger cars…",
-      "ar": "[AR_PLACEHOLDER] is a solvent-based basecoat mixing system for repainting of passenger cars…"
-    },
-    "images": [
-      "/products/kapci/prima-8700-basecoat-mixing-system.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8700-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8700",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "prima",
-      "8700"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8700",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8500",
-    "slug": "prima-8500-extra-fast-hardener",
-    "name": {
-      "en": "Kapci Prima 8500 Extra Fast Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8500 Extra Fast Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for spot and partial respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for spot and partial respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/prima-8500-extra-fast-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8500-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8500",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8500"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8500",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8530",
-    "slug": "prima-8530-fast-hardener",
-    "name": {
-      "en": "Kapci Prima 8530 Fast Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8530 Fast Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and medium size respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and medium size respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/prima-8530-fast-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8530-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8530",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8530"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8530",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8873",
-    "slug": "prima-8873-fast-hardener",
-    "name": {
-      "en": "Kapci Prima 8873 Fast Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8873 Fast Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for spot and partial respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for spot and partial respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/prima-8873-fast-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8873-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8873",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8873"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8873",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8550",
-    "slug": "prima-8550-normal-hardener",
-    "name": {
-      "en": "Kapci Prima 8550 Normal Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8550 Normal Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and complete respray at normal temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and complete respray at normal temperature."
-    },
-    "images": [
-      "/products/kapci/prima-8550-normal-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8550-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8550",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8550"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8550",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8570",
-    "slug": "prima-8570-slow-hardener",
-    "name": {
-      "en": "Kapci Prima 8570 Slow Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8570 Slow Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and complete respray at high temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and complete respray at high temperature."
-    },
-    "images": [
-      "/products/kapci/prima-8570-slow-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8570-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8570",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8570"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8570",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8410",
-    "slug": "prima-8410-fast-thinner",
-    "name": {
-      "en": "Kapci Prima 8410 Fast Thinner",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8410 Fast Thinner"
-    },
-    "brand": "kapci",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Universal thinner for 1K Etch Primers, TPA products, Clearcaots 2K Acrylic…",
-      "ar": "[AR_PLACEHOLDER] Universal thinner for 1K Etch Primers, TPA products, Clearcaots 2K Acrylic…"
-    },
-    "images": [
-      "/products/kapci/prima-8410-fast-thinner.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8410-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8410",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "thinners",
-      "prima",
-      "8410"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8410",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8420",
-    "slug": "prima-8420-normal-thinner",
-    "name": {
-      "en": "Kapci Prima 8420 Normal Thinner",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8420 Normal Thinner"
-    },
-    "brand": "kapci",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Universal thinner for 1K Etch Primers, TPA products, 2K Acrylic Fillers, 2K Sealers,…",
-      "ar": "[AR_PLACEHOLDER] Universal thinner for 1K Etch Primers, TPA products, 2K Acrylic Fillers, 2K Sealers,…"
-    },
-    "images": [
-      "/products/kapci/prima-8420-normal-thinner.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8420-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8420",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "thinners",
-      "prima",
-      "8420"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8420",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8430",
-    "slug": "prima-8430-slow-thinner",
-    "name": {
-      "en": "Kapci Prima 8430 Slow Thinner",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8430 Slow Thinner"
-    },
-    "brand": "kapci",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Universal thinner for TPA products, 2K Acrylic Fillers, 2K…",
-      "ar": "[AR_PLACEHOLDER] Universal thinner for TPA products, 2K Acrylic Fillers, 2K…"
-    },
-    "images": [
-      "/products/kapci/prima-8430-slow-thinner.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8430-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8430",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "thinners",
-      "prima",
-      "8430"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8430",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8860",
-    "slug": "prima-8860-2k-hs-clearcoat",
-    "name": {
-      "en": "Kapci Prima 8860 2K HS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8860 2K HS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a high solids VOC compliant 2K acrylic clearcoat which can be used over Kapci Dima 9670",
-      "ar": "[AR_PLACEHOLDER] is a high solids VOC compliant 2K acrylic clearcoat which can be used over Kapci Dima 9670"
-    },
-    "images": [
-      "/products/kapci/prima-8860-2k-hs-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8860-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8860",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8860"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8860",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8870",
-    "slug": "prima-8870-clearcoat",
-    "name": {
-      "en": "Kapci Prima 8870 Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8870 Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a fast dry 2K clearcoat based on latest technologies delivering ultra high solids content.",
-      "ar": "[AR_PLACEHOLDER] is a fast dry 2K clearcoat based on latest technologies delivering ultra high solids content."
-    },
-    "images": [
-      "/products/kapci/prima-8870-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8870-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8870",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8870"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8870",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-prima-8800",
-    "slug": "prima-8800-2k-ms-clearcoat",
-    "name": {
-      "en": "Kapci Prima 8800 2K MS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Prima 8800 2K MS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Is a 2K medium solids acrylic clearcoat especially formulated for applying over solvent-…",
-      "ar": "[AR_PLACEHOLDER] Is a 2K medium solids acrylic clearcoat especially formulated for applying over solvent-…"
-    },
-    "images": [
-      "/products/kapci/prima-8800-2k-ms-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-prima-8800-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-PRIMA-8800",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "prima",
-      "8800"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "PRIMA",
-    "kapciCode": "8800",
-    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/"
-  },
-  {
-    "id": "jah-dima-9611",
-    "slug": "dima-9611-blend-in",
-    "name": {
-      "en": "Kapci Dima 9611 Blend-in",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 9611 Blend-in"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "is a product especially designed for blending-in of Kapci Dima 9670 waterborne basecoat colors. It assists to achieve a smooth…",
-      "ar": "[AR_PLACEHOLDER] is a product especially designed for blending-in of Kapci Dima 9670 waterborne basecoat colors. It assists to achieve a smooth…"
-    },
-    "images": [
-      "/products/kapci/dima-9611-blend-in.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-9611-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-9611",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "dima",
-      "9611"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "9611",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-9670",
-    "slug": "dima-9670-waterborne-basecoat",
-    "name": {
-      "en": "Kapci Dima 9670 Waterborne basecoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 9670 Waterborne basecoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a waterborne basecoat mixing system for repainting of passenger cars and commercial vehicles.",
-      "ar": "[AR_PLACEHOLDER] is a waterborne basecoat mixing system for repainting of passenger cars and commercial vehicles."
-    },
-    "images": [
-      "/products/kapci/dima-9670-waterborne-basecoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-9670-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-9670",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "dima",
-      "9670"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "9670",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-9605",
-    "slug": "dima-9605-degreaser",
-    "name": {
-      "en": "Kapci Dima 9605 Degreaser",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 9605 Degreaser"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "is a water- borne preparatory product suitable for degreasing and cleaning of sanded surfaces and old finishes.",
-      "ar": "[AR_PLACEHOLDER] is a water- borne preparatory product suitable for degreasing and cleaning of sanded surfaces and old finishes."
-    },
-    "images": [
-      "/products/kapci/dima-9605-degreaser.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-9605-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-9605",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "dima",
-      "9605"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "9605",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
   },
   {
     "id": "jah-dima-370",
@@ -4444,14 +1867,25 @@
     ],
     "variants": [
       {
-        "id": "jah-dima-370-default",
+        "id": "jah-dima-370-2kg",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2 KG",
+          "ar": "2 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-370",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-DIMA-370-2KG",
+        "inStock": false
+      },
+      {
+        "id": "jah-dima-370-3-6kg",
+        "label": {
+          "en": "3.6 KG",
+          "ar": "3.6 كغ"
+        },
+        "price": 80,
+        "priceOnRequest": false,
+        "sku": "JAH-DIMA-370-3.6KG",
         "inStock": false
       }
     ],
@@ -4467,780 +1901,6 @@
     "kapciSystem": "DIMA",
     "kapciCode": "370",
     "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-354",
-    "slug": "dima-354-pe-putty-for-galvanized-steel",
-    "name": {
-      "en": "Kapci Dima 354 PE Putty for Galvanized Steel",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 354 PE Putty for Galvanized Steel"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is polyester-based (PE) knife putty especially designed for galvanized…",
-      "ar": "[AR_PLACEHOLDER] is polyester-based (PE) knife putty especially designed for galvanized…"
-    },
-    "images": [
-      "/products/kapci/dima-354-pe-putty-for-galvanized-steel.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-354-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-354",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "dima",
-      "354"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "354",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-352",
-    "slug": "dima-352-rapid-pe-putty",
-    "name": {
-      "en": "Kapci Dima 352 Rapid PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 352 Rapid PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is a general-purpose Rapid putty based on polyester resins. It provides the…",
-      "ar": "[AR_PLACEHOLDER] is a general-purpose Rapid putty based on polyester resins. It provides the…"
-    },
-    "images": [
-      "/products/kapci/dima-352-rapid-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-352-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-352",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "dima",
-      "352"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "352",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-351",
-    "slug": "dima-351-soft-pe-putty",
-    "name": {
-      "en": "Kapci Dima 351 Soft PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 351 Soft PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is a soft polyester putty that ensures very easy application, compact- ness, surface, and easy…",
-      "ar": "[AR_PLACEHOLDER] is a soft polyester putty that ensures very easy application, compact- ness, surface, and easy…"
-    },
-    "images": [
-      "/products/kapci/dima-351-soft-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-351-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-351",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "dima",
-      "351"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "351",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-626",
-    "slug": "dima-626-2k-hs-fast-drying-filler-voc-compliant",
-    "name": {
-      "en": "Kapci Dima 626 2K HS Fast Drying Filler VOC Compliant",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 626 2K HS Fast Drying Filler VOC Compliant"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is fast drying 2K HS acrylic filler developed for use under water- borne…",
-      "ar": "[AR_PLACEHOLDER] is fast drying 2K HS acrylic filler developed for use under water- borne…"
-    },
-    "images": [
-      "/products/kapci/dima-626-2k-hs-fast-drying-filler-voc-compliant.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-626-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-626",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "dima",
-      "626"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "626",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-633",
-    "slug": "dima-633-2k-hs-acrylic-filler-voc-compliant",
-    "name": {
-      "en": "Kapci Dima 633 2K HS Acrylic Filler VOC Compliant",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 633 2K HS Acrylic Filler VOC Compliant"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K high solids acrylic filler developed for use under waterborne basecoats, solvent,…",
-      "ar": "[AR_PLACEHOLDER] is a 2K high solids acrylic filler developed for use under waterborne basecoats, solvent,…"
-    },
-    "images": [
-      "/products/kapci/dima-633-2k-hs-acrylic-filler-voc-compliant.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-633-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-633",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "dima",
-      "633"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "633",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-634",
-    "slug": "dima-634-2k-hs-express-filler-high-build",
-    "name": {
-      "en": "Kapci Dima 634 2K HS Express Filler High Build",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 634 2K HS Express Filler High Build"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is fast drying 2K HS acrylic filler developed for use under water- borne basecoats,…",
-      "ar": "[AR_PLACEHOLDER] is fast drying 2K HS acrylic filler developed for use under water- borne basecoats,…"
-    },
-    "images": [
-      "/products/kapci/dima-634-2k-hs-express-filler-high-build.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-634-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-634",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "dima",
-      "634"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "634",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6030",
-    "slug": "dima-6030-2k-hs-clearcoat-voc-compliant",
-    "name": {
-      "en": "Kapci Dima 6030 2K HS Clearcoat VOC Compliant",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6030 2K HS Clearcoat VOC Compliant"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a high solids VOC compli- ant 2K acrylic clearcoat which can be used…",
-      "ar": "[AR_PLACEHOLDER] is a high solids VOC compli- ant 2K acrylic clearcoat which can be used…"
-    },
-    "images": [
-      "/products/kapci/dima-6030-2k-hs-clearcoat-voc-compliant.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6030-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6030",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6030"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6030",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6040",
-    "slug": "dima-6040-2k-hs-clearcoat",
-    "name": {
-      "en": "Kapci Dima 6040 2K HS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6040 2K HS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K high solids acrylic clearcoat suitable for all kind repairs. It delivers high viscosity and viscosity and high film…",
-      "ar": "[AR_PLACEHOLDER] is a 2K high solids acrylic clearcoat suitable for all kind repairs. It delivers high viscosity and viscosity and high film…"
-    },
-    "images": [
-      "/products/kapci/dima-6040-2k-hs-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6040-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6040",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6040"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6040",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6050",
-    "slug": "dima-6050-2k-uhs-anti-scratch-clearcoat-voc-compliant",
-    "name": {
-      "en": "Kapci Dima 6050 2K UHS Anti-Scratch Clearcoat VOC Compliant",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6050 2K UHS Anti-Scratch Clearcoat VOC Compliant"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K high solids acrylic clearcoat resistant to scratches. It delivers…",
-      "ar": "[AR_PLACEHOLDER] is a 2K high solids acrylic clearcoat resistant to scratches. It delivers…"
-    },
-    "images": [
-      "/products/kapci/dima-6050-2k-uhs-anti-scratch-clearcoat-voc-compliant.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6050-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6050",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6050"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6050",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6090",
-    "slug": "dima-6090-uhs-rapid-clearcoat-voc-compliant",
-    "name": {
-      "en": "Kapci Dima 6090 UHS Rapid Clearcoat - VOC Compliant",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6090 UHS Rapid Clearcoat - VOC Compliant"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a fast dry 2K clearcoat based on latest technologies delivering high solids content.",
-      "ar": "[AR_PLACEHOLDER] is a fast dry 2K clearcoat based on latest technologies delivering high solids content."
-    },
-    "images": [
-      "/products/kapci/dima-6090-uhs-rapid-clearcoat-voc-compliant.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6090-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6090",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6090"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6090",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6033",
-    "slug": "dima-6033-fast-hardener",
-    "name": {
-      "en": "Kapci Dima 6033 Fast Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6033 Fast Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and medium size respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and medium size respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/dima-6033-fast-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6033-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6033",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6033"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6033",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6035",
-    "slug": "dima-6035-normal-hardener",
-    "name": {
-      "en": "Kapci Dima 6035 Normal Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6035 Normal Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and medium size respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and medium size respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/dima-6035-normal-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6035-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6035",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6035"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6035",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6037",
-    "slug": "dima-6037-slow-hardener",
-    "name": {
-      "en": "Kapci Dima 6037 Slow Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6037 Slow Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and complete respray at high temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and complete respray at high temperature."
-    },
-    "images": [
-      "/products/kapci/dima-6037-slow-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6037-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6037",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6037"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6037",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6054",
-    "slug": "dima-6054-fast-hardener",
-    "name": {
-      "en": "Kapci Dima 6054 Fast Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6054 Fast Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and medium size respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and medium size respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/dima-6054-fast-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6054-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6054",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6054"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6054",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6055",
-    "slug": "dima-6055-normal-hardener",
-    "name": {
-      "en": "Kapci Dima 6055 Normal Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6055 Normal Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and medium size respray at low temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and medium size respray at low temperature."
-    },
-    "images": [
-      "/products/kapci/dima-6055-normal-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6055-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6055",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6055"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6055",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-dima-6056",
-    "slug": "dima-6056-slow-hardener",
-    "name": {
-      "en": "Kapci Dima 6056 Slow Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Dima 6056 Slow Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Suitable for partial and complete respray at high temperature.",
-      "ar": "[AR_PLACEHOLDER] Suitable for partial and complete respray at high temperature."
-    },
-    "images": [
-      "/products/kapci/dima-6056-slow-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-dima-6056-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-DIMA-6056",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "dima",
-      "6056"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "DIMA",
-    "kapciCode": "6056",
-    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/"
-  },
-  {
-    "id": "jah-latico-5200",
-    "slug": "latico-5200-pe-putty",
-    "name": {
-      "en": "Kapci Latico 5200 PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5200 PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is a general purpose putty based on polyester resins. It provides the best foundation for all…",
-      "ar": "[AR_PLACEHOLDER] is a general purpose putty based on polyester resins. It provides the best foundation for all…"
-    },
-    "images": [
-      "/products/kapci/latico-5200-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5200-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5200",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "latico",
-      "5200"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5200",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5220",
-    "slug": "latico-5220-pe-putty",
-    "name": {
-      "en": "Kapci Latico 5220 PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5220 PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "is a universal, general purpose polyester putty which combines the use over variety of substrates…",
-      "ar": "[AR_PLACEHOLDER] is a universal, general purpose polyester putty which combines the use over variety of substrates…"
-    },
-    "images": [
-      "/products/kapci/latico-5220-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5220-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5220",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "latico",
-      "5220"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5220",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
   },
   {
     "id": "jah-latico-5250",
@@ -5261,14 +1921,14 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5250-default",
+        "id": "jah-latico-5250-3-6kg",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "3.6 KG",
+          "ar": "3.6 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5250",
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5250-3.6KG",
         "inStock": false
       }
     ],
@@ -5304,13 +1964,13 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5300-default",
+        "id": "jah-latico-5300-std",
         "label": {
           "en": "Standard",
           "ar": "قياسي"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
+        "priceOnRequest": false,
         "sku": "JAH-LATICO-5300",
         "inStock": false
       }
@@ -5347,13 +2007,13 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5450-default",
+        "id": "jah-latico-5450-std",
         "label": {
           "en": "Standard",
           "ar": "قياسي"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
+        "priceOnRequest": false,
         "sku": "JAH-LATICO-5450",
         "inStock": false
       }
@@ -5369,393 +2029,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "LATICO",
     "kapciCode": "5450",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5100s",
-    "slug": "latico-5100s-bituminous-underbody-coating",
-    "name": {
-      "en": "Kapci Latico 5100S Bituminous Underbody Coating",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5100S Bituminous Underbody Coating"
-    },
-    "brand": "kapci",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "Bituminous underbody product designed to protect the car underbody from stone chipping and corrosion.",
-      "ar": "[AR_PLACEHOLDER] Bituminous underbody product designed to protect the car underbody from stone chipping and corrosion."
-    },
-    "images": [
-      "/products/kapci/latico-5100s-bituminous-underbody-coating.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5100s-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5100S",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "other",
-      "latico",
-      "5100s"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5100S",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5700",
-    "slug": "latico-5700-2k-acrylic-paint",
-    "name": {
-      "en": "Kapci Latico 5700 2K Acrylic Paint",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5700 2K Acrylic Paint"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a line of 2K acrylic paints used for repainting of vehicles. It is especially…",
-      "ar": "[AR_PLACEHOLDER] is a line of 2K acrylic paints used for repainting of vehicles. It is especially…"
-    },
-    "images": [
-      "/products/kapci/latico-5700-2k-acrylic-paint.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5700-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5700",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5700"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5700",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5710",
-    "slug": "latico-5710-2k-acrylic-paint",
-    "name": {
-      "en": "Kapci Latico 5710 2K Acrylic Paint",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5710 2K Acrylic Paint"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a line of 2K acrylic paints used for repainting of vehicles. It is especially…",
-      "ar": "[AR_PLACEHOLDER] is a line of 2K acrylic paints used for repainting of vehicles. It is especially…"
-    },
-    "images": [
-      "/products/kapci/latico-5710-2k-acrylic-paint.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5710-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5710",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5710"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5710",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5720",
-    "slug": "latico-5720-2k-acrylic-paint-ready-mixed",
-    "name": {
-      "en": "Kapci Latico 5720 2K Acrylic Paint — Ready Mixed",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5720 2K Acrylic Paint — Ready Mixed"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K acrylic-urethane ready mixed topcoat used for repainting…",
-      "ar": "[AR_PLACEHOLDER] is a 2K acrylic-urethane ready mixed topcoat used for repainting…"
-    },
-    "images": [
-      "/products/kapci/latico-5720-2k-acrylic-paint-ready-mixed.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5720-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5720",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5720"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5720",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5770",
-    "slug": "latico-5770-basecoat",
-    "name": {
-      "en": "Kapci Latico 5770 Basecoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5770 Basecoat"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a line of basecoat toners used for repainting of vehicles. It delivers solid, metallic…",
-      "ar": "[AR_PLACEHOLDER] is a line of basecoat toners used for repainting of vehicles. It delivers solid, metallic…"
-    },
-    "images": [
-      "/products/kapci/latico-5770-basecoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5770-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5770",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5770"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5770",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5780",
-    "slug": "latico-5780-basecoat-mixing",
-    "name": {
-      "en": "Kapci Latico 5780 Basecoat Mixing",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5780 Basecoat Mixing"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a line of basecoat toners used for repainting…",
-      "ar": "[AR_PLACEHOLDER] is a line of basecoat toners used for repainting…"
-    },
-    "images": [
-      "/products/kapci/latico-5780-basecoat-mixing.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5780-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5780",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5780"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5780",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5790",
-    "slug": "latico-5790-ready-mixed-basecoat-color",
-    "name": {
-      "en": "Kapci Latico 5790 Ready Mixed Basecoat Color",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5790 Ready Mixed Basecoat Color"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a line of ready mixed basecoat colors for repainting of vehicles. It…",
-      "ar": "[AR_PLACEHOLDER] is a line of ready mixed basecoat colors for repainting of vehicles. It…"
-    },
-    "images": [
-      "/products/kapci/latico-5790-ready-mixed-basecoat-color.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5790-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5790",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5790"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5790",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5795",
-    "slug": "latico-5795-ready-mixed-basecoat-color",
-    "name": {
-      "en": "Kapci Latico 5795 Ready Mixed Basecoat Color",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5795 Ready Mixed Basecoat Color"
-    },
-    "brand": "kapci",
-    "category": "spray-paints",
-    "subcategory": "",
-    "description": {
-      "en": "is a line of ready mixed basecoat colors for repainting of vehicles. It delivers solid, metallic.",
-      "ar": "[AR_PLACEHOLDER] is a line of ready mixed basecoat colors for repainting of vehicles. It delivers solid, metallic."
-    },
-    "images": [
-      "/products/kapci/latico-5795-ready-mixed-basecoat-color.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5795-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5795",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "spray-paints",
-      "latico",
-      "5795"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5795",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5455",
-    "slug": "latico-5455-2k-filler-hardener",
-    "name": {
-      "en": "Kapci Latico 5455 2K Filler Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5455 2K Filler Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Hardener for filler 5450.",
-      "ar": "[AR_PLACEHOLDER] Hardener for filler 5450."
-    },
-    "images": [
-      "/products/kapci/latico-5455-2k-filler-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5455-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5455",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "latico",
-      "5455"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5455",
     "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
   },
   {
@@ -5777,14 +2050,25 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5600-default",
+        "id": "jah-latico-5600-0-5lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5600",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5600-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5600-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5600-1LT",
         "inStock": false
       }
     ],
@@ -5820,14 +2104,25 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5610-default",
+        "id": "jah-latico-5610-0-5lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5610",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5610-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5610-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5610-1LT",
         "inStock": false
       }
     ],
@@ -5863,14 +2158,25 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5620-default",
+        "id": "jah-latico-5620-0-5lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5620",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5620-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5620-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5620-1LT",
         "inStock": false
       }
     ],
@@ -5906,14 +2212,25 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5550-default",
+        "id": "jah-latico-5550-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5550",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5550-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5550-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 145,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5550-5LT",
         "inStock": false
       }
     ],
@@ -5949,14 +2266,25 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5560-default",
+        "id": "jah-latico-5560-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5560",
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5560-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5560-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 145,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5560-5LT",
         "inStock": false
       }
     ],
@@ -5992,14 +2320,14 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5800-default",
+        "id": "jah-latico-5800-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5800",
+        "price": 60,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5800-1LT",
         "inStock": false
       }
     ],
@@ -6035,14 +2363,14 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5850-default",
+        "id": "jah-latico-5850-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5850",
+        "price": 60,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5850-1LT",
         "inStock": false
       }
     ],
@@ -6078,14 +2406,14 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5860-default",
+        "id": "jah-latico-5860-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5860",
+        "price": 60,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5860-1LT",
         "inStock": false
       }
     ],
@@ -6100,92 +2428,6 @@
     "createdAt": "2026-12-01",
     "kapciSystem": "LATICO",
     "kapciCode": "5860",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5900",
-    "slug": "latico-5900-2k-acrylic-clearcoat",
-    "name": {
-      "en": "Kapci Latico 5900 2K Acrylic Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5900 2K Acrylic Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K acrylic clearcoat suitable for application over basecoats. It offers high gloss, good …",
-      "ar": "[AR_PLACEHOLDER] is a 2K acrylic clearcoat suitable for application over basecoats. It offers high gloss, good …"
-    },
-    "images": [
-      "/products/kapci/latico-5900-2k-acrylic-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5900-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5900",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "latico",
-      "5900"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5900",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5920",
-    "slug": "latico-5920-2k-acrylic-clearcoat",
-    "name": {
-      "en": "Kapci Latico 5920 2K Acrylic Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5920 2K Acrylic Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "is a 2K acrylic clearcoat suitable for application over basecoats. It offers high gloss, good…",
-      "ar": "[AR_PLACEHOLDER] is a 2K acrylic clearcoat suitable for application over basecoats. It offers high gloss, good…"
-    },
-    "images": [
-      "/products/kapci/latico-5920-2k-acrylic-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5920-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5920",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "latico",
-      "5920"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5920",
     "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
   },
   {
@@ -6207,14 +2449,14 @@
     ],
     "variants": [
       {
-        "id": "jah-latico-5950-default",
+        "id": "jah-latico-5950-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5950",
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-LATICO-5950-1LT",
         "inStock": false
       }
     ],
@@ -6230,392 +2472,5 @@
     "kapciSystem": "LATICO",
     "kapciCode": "5950",
     "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5000",
-    "slug": "latico-5000-paste-fast-cut-compound",
-    "name": {
-      "en": "Kapci Latico 5000 Paste Fast Cut Compound",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5000 Paste Fast Cut Compound"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "is a paste fast cut compound used for the removal of overspray, signs of …",
-      "ar": "[AR_PLACEHOLDER] is a paste fast cut compound used for the removal of overspray, signs of …"
-    },
-    "images": [
-      "/products/kapci/latico-5000-paste-fast-cut-compound.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5000-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5000",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "latico",
-      "5000"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5000",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-latico-5050",
-    "slug": "latico-5050-wax-polish",
-    "name": {
-      "en": "Kapci Latico 5050 Wax Polish",
-      "ar": "[AR_PLACEHOLDER] Kapci Latico 5050 Wax Polish"
-    },
-    "brand": "kapci",
-    "category": "polishing",
-    "subcategory": "",
-    "description": {
-      "en": "is a wax Polish used to deliver a high gloss finish after applying compound Kapci K10, K15 compound or…",
-      "ar": "[AR_PLACEHOLDER] is a wax Polish used to deliver a high gloss finish after applying compound Kapci K10, K15 compound or…"
-    },
-    "images": [
-      "/products/kapci/latico-5050-wax-polish.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-latico-5050-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-LATICO-5050",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "polishing",
-      "latico",
-      "5050"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "LATICO",
-    "kapciCode": "5050",
-    "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
-  },
-  {
-    "id": "jah-refinix-rc-01",
-    "slug": "refinix-rc-01-rfx-adplast-1k-plastic-primer",
-    "name": {
-      "en": "Kapci Refinix RC-01 RFX Adplast 1K Plastic Primer",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-01 RFX Adplast 1K Plastic Primer"
-    },
-    "brand": "kapci",
-    "category": "primers",
-    "subcategory": "",
-    "description": {
-      "en": "1K primer for plastic. Used as a direct primer over a variety of plastics prior to applying any subsequent coat. Can be used at temperatures above 18°C.",
-      "ar": "[AR_PLACEHOLDER] 1K primer for plastic. Used as a direct primer over a variety of plastics prior to applying any subsequent coat. Can be used at temperatures above 18°C."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-01-rfx-adplast-1k-plastic-primer.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-01-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-01",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "primers",
-      "refinix",
-      "rc-01"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-01",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
-  },
-  {
-    "id": "jah-refinix-rc-20",
-    "slug": "refinix-rc-20-rfx-pe-putty",
-    "name": {
-      "en": "Kapci Refinix RC-20 RFX PE Putty",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-20 RFX PE Putty"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "General-purpose putty based on polyester resins. Provides the best foundation for all paint systems, combining easy application with easy sanding.",
-      "ar": "[AR_PLACEHOLDER] General-purpose putty based on polyester resins. Provides the best foundation for all paint systems, combining easy application with easy sanding."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-20-rfx-pe-putty.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-20-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-20",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "refinix",
-      "rc-20"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-20",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
-  },
-  {
-    "id": "jah-refinix-rc-24",
-    "slug": "refinix-rc-24-rfx-lightweight-body-filler",
-    "name": {
-      "en": "Kapci Refinix RC-24 RFX Lightweight Body Filler",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-24 RFX Lightweight Body Filler"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "Ultra-lightweight general purpose body filler with significantly lower specific weight than common body fillers.",
-      "ar": "[AR_PLACEHOLDER] Ultra-lightweight general purpose body filler with significantly lower specific weight than common body fillers."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-24-rfx-lightweight-body-filler.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-24-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-24",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "refinix",
-      "rc-24"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-24",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
-  },
-  {
-    "id": "jah-refinix-rc-55",
-    "slug": "refinix-rc-55-rfx-hardener",
-    "name": {
-      "en": "Kapci Refinix RC-55 RFX Hardener",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-55 RFX Hardener"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Polyisocyanate-based hardener for 2K products.",
-      "ar": "[AR_PLACEHOLDER] Polyisocyanate-based hardener for 2K products."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-55-rfx-hardener.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-55-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-55",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "refinix",
-      "rc-55"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-55",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
-  },
-  {
-    "id": "jah-refinix-rc-45",
-    "slug": "refinix-rc-45-normal-thinner",
-    "name": {
-      "en": "Kapci Refinix RC-45 Normal Thinner",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-45 Normal Thinner"
-    },
-    "brand": "kapci",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Universal thinner for Refinix products. Adjusts application viscosity at normal temperatures.",
-      "ar": "[AR_PLACEHOLDER] Universal thinner for Refinix products. Adjusts application viscosity at normal temperatures."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-45-normal-thinner.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-45-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-45",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "thinners",
-      "refinix",
-      "rc-45"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-45",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
-  },
-  {
-    "id": "jah-refinix-rc-46",
-    "slug": "refinix-rc-46-slow-thinner",
-    "name": {
-      "en": "Kapci Refinix RC-46 Slow Thinner",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-46 Slow Thinner"
-    },
-    "brand": "kapci",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Universal thinner for Refinix products. Adjusts application viscosity at high temperatures.",
-      "ar": "[AR_PLACEHOLDER] Universal thinner for Refinix products. Adjusts application viscosity at high temperatures."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-46-slow-thinner.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-46-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-46",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "thinners",
-      "refinix",
-      "rc-46"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-46",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
-  },
-  {
-    "id": "jah-refinix-rc-80",
-    "slug": "refinix-rc-80-2k-ms-clearcoat",
-    "name": {
-      "en": "Kapci Refinix RC-80 2K MS Clearcoat",
-      "ar": "[AR_PLACEHOLDER] Kapci Refinix RC-80 2K MS Clearcoat"
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "2K medium solids clearcoat.",
-      "ar": "[AR_PLACEHOLDER] 2K medium solids clearcoat."
-    },
-    "images": [
-      "/products/kapci/refinix-rc-80-2k-ms-clearcoat.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-refinix-rc-80-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-REFINIX-RC-80",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "refinix",
-      "rc-80"
-    ],
-    "example": false,
-    "createdAt": "2026-12-01",
-    "kapciSystem": "REFINIX",
-    "kapciCode": "RC-80",
-    "sourceUrl": "https://kapci.com/automotive-refinish-refinix/"
   }
 ]
