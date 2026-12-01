@@ -8,6 +8,8 @@
  *
  * askForPriceAll: true shows "Ask for price" (WhatsApp) instead of a price on every product
  * and turns off add to cart. Set it to false and run npm run import:catalog to show prices again.
+ * Exception: products in data/products-extra.json with priceOnRequest: false and price > 0 keep
+ * their owner-set prices even when askForPriceAll is true.
  */
 export const pricing = {
   askForPriceAll: true,

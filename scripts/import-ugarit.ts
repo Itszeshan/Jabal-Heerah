@@ -466,11 +466,20 @@ function main() {
       skipped.push(`${extra.id} ${extra.name.en} (id or slug already used)`);
       continue;
     }
-    const variants = extra.variants.map((variant) => ({
-      ...variant,
-      inStock: variant.inStock || stockIds.has(variant.id),
-      ...(pricing.askForPriceAll || variant.priceOnRequest || requestIds.has(variant.id) ? { price: 0, priceOnRequest: true } : {}),
-    }));
+    const variants = extra.variants.map((variant) => {
+      // Keep owner-set prices on extra products even when askForPriceAll is on.
+      const hasExplicitPrice =
+        variant.priceOnRequest === false && typeof variant.price === "number" && variant.price > 0;
+      const forceOnRequest =
+        requestIds.has(variant.id) ||
+        variant.priceOnRequest === true ||
+        (pricing.askForPriceAll && !hasExplicitPrice);
+      return {
+        ...variant,
+        inStock: variant.inStock || stockIds.has(variant.id),
+        ...(forceOnRequest ? { price: 0, priceOnRequest: true } : { price: variant.price, priceOnRequest: false }),
+      };
+    });
     products.push({
       ...extra,
       variants,

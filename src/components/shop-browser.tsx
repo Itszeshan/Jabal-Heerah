@@ -345,7 +345,11 @@ export function ShopBrowser({
                       ) : (
                         <p className="mt-auto pt-2 text-sm font-semibold tabular-nums">{priced}</p>
                       )}
-                      <p className="text-xs text-muted">{item.inStock ? common("inStock") : common("askAvailability")}</p>
+                      {item.price == null || item.inStock ? (
+                        <p className="text-xs text-muted">
+                          {item.inStock ? common("inStock") : common("askAvailability")}
+                        </p>
+                      ) : null}
                     </div>
                   </article>
                 );

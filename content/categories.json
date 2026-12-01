@@ -11,7 +11,7 @@
       "ar": "كلير كوت والمصلّبات التي تُخلط معه."
     },
     "featured": true,
-    "count": 24
+    "count": 36
   },
   {
     "id": "primers",
@@ -25,7 +25,7 @@
       "ar": "برايمر للمعدن العاري والبلاستيك والقطع بعد الإصلاح."
     },
     "featured": true,
-    "count": 5
+    "count": 10
   },
   {
     "id": "body-fillers",
@@ -39,7 +39,7 @@
       "ar": "معجون وحشو للخدوش وإصلاح القطع."
     },
     "featured": true,
-    "count": 10
+    "count": 20
   },
   {
     "id": "thinners",
@@ -53,7 +53,7 @@
       "ar": "ثنر للخلط وتنظيف مسدس الرش."
     },
     "featured": false,
-    "count": 9
+    "count": 18
   },
   {
     "id": "spray-paints",
@@ -179,6 +179,6 @@
       "ar": "منتجات لم تُوضع في رف آخر بعد."
     },
     "featured": false,
-    "count": 28
+    "count": 34
   }
 ]
