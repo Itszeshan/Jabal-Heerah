@@ -13,6 +13,9 @@ export async function ProductCard({ product, locale }: { product: Product; local
   const lowest = minPrice(product);
   const price = lowest == null ? "" : formatAed(lowest, locale);
   const priced = product.variants.length > 1 ? t("fromPrice", { price }) : price;
+  const inStock = productInStock(product);
+  // Hide "Ask for availability" when a price is already shown.
+  const showAvailability = lowest == null || inStock;
 
   return (
     <article className="shelf-card flex h-full flex-col">
@@ -36,12 +39,16 @@ export async function ProductCard({ product, locale }: { product: Product; local
         ) : (
           <p className="mt-auto pt-2 text-sm font-semibold tabular-nums">{priced}</p>
         )}
-        <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
-          <span>{productInStock(product) ? t("inStock") : t("askAvailability")}</span>
-          {product.example ? (
-            <span className="bg-charcoal px-1.5 py-0.5 font-semibold text-white">{t("example")}</span>
-          ) : null}
-        </p>
+        {showAvailability || product.example ? (
+          <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
+            {showAvailability ? (
+              <span>{inStock ? t("inStock") : t("askAvailability")}</span>
+            ) : null}
+            {product.example ? (
+              <span className="bg-charcoal px-1.5 py-0.5 font-semibold text-white">{t("example")}</span>
+            ) : null}
+          </p>
+        ) : null}
       </div>
     </article>
   );
