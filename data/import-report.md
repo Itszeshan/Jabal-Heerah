@@ -1,13 +1,13 @@
 # Catalog import
 
-Date: 2026-11-18
+Date: 2026-12-01
 
 - Source rows: 1285
-- Products written: 1228
-- Visible in the shop: 850
+- Products written: 1371
+- Visible in the shop: 993
 - Hidden: 378
 - Variant groups: 32
-- Skipped (price was zero or below): 2
+- Skipped (price was zero or below): 4
 - New items: 0
 - Removed from the latest list and hidden: 0
 - Prices changed since the last import: 0
@@ -19,19 +19,19 @@ None. Every source category is in data/category-map.json.
 
 ## Category counts
 
-- Clear coats & hardeners: 24
-- Primers: 5
-- Body fillers & putty: 10
-- Thinners: 9
-- Spray paints & aerosols: 14
+- Clear coats & hardeners: 63
+- Primers: 17
+- Body fillers & putty: 42
+- Thinners: 23
+- Spray paints & aerosols: 36
 - Abrasives & sanding: 41
 - Masking tapes & paper: 25
-- Polishing compounds & pads: 143
+- Polishing compounds & pads: 152
 - Spray guns & tools: 51
 - PPE & safety: 0
 - Car care & detailing: 499
 - Bed liners: 1
-- Other: 28
+- Other: 43
 
 ## Prices changed
 
@@ -41,6 +41,8 @@ None.
 
 - 565 MEIJI DS-3 AIR DUSTER  (0.00)
 - 964 RUPES BigFoot Wall Mount Tool Polisher Holder (-2.00)
+- jah-kapci-3100 Kapci 3100 Matt 2K MS Clearcoat (id or slug already used)
+- jah-kapci-k40 Kapci K40 Medium Cut Compound (id or slug already used)
 
 ## Images
 
