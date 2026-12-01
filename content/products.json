@@ -15450,14 +15450,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-3150-default",
+        "id": "jah-kapci-3150-1lt",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 Litre",
+          "ar": "1 لتر"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-3150",
+        "price": 55,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-3150-1LT",
         "inStock": false
       }
     ],
@@ -15582,14 +15582,14 @@
     ],
     "variants": [
       {
-        "id": "jah-kapci-365-default",
+        "id": "jah-kapci-365-2kg",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2 KG",
+          "ar": "2 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-365",
+        "price": 50,
+        "priceOnRequest": false,
+        "sku": "JAH-KAPCI-365-2KG",
         "inStock": false
       }
     ],
