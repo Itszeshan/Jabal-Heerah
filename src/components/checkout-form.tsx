@@ -12,6 +12,7 @@ import { saveOrder } from "@/lib/orders";
 import { normalizeUaeMobile } from "@/lib/phone";
 import { track } from "@/lib/tracking";
 import { utmSourceLine } from "@/lib/utm";
+import { orderTotals } from "@/lib/vat";
 import { buildOrderMessage, makeOrderRef, waUrl, type OrderDraft } from "@/lib/whatsapp";
 import type { Locale } from "@/types/content";
 import { buttonClass, fieldClass } from "./ui";
@@ -22,7 +23,9 @@ export function CheckoutForm() {
   const common = useTranslations("common");
   const locale = useLocale() as Locale;
   const router = useRouter();
-  const { lines, subtotal } = useCart();
+  const { lines, subtotal, clear } = useCart();
+  const totals = orderTotals(subtotal);
+  const vatRatePct = Math.round(site.vatRate * 100);
   const [fulfilment, setFulfilment] = useState<"pickup" | "delivery">("pickup");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [pending, setPending] = useState(false);
@@ -37,7 +40,7 @@ export function CheckoutForm() {
     if (!hydrated || !lines.length || tracked.current) return;
     tracked.current = true;
     track("begin_checkout", {
-      value: subtotal,
+      value: orderTotals(subtotal).total,
       num_items: lines.reduce((sum, line) => sum + line.qty, 0),
       content_ids: lines.map((line) => line.sku || line.productId),
       content_type: "product",
@@ -82,7 +85,9 @@ export function CheckoutForm() {
             : line.variantLabel.en;
         return { name: itemName, variant, qty: line.qty, lineTotal: line.price * line.qty };
       }),
-      subtotal,
+      subtotal: totals.subtotal,
+      vat: totals.vat,
+      total: totals.total,
       source: utmSourceLine(),
       samplePrices: lines.some((line) => line.example),
     };
@@ -91,11 +96,12 @@ export function CheckoutForm() {
     saveOrder({ ...draft, createdAt: new Date().toISOString(), message, url });
     track("generate_lead", {
       content_name: draft.ref,
-      value: subtotal,
+      value: totals.total,
       content_ids: lines.map((line) => line.sku || line.productId),
       content_type: "product",
     });
     setPending(true);
+    clear();
     window.open(url, "_blank", "noopener,noreferrer");
     router.push(`/checkout/confirmation?ref=${encodeURIComponent(draft.ref)}`);
   }
@@ -195,11 +201,23 @@ export function CheckoutForm() {
             </li>
           ))}
         </ul>
-        <p className="mt-3 flex justify-between border-t border-line pt-3 text-sm font-semibold">
-          <span>{cart("subtotal")}</span>
-          <span>{formatAed(subtotal, locale)}</span>
-        </p>
-        <p className="mt-2 text-sm text-muted">{site.pricesIncludeVat ? common("vatIncluded") : common("vatExcluded")}</p>
+        <div className="mt-3 grid gap-2 border-t border-line pt-3 text-sm">
+          <div className="grid gap-1">
+            <p className="flex justify-between gap-3">
+              <span>{cart("subtotal")}</span>
+              <span>{formatAed(totals.subtotal, locale)}</span>
+            </p>
+            <p className="text-muted">{site.pricesIncludeVat ? common("vatIncluded") : common("vatExcluded")}</p>
+          </div>
+          <p className="flex justify-between gap-3">
+            <span>{cart("vat", { rate: vatRatePct })}</span>
+            <span>{formatAed(totals.vat, locale)}</span>
+          </p>
+          <p className="flex justify-between gap-3 font-semibold">
+            <span>{cart("grandTotal")}</span>
+            <span>{formatAed(totals.total, locale)}</span>
+          </p>
+        </div>
         {lines.some((line) => line.example) ? <p className="mt-3 text-sm">{t("sampleWarning")}</p> : null}
       </aside>
     </form>

@@ -7,6 +7,7 @@ import { Link } from "@/i18n/navigation";
 import { text } from "@/lib/text";
 import { useCart } from "@/lib/cart";
 import { formatAed } from "@/lib/format";
+import { orderTotals } from "@/lib/vat";
 import type { Locale } from "@/types/content";
 import { buttonClass } from "./ui";
 
@@ -15,6 +16,8 @@ export function CartView() {
   const common = useTranslations("common");
   const locale = useLocale() as Locale;
   const { lines, subtotal, setQty, remove } = useCart();
+  const totals = orderTotals(subtotal);
+  const vatRatePct = Math.round(site.vatRate * 100);
   const hydrated = useSyncExternalStore(
     () => () => {},
     () => true,
@@ -72,11 +75,23 @@ export function CartView() {
         ))}
       </ul>
       <aside className="h-fit border border-line bg-white p-4">
-        <p className="flex items-center justify-between gap-4 text-sm">
-          <span>{t("subtotal")}</span>
-          <span className="font-semibold">{formatAed(subtotal, locale)}</span>
-        </p>
-        <p className="mt-2 text-sm text-muted">{site.pricesIncludeVat ? common("vatIncluded") : common("vatExcluded")}</p>
+        <div className="grid gap-2 text-sm">
+          <div className="grid gap-1">
+            <p className="flex items-center justify-between gap-4">
+              <span>{t("subtotal")}</span>
+              <span>{formatAed(totals.subtotal, locale)}</span>
+            </p>
+            <p className="text-muted">{site.pricesIncludeVat ? common("vatIncluded") : common("vatExcluded")}</p>
+          </div>
+          <p className="flex items-center justify-between gap-4">
+            <span>{t("vat", { rate: vatRatePct })}</span>
+            <span>{formatAed(totals.vat, locale)}</span>
+          </p>
+          <p className="flex items-center justify-between gap-4 border-t border-line pt-2 font-semibold">
+            <span>{t("grandTotal")}</span>
+            <span>{formatAed(totals.total, locale)}</span>
+          </p>
+        </div>
         {lines.some((line) => line.example) ? <p className="mt-3 text-sm">{common("sampleBanner")}</p> : null}
         <Link href="/checkout" className={buttonClass("primary", "mt-4 w-full")}>
           {t("checkout")}

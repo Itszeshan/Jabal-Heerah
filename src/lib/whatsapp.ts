@@ -1,5 +1,6 @@
 import { site } from "../../config/site";
 import { formatAedPlain } from "./format";
+import { orderTotals } from "./vat";
 
 export type OrderItem = {
   name: string;
@@ -17,7 +18,10 @@ export type OrderDraft = {
   time?: string;
   notes?: string;
   items: OrderItem[];
+  /** Product prices only (before VAT when prices exclude VAT). */
   subtotal: number;
+  vat?: number;
+  total?: number;
   source?: string;
   samplePrices?: boolean;
 };
@@ -56,7 +60,13 @@ export function buildOrderMessage(order: OrderDraft): string {
       `${index + 1}. ${clean(item.name)} - ${clean(item.variant)} x ${item.qty} = AED ${formatAedPlain(item.lineTotal)}`,
     );
   });
-  lines.push(`Subtotal: AED ${formatAedPlain(order.subtotal)}`);
+  const totals = orderTotals(order.subtotal);
+  const vat = order.vat ?? totals.vat;
+  const total = order.total ?? totals.total;
+  const vatPct = Math.round(site.vatRate * 100);
+  lines.push(`Subtotal: AED ${formatAedPlain(totals.subtotal)}`);
+  lines.push(`VAT ${vatPct}%: AED ${formatAedPlain(vat)}`);
+  lines.push(`Grand total: AED ${formatAedPlain(total)}`);
   if (order.notes) lines.push(`Notes: ${clean(order.notes)}`);
   if (order.samplePrices) {
     lines.push("Sample prices: example catalogue, confirm with the shop");

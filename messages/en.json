@@ -160,6 +160,8 @@
     "empty": "Your cart is empty.",
     "emptyCta": "Shop products",
     "subtotal": "Subtotal",
+    "vat": "VAT {rate}%",
+    "grandTotal": "Grand total",
     "checkout": "Checkout",
     "remove": "Remove",
     "continue": "Continue shopping",
@@ -189,11 +191,11 @@
   },
   "confirmation": {
     "title": "Order ready to send",
-    "body": "WhatsApp should have opened with this order. If it did not, send it again. The cart stays until you confirm.",
+    "body": "WhatsApp should have opened with this order. If it did not, send it again.",
     "ref": "Reference",
     "resend": "Resend on WhatsApp",
     "sent": "I sent it",
-    "cleared": "Cart cleared. The shop has the message if you sent it.",
+    "cleared": "Your cart has been cleared.",
     "missing": "That order is not saved on this phone.",
     "backCart": "Back to cart",
     "backShop": "Back to shop"

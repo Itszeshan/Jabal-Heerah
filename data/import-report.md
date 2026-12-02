@@ -1,11 +1,11 @@
 # Catalog import
 
-Date: 2026-11-22
+Date: 2026-12-02
 
 - Source rows: 1285
-- Products written: 1260
-- Visible in the shop: 874
-- Hidden: 386
+- Products written: 1324
+- Visible in the shop: 926
+- Hidden: 398
 - Variant groups: 32
 - Skipped (price was zero or below): 2
 - New items: 0
@@ -19,19 +19,19 @@ None. Every source category is in data/category-map.json.
 
 ## Category counts
 
-- Clear coats & hardeners: 28
-- Primers: 15
-- Body fillers & putty: 14
-- Thinners: 17
-- Spray paints & aerosols: 17
+- Clear coats & hardeners: 47
+- Primers: 26
+- Body fillers & putty: 26
+- Thinners: 29
+- Spray paints & aerosols: 11
 - Abrasives & sanding: 41
-- Masking tapes & paper: 19
+- Masking tapes & paper: 16
 - Polishing compounds & pads: 143
 - Spray guns & tools: 51
 - PPE & safety: 0
 - Car care & detailing: 499
 - Bed liners: 1
-- Other: 29
+- Other: 36
 
 ## Prices changed
 

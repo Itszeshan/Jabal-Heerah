@@ -50,12 +50,12 @@
   {
     "id": "challanger",
     "slug": "challanger",
-    "name": "Challanger",
+    "name": "Challenger",
     "description": {
       "en": "",
       "ar": ""
     },
-    "count": 0,
+    "count": 6,
     "logo": "/brands/challanger.webp",
     "logoBackground": "light"
   },
@@ -67,20 +67,8 @@
       "en": "",
       "ar": ""
     },
-    "count": 27,
+    "count": 28,
     "logo": "/brands/devilbiss.webp",
-    "logoBackground": "light"
-  },
-  {
-    "id": "dewalt",
-    "slug": "dewalt",
-    "name": "Dewalt",
-    "description": {
-      "en": "",
-      "ar": ""
-    },
-    "count": 2,
-    "logo": "/brands/dewalt.webp",
     "logoBackground": "light"
   },
   {
@@ -96,6 +84,18 @@
     "logoBackground": "light"
   },
   {
+    "id": "doctor",
+    "slug": "doctor",
+    "name": "Doctor",
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "count": 2,
+    "logo": "/brands/doctor.webp",
+    "logoBackground": "light"
+  },
+  {
     "id": "e2",
     "slug": "e2",
     "name": "E2",
@@ -103,7 +103,9 @@
       "en": "",
       "ar": ""
     },
-    "count": 0
+    "count": 2,
+    "logo": "/brands/e2.webp",
+    "logoBackground": "light"
   },
   {
     "id": "easicoat",
@@ -166,6 +168,16 @@
     "logoBackground": "light"
   },
   {
+    "id": "gmsa",
+    "slug": "gmsa",
+    "name": "GMSA",
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "count": 1
+  },
+  {
     "id": "italco",
     "slug": "italco",
     "name": "Italco",
@@ -178,6 +190,16 @@
     "logoBackground": "light"
   },
   {
+    "id": "knm",
+    "slug": "knm",
+    "name": "K&M",
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "count": 0
+  },
+  {
     "id": "kapci",
     "slug": "kapci",
     "name": "Kapci",
@@ -185,19 +207,9 @@
       "en": "",
       "ar": ""
     },
-    "count": 14,
+    "count": 58,
     "logo": "/brands/kapci.webp",
     "logoBackground": "light"
-  },
-  {
-    "id": "knm",
-    "slug": "knm",
-    "name": "KnM",
-    "description": {
-      "en": "",
-      "ar": ""
-    },
-    "count": 0
   },
   {
     "id": "liberty",
@@ -207,7 +219,7 @@
       "en": "",
       "ar": ""
     },
-    "count": 0,
+    "count": 2,
     "logo": "/brands/liberty.webp",
     "logoBackground": "light"
   },
@@ -315,19 +327,9 @@
       "en": "",
       "ar": ""
     },
-    "count": 0,
+    "count": 5,
     "logo": "/brands/numix.webp",
     "logoBackground": "dark"
-  },
-  {
-    "id": "other",
-    "slug": "other",
-    "name": "Other",
-    "description": {
-      "en": "",
-      "ar": ""
-    },
-    "count": 11
   },
   {
     "id": "polikor",
@@ -359,7 +361,7 @@
       "en": "",
       "ar": ""
     },
-    "count": 0,
+    "count": 1,
     "logo": "/brands/ritver.webp",
     "logoBackground": "light"
   },
@@ -441,6 +443,18 @@
     },
     "count": 91,
     "logo": "/brands/sonax.webp",
+    "logoBackground": "light"
+  },
+  {
+    "id": "speed",
+    "slug": "speed",
+    "name": "Speed",
+    "description": {
+      "en": "",
+      "ar": ""
+    },
+    "count": 1,
+    "logo": "/brands/speed.webp",
     "logoBackground": "light"
   },
   {

@@ -8179,8 +8179,7 @@
           "en": "3 INCH",
           "ar": "3 INCH"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 80,
         "sku": "JAH-997",
         "inStock": false
       }
@@ -8219,8 +8218,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 70,
         "sku": "JAH-1138",
         "inStock": false
       }
@@ -8258,8 +8256,7 @@
           "en": "500 ML",
           "ar": "500 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 70,
         "sku": "JAH-249",
         "inStock": false
       }
@@ -8298,8 +8295,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 55,
         "sku": "JAH-1141",
         "inStock": false
       }
@@ -8337,8 +8333,7 @@
           "en": "500 ML",
           "ar": "500 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 50,
         "sku": "JAH-252",
         "inStock": false
       }
@@ -8377,8 +8372,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 65,
         "sku": "JAH-1137",
         "inStock": false
       }
@@ -8416,8 +8410,7 @@
           "en": "10710 GAL",
           "ar": "10710 GAL"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 170,
         "sku": "JAH-253",
         "inStock": false
       }
@@ -8456,8 +8449,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 55,
         "sku": "JAH-1140",
         "inStock": false
       }
@@ -8495,8 +8487,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 75,
         "sku": "JAH-1136",
         "inStock": false
       }
@@ -8534,8 +8525,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 85,
         "sku": "JAH-1142",
         "inStock": false
       }
@@ -8573,8 +8563,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 75,
         "sku": "JAH-998",
         "inStock": false
       }
@@ -8612,8 +8601,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 70,
         "sku": "JAH-248",
         "inStock": false
       }
@@ -8651,8 +8639,7 @@
           "en": "623 G",
           "ar": "623 G"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 70,
         "sku": "JAH-250",
         "inStock": false
       }
@@ -8691,8 +8678,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 75,
         "sku": "JAH-251",
         "inStock": false
       }
@@ -9838,6 +9824,270 @@
     "createdAt": "2026-10-13"
   },
   {
+    "id": "jah-challanger-ch7000-low-voc-reducer",
+    "slug": "challanger-ch7000-low-voc-reducer",
+    "name": {
+      "en": "Challenger CH7000 Low VOC Reducer",
+      "ar": "تشالنجر CH7000 لو فوك ريديوسر"
+    },
+    "brand": "challanger",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Challenger (Axalta) CH7000 Low VOC reducer / thinner for Challenger VOC systems. 1 US Gallon (3.785 L). Refer to the TDS for mix ratios; replace the cap after use.",
+      "ar": "ريديوسر / ثنر لو فوك تشالنجر (أكسالتا) CH7000 لأنظمة VOC. جالون أمريكي واحد (3.785 لتر). نسب الخلط حسب ورقة البيانات الفنية؛ أعد الغطاء بعد الاستخدام."
+    },
+    "images": [
+      "/products/challanger-ch7000-low-voc-reducer.webp"
+    ],
+    "variants": [
+      {
+        "id": "challanger-ch7000-low-voc-reducer",
+        "label": {
+          "en": "1 US Gallon (3.785 L)",
+          "ar": "جالون أمريكي (3.785 لتر)"
+        },
+        "price": 75,
+        "sku": "JAH-CHALLANGER-CH7000-1USG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "challanger",
+      "challenger",
+      "axalta",
+      "thinners",
+      "ch7000",
+      "reducer",
+      "voc"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
+  },
+  {
+    "id": "jah-challanger-cl119i-fast-clear-hardener",
+    "slug": "challanger-cl119i-fast-clear-hardener",
+    "name": {
+      "en": "Challenger CL119i 2K Fast Clear & Hardener",
+      "ar": "تشالنجر CL119i كلير فاست 2K وهاردنر"
+    },
+    "brand": "challanger",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Challenger (Axalta) CL119i 2K Fast Clear kit with matching CL119i hardener. Mix 4:1 + 10–15% reducer. Pot life 1.5–2 hrs. Spray 1.3–1.5 mm at 2.0 bar; 2 coats (40–50 µm), flash 5–10 min. Dry 30 min at 60°C or 12 h at 20°C. Follow the TDS.",
+      "ar": "طقم كلير فاست 2K تشالنجر (أكسالتا) CL119i مع هاردنر مطابق. نسبة الخلط 4:1 + 10–15٪ ثنر. صلاحية المزيج 1.5–2 ساعة. رش 1.3–1.5 مم عند 2.0 بار؛ طبقتان (40–50 ميكرون)، تجفيف أولي 5–10 دقائق. جفاف 30 دقيقة عند 60°م أو 12 ساعة عند 20°م. اتبع ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/challanger-cl119i-fast-clear-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "challanger-cl119i-fast-clear-hardener",
+        "label": {
+          "en": "Clear + hardener",
+          "ar": "كلير + هاردنر"
+        },
+        "price": 130,
+        "sku": "JAH-CHALLANGER-CL119I",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "challanger",
+      "challenger",
+      "axalta",
+      "clear-coats",
+      "cl119i",
+      "2k",
+      "fast",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
+  },
+  {
+    "id": "jah-challanger-cl240-hs-appearance-clear-hardener",
+    "slug": "challanger-cl240-hs-appearance-clear-hardener",
+    "name": {
+      "en": "Challenger CL240 2K HS Appearance Clear & CL640 Hardener Fast",
+      "ar": "تشالنجر CL240 كلير مظهر إتش إس 2K وهاردنر CL640 فاست"
+    },
+    "brand": "challanger",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Challenger (Axalta) CL240 2K HS Appearance Clear with CL640 Hardener Fast. Mix 2:1 + 10% reducer. Spray 1.2–1.4 mm at 2.0 bar; 2 coats (55–65 µm), flash 5 min. Dry 6–8 h at 20°C or bake 20–30 min at 60–65°C. Follow the TDS.",
+      "ar": "كلير مظهر إتش إس 2K تشالنجر (أكسالتا) CL240 مع هاردنر فاست CL640. نسبة الخلط 2:1 + 10٪ ثنر. رش 1.2–1.4 مم عند 2.0 بار؛ طبقتان (55–65 ميكرون)، تجفيف أولي 5 دقائق. جفاف 6–8 ساعات عند 20°م أو خبز 20–30 دقيقة عند 60–65°م. اتبع ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/challanger-cl240-hs-appearance-clear-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "challanger-cl240-hs-appearance-clear-hardener",
+        "label": {
+          "en": "Clear + hardener",
+          "ar": "كلير + هاردنر"
+        },
+        "price": 90,
+        "sku": "JAH-CHALLANGER-CL240-CL640",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "challanger",
+      "challenger",
+      "axalta",
+      "clear-coats",
+      "cl240",
+      "cl640",
+      "hs",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
+  },
+  {
+    "id": "jah-challanger-cl4000-wash-primer-filler",
+    "slug": "challanger-cl4000-wash-primer-filler",
+    "name": {
+      "en": "Challenger CL4000 1K Wash Primer Filler",
+      "ar": "تشالنجر CL4000 واش برايمر فيلر 1K"
+    },
+    "brand": "challanger",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Challenger (Axalta) CL4000 VOC System 1K wash primer filler for preparing bare metal and panels before topcoat. Follow the product data sheet for application and flash times.",
+      "ar": "واش برايمر فيلر 1K من نظام VOC تشالنجر (أكسالتا) CL4000 لتجهيز المعدن العاري والألواح قبل الطلاء النهائي. التطبيق وأوقات التجفيف حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/challanger-cl4000-wash-primer-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "challanger-cl4000-wash-primer-filler",
+        "label": {
+          "en": "1K wash primer filler",
+          "ar": "واش برايمر فيلر 1K"
+        },
+        "price": 80,
+        "sku": "JAH-CHALLANGER-CL4000",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "challanger",
+      "challenger",
+      "axalta",
+      "primers",
+      "cl4000",
+      "wash-primer",
+      "1k",
+      "voc"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
+  },
+  {
+    "id": "jah-challanger-cl4100-plastic-primer",
+    "slug": "challanger-cl4100-plastic-primer",
+    "name": {
+      "en": "Challenger CL4100 1K VOC Plastic Primer",
+      "ar": "تشالنجر CL4100 برايمر بلاستيك 1K"
+    },
+    "brand": "challanger",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Challenger (Axalta) CL4100 1K VOC plastic primer for plastic parts. Spray 1.3–1.5 mm at 2.0 bar; 1–2 coats at 5–10 µm; dry till flat. Follow the product data sheet.",
+      "ar": "برايمر بلاستيك 1K من تشالنجر (أكسالتا) CL4100 لقطع البلاستيك. رش 1.3–1.5 مم عند 2.0 بار؛ 1–2 طبقة بسمك 5–10 ميكرون؛ جفاف حتى يصبح سطحاً مستوياً. اتبع ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/challanger-cl4100-plastic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "challanger-cl4100-plastic-primer",
+        "label": {
+          "en": "1K plastic primer",
+          "ar": "برايمر بلاستيك 1K"
+        },
+        "price": 95,
+        "sku": "JAH-CHALLANGER-CL4100",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "challanger",
+      "challenger",
+      "axalta",
+      "primers",
+      "cl4100",
+      "plastic",
+      "1k",
+      "voc"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
+  },
+  {
+    "id": "jah-challanger-cl490-hs-speed-filler-hardener",
+    "slug": "challanger-cl490-hs-speed-filler-hardener",
+    "name": {
+      "en": "Challenger CL490 2K HS Speed Filler & CL640 Hardener Fast",
+      "ar": "تشالنجر CL490 سبيد فيلر إتش إس 2K وهاردنر CL640 فاست"
+    },
+    "brand": "challanger",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Challenger (Axalta) CL490 2K HS Speed Filler with CL640 Hardener Fast. Mix 4:1:1–1.5. Pot life 60–90 min at 20°C. Spray 1.6–1.8 mm at 2.0 bar; 1–3 coats (80–200 µm). Dry 45–120 min at 20°C or IR 5–15 min. Follow the TDS.",
+      "ar": "سبيد فيلر إتش إس 2K تشالنجر (أكسالتا) CL490 مع هاردنر فاست CL640. نسبة الخلط 4:1:1–1.5. صلاحية المزيج 60–90 دقيقة عند 20°م. رش 1.6–1.8 مم عند 2.0 بار؛ 1–3 طبقات (80–200 ميكرون). جفاف 45–120 دقيقة عند 20°م أو أشعة تحت حمراء 5–15 دقيقة. اتبع ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/challanger-cl490-hs-speed-filler-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "challanger-cl490-hs-speed-filler-hardener",
+        "label": {
+          "en": "Filler + hardener",
+          "ar": "فيلر + هاردنر"
+        },
+        "price": 75,
+        "sku": "JAH-CHALLANGER-CL490-CL640",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "challanger",
+      "challenger",
+      "axalta",
+      "primers",
+      "cl490",
+      "cl640",
+      "speed-filler",
+      "hs",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
+  },
+  {
     "id": "jah-748",
     "slug": "clay-4cr-6290",
     "name": {
@@ -9913,7 +10163,7 @@
       "400 ML"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -9953,7 +10203,7 @@
       "400 ML"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -9993,7 +10243,7 @@
       "400 ML"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -10033,7 +10283,7 @@
       "400 ML"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -10073,7 +10323,7 @@
       "400 ML"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -10113,7 +10363,7 @@
       "400 ML"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -10309,7 +10559,7 @@
       "1.3 MM"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -10336,8 +10586,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 449,
         "sku": "JAH-35",
         "inStock": false
       }
@@ -10375,8 +10624,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2799,
         "sku": "JAH-850",
         "inStock": false
       }
@@ -10414,8 +10662,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2349,
         "sku": "JAH-842",
         "inStock": false
       }
@@ -10454,8 +10701,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2330,
         "sku": "JAH-844",
         "inStock": false
       }
@@ -10494,8 +10740,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2349,
         "sku": "JAH-845",
         "inStock": false
       }
@@ -10534,8 +10779,7 @@
           "en": "1.2 MM",
           "ar": "1.2 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2880,
         "sku": "JAH-548",
         "inStock": false
       }
@@ -10574,8 +10818,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2349,
         "sku": "JAH-66",
         "inStock": false
       }
@@ -10614,8 +10857,7 @@
           "en": "1.2 MM",
           "ar": "1.2 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2349,
         "sku": "JAH-848",
         "inStock": false
       }
@@ -10654,8 +10896,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2790,
         "sku": "JAH-849",
         "inStock": false
       }
@@ -10693,8 +10934,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2499,
         "sku": "JAH-74",
         "inStock": false
       }
@@ -10733,8 +10973,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2299,
         "sku": "JAH-549",
         "inStock": false
       }
@@ -10773,8 +11012,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2890,
         "sku": "JAH-36",
         "inStock": false
       }
@@ -10813,8 +11051,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2299,
         "sku": "JAH-550",
         "inStock": false
       }
@@ -10853,8 +11090,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1849,
         "sku": "JAH-853",
         "inStock": false
       }
@@ -10892,8 +11128,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1849,
         "sku": "JAH-851",
         "inStock": false
       }
@@ -10932,8 +11167,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1849,
         "sku": "JAH-852",
         "inStock": false
       }
@@ -10972,8 +11206,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1399,
         "sku": "JAH-551",
         "inStock": false
       }
@@ -11011,8 +11244,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1849,
         "sku": "JAH-552",
         "inStock": false
       }
@@ -11050,8 +11282,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1709,
         "sku": "JAH-846",
         "inStock": false
       }
@@ -11089,8 +11320,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1709,
         "sku": "JAH-847",
         "inStock": false
       }
@@ -11128,8 +11358,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2799,
         "sku": "JAH-841",
         "inStock": false
       }
@@ -11167,8 +11396,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2799,
         "sku": "JAH-843",
         "inStock": false
       }
@@ -11181,6 +11409,47 @@
     "example": false,
     "hidden": false,
     "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-devilbiss-gti-pro-lite-dig-te10-blu",
+    "slug": "devilbiss-spray-gun-gti-pro-lite-dig-te10-12-13-blu",
+    "name": {
+      "en": "DeVilbiss Spray Gun GTI Pro Lite Dig TE10 1.2-1.3 Blu",
+      "ar": "ديفيلبيس سبراي غن GTI Pro Lite Dig TE10 1.2-1.3 أزرق"
+    },
+    "brand": "devilbiss",
+    "category": "spray-guns",
+    "subcategory": "",
+    "description": {
+      "en": "DeVilbiss GTI Pro Lite Dig TE10 spray gun in blue, tip sizes 1.2–1.3 mm. Professional gravity spray gun for automotive refinish. Ask on WhatsApp for current price and availability.",
+      "ar": "سبراي غن ديفيلبيس GTI Pro Lite Dig TE10 لون أزرق، فوهات 1.2–1.3 مم. مسدس رش احترافي لطلاء السيارات. السعر والتوفر عبر واتساب."
+    },
+    "images": [
+      "/products/devilbiss-spray-gun-gti-pro-lite-dig-te10-12-13-blu.webp"
+    ],
+    "variants": [
+      {
+        "id": "devilbiss-gti-pro-lite-dig-te10-blu",
+        "label": {
+          "en": "1.2-1.3 mm Blue",
+          "ar": "1.2-1.3 مم أزرق"
+        },
+        "price": 2099,
+        "sku": "JAH-DEVILBISS-GTI-PRO-LITE-BLU",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "devilbiss",
+      "spray-guns",
+      "gti-pro-lite",
+      "te10",
+      "blue"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
   },
   {
     "id": "jah-854",
@@ -11206,8 +11475,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2099,
         "sku": "JAH-854",
         "inStock": false
       }
@@ -11245,8 +11513,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 2099,
         "sku": "JAH-855",
         "inStock": false
       }
@@ -11257,7 +11524,7 @@
       "spray-guns"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -11284,8 +11551,7 @@
           "en": "1.8 MM",
           "ar": "1.8 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1350,
         "sku": "JAH-553",
         "inStock": false
       }
@@ -11324,8 +11590,7 @@
           "en": "0.8 MM",
           "ar": "0.8 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1399,
         "sku": "JAH-554",
         "inStock": false
       }
@@ -11364,8 +11629,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1449,
         "sku": "JAH-38",
         "inStock": false
       }
@@ -11416,7 +11680,7 @@
       "9 INCH"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -11590,6 +11854,99 @@
     ],
     "example": false,
     "createdAt": "2026-11-22",
+    "hidden": false
+  },
+  {
+    "id": "jah-doctor-hs3000-clearcoat-hardener",
+    "slug": "doctor-hs3000-clearcoat-hardener",
+    "name": {
+      "en": "Doctor HS 3000 Clear Coat & HS 3003 Hardener",
+      "ar": "دكتور HS 3000 كلير كوت و HS 3003 هاردنر"
+    },
+    "brand": "doctor",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Doctor Paint premium automotive clear coat kit: HS 3000 Clear Coat (1 L) with HS 3003 2K Clear Coat Hardener (0.5 L). High-solids gloss finish for car bodies. Follow the product data sheet for mix ratio and application.",
+      "ar": "طقم كلير كوت احترافي من دكتور بينت: كلير كوت HS 3000 (1 لتر) مع هاردنر كلير كوت 2K HS 3003 (0.5 لتر). طلاء لامع عالي المواد الصلبة لهياكل السيارات. نسبة الخلط والتطبيق حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/doctor-hs3000-clearcoat-hardener.webp",
+      "/products/doctor-hs3000-clearcoat-hardener-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "doctor-hs3000-clearcoat-hardener",
+        "label": {
+          "en": "1 L + 0.5 L",
+          "ar": "1 لتر + 0.5 لتر"
+        },
+        "price": 55,
+        "sku": "JAH-DOCTOR-HS3000-HS3003",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "doctor",
+      "clear-coats",
+      "hs-3000",
+      "hs-3003",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-23",
+    "hidden": false
+  },
+  {
+    "id": "jah-doctor-rubbing-compound",
+    "slug": "doctor-rubbing-compound-heavy-cut",
+    "name": {
+      "en": "Doctor Rubbing Compound Heavy Cut 100",
+      "ar": "دكتور ربنج كومباوند هيفي كت 100"
+    },
+    "brand": "doctor",
+    "category": "polishing",
+    "subcategory": "",
+    "description": {
+      "en": "Doctor Automotive Polish 100 rubbing compound — heavy cut / deep cut for paint correction. Wax free, silicone free, German technology. Available in 250 g and 1 KG.",
+      "ar": "ربنج كومباوند دكتور أوتوموتيف 100 — قطع قوي / عميق لتصحيح الطلاء. خالٍ من الشمع والسيليكون، تقنية ألمانية. متوفر بعبوتي 250 غ و 1 كغ."
+    },
+    "images": [
+      "/products/doctor-rubbing-compound.webp"
+    ],
+    "variants": [
+      {
+        "id": "doctor-rubbing-compound-250g",
+        "label": {
+          "en": "250 g",
+          "ar": "250 غ"
+        },
+        "price": 15,
+        "sku": "JAH-DOCTOR-RUBBING-250G",
+        "inStock": false
+      },
+      {
+        "id": "doctor-rubbing-compound-1kg",
+        "label": {
+          "en": "1 KG",
+          "ar": "1 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-DOCTOR-RUBBING-1KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "doctor",
+      "polishing",
+      "rubbing-compound",
+      "heavy-cut",
+      "100"
+    ],
+    "example": false,
+    "createdAt": "2026-11-23",
     "hidden": false
   },
   {
@@ -11949,6 +12306,93 @@
     "createdAt": "2026-10-13"
   },
   {
+    "id": "jah-e2-2k-primer-filler-hardener",
+    "slug": "e2-2k-primer-filler-25-40-hardener",
+    "name": {
+      "en": "E2 2K Primer Filler 25-40 & Hardener 30-20",
+      "ar": "E2 برايمر فيلر 2K 25-40 وهاردنر 30-20"
+    },
+    "brand": "e2",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "E2 professional 2K primer filler kit: E2 2K Primer Filler 25-40 with matching E2 Hardener 2K Filler 30-20. Two-component undercoat for filling and levelling before topcoat. For professional use — follow the product data sheet for mix ratio and spray settings.",
+      "ar": "طقم برايمر فيلر 2K احترافي من E2: برايمر فيلر 2K 25-40 مع هاردنر فيلر 2K 30-20. طبقة أساس ثنائية المكون للتسوية والتعبئة قبل الطلاء النهائي. للاستخدام المهني — نسبة الخلط وإعدادات الرش حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/e2-2k-primer-filler-hardener.webp",
+      "/products/e2-2k-primer-filler-hardener-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "e2-2k-primer-filler-hardener",
+        "label": {
+          "en": "Primer filler + hardener",
+          "ar": "برايمر فيلر + هاردنر"
+        },
+        "price": 65,
+        "sku": "JAH-E2-PF2540-H3020",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "e2",
+      "primers",
+      "2k",
+      "primer-filler",
+      "25-40",
+      "30-20",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-24",
+    "hidden": false
+  },
+  {
+    "id": "jah-e2-e2c8700-clearcoat-hardener",
+    "slug": "e2-e2c8700-hs-clearcoat-hardener",
+    "name": {
+      "en": "E2 E2C-8700 HS Clearcoat & E2H 6003 Hardener",
+      "ar": "E2 E2C-8700 إتش إس كلير كوت و E2H 6003 هاردنر"
+    },
+    "brand": "e2",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "E2 E2C-8700 HS clearcoat kit with E2H 6003 hardener. High-solids automotive clear for a durable gloss finish over basecoat. Mix clear with hardener per the product data sheet; spray HVLP 1.2–1.4 mm, flash 5–10 min at 20°C, then apply 2 coats. For professional refinish use only.",
+      "ar": "طقم كلير كوت إتش إس E2 E2C-8700 مع هاردنر E2H 6003. كلير عالي المواد الصلبة لطلاء لامع ومتين فوق البيسكوت. اخلط الكلير مع الهاردنر حسب ورقة البيانات الفنية؛ رش HVLP 1.2–1.4 مم، تجفيف أولي 5–10 دقائق عند 20°م، ثم طبقتان. للاستخدام المهني فقط."
+    },
+    "images": [
+      "/products/e2-e2c8700-clearcoat-hardener.webp",
+      "/products/e2-e2c8700-clearcoat-hardener-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "e2-e2c8700-clearcoat-hardener",
+        "label": {
+          "en": "Clearcoat + hardener",
+          "ar": "كلير كوت + هاردنر"
+        },
+        "price": 65,
+        "sku": "JAH-E2-E2C8700-E2H6003",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "e2",
+      "clear-coats",
+      "e2c-8700",
+      "e2h-6003",
+      "hardener",
+      "hs"
+    ],
+    "example": false,
+    "createdAt": "2026-11-23",
+    "hidden": false
+  },
+  {
     "id": "jah-easicoat-e1-standard-thinner",
     "slug": "easicoat-e1-standard-thinner",
     "name": {
@@ -12230,8 +12674,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 125,
         "sku": "JAH-349",
         "inStock": false
       }
@@ -12270,8 +12713,7 @@
           "en": "1 KG",
           "ar": "1 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 110,
         "sku": "JAH-350",
         "inStock": false
       }
@@ -12310,8 +12752,7 @@
           "en": "1 KG",
           "ar": "1 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-351",
         "inStock": false
       }
@@ -12350,8 +12791,7 @@
           "en": "1 KG",
           "ar": "1 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 130,
         "sku": "JAH-352",
         "inStock": false
       }
@@ -12390,8 +12830,7 @@
           "en": "1 KG",
           "ar": "1 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-353",
         "inStock": false
       },
@@ -12401,8 +12840,7 @@
           "en": "3 KG",
           "ar": "3 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 230,
         "sku": "JAH-354",
         "inStock": false
       }
@@ -12442,8 +12880,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 120,
         "sku": "JAH-355",
         "inStock": false
       }
@@ -12482,8 +12919,7 @@
           "en": "1 KG",
           "ar": "1 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-356",
         "inStock": false
       }
@@ -13025,8 +13461,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-258",
         "inStock": false
       }
@@ -13064,8 +13499,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-358",
         "inStock": false
       }
@@ -13103,8 +13537,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-1133",
         "inStock": false
       }
@@ -13142,8 +13575,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-1130",
         "inStock": false
       }
@@ -13181,8 +13613,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-1132",
         "inStock": false
       }
@@ -13220,8 +13651,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-260",
         "inStock": false
       }
@@ -13259,8 +13689,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-1131",
         "inStock": false
       }
@@ -13298,8 +13727,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-994",
         "inStock": false
       }
@@ -13337,8 +13765,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-1134",
         "inStock": false
       }
@@ -13376,8 +13803,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-1135",
         "inStock": false
       }
@@ -13415,8 +13841,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 25,
         "sku": "JAH-1129",
         "inStock": false
       }
@@ -13454,8 +13879,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-264",
         "inStock": false
       }
@@ -13493,8 +13917,7 @@
           "en": "680 ML",
           "ar": "680 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-259",
         "inStock": false
       }
@@ -13533,8 +13956,7 @@
           "en": "230 G",
           "ar": "230 G"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-357",
         "inStock": false
       }
@@ -13573,8 +13995,7 @@
           "en": "473 ML",
           "ar": "473 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-359",
         "inStock": false
       }
@@ -13613,8 +14034,7 @@
           "en": "473 ML",
           "ar": "473 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-360",
         "inStock": false
       }
@@ -13653,8 +14073,7 @@
           "en": "473 ML",
           "ar": "473 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-361",
         "inStock": false
       }
@@ -13693,8 +14112,7 @@
           "en": "473 ML",
           "ar": "473 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-362",
         "inStock": false
       }
@@ -13733,8 +14151,7 @@
           "en": "230 G",
           "ar": "230 G"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-263",
         "inStock": false
       }
@@ -13878,8 +14295,8 @@
     "category": "abrasives",
     "subcategory": "",
     "description": {
-      "en": "Glory premium quality sanding sheets, A4 size (9 x 11 in). Pick the grit from P80 to P2000. Price is per sheet. For wholesale prices, contact us on WhatsApp.",
-      "ar": "ورق سنفرة جلوري بجودة ممتازة، مقاس A4 (9 × 11 إنش). اختر الخشونة من P80 إلى P2000. السعر للورقة الواحدة. لأسعار الجملة تواصل معنا على واتساب."
+      "en": "Glory premium quality sanding sheets, A4 size (9 x 11 in). Pick the grit from P80 to P2000. Sold as 1 piece (AED 1) or full pack of 100 (AED 75). For wholesale prices, contact us on WhatsApp.",
+      "ar": "ورق سنفرة جلوري بجودة ممتازة، مقاس A4 (9 × 11 إنش). اختر الخشونة من P80 إلى P2000. يباع بالقطعة (1 درهم) أو عبوة 100 قطعة (75 درهم). لأسعار الجملة تواصل معنا على واتساب."
     },
     "images": [
       "/products/glory-abrasives-a4-sheets-1.webp",
@@ -13890,123 +14307,222 @@
       {
         "id": "glory-a4-p80",
         "label": {
-          "en": "P80",
-          "ar": "P80"
+          "en": "P80 · 1 pc",
+          "ar": "P80 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P80",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p80-pack100",
+        "label": {
+          "en": "P80 · Pack 100",
+          "ar": "P80 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P80-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p120",
         "label": {
-          "en": "P120",
-          "ar": "P120"
+          "en": "P120 · 1 pc",
+          "ar": "P120 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P120",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p120-pack100",
+        "label": {
+          "en": "P120 · Pack 100",
+          "ar": "P120 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P120-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p220",
         "label": {
-          "en": "P220",
-          "ar": "P220"
+          "en": "P220 · 1 pc",
+          "ar": "P220 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P220",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p220-pack100",
+        "label": {
+          "en": "P220 · Pack 100",
+          "ar": "P220 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P220-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p320",
         "label": {
-          "en": "P320",
-          "ar": "P320"
+          "en": "P320 · 1 pc",
+          "ar": "P320 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P320",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p320-pack100",
+        "label": {
+          "en": "P320 · Pack 100",
+          "ar": "P320 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P320-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p400",
         "label": {
-          "en": "P400",
-          "ar": "P400"
+          "en": "P400 · 1 pc",
+          "ar": "P400 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P400",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p400-pack100",
+        "label": {
+          "en": "P400 · Pack 100",
+          "ar": "P400 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P400-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p600",
         "label": {
-          "en": "P600",
-          "ar": "P600"
+          "en": "P600 · 1 pc",
+          "ar": "P600 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P600",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p600-pack100",
+        "label": {
+          "en": "P600 · Pack 100",
+          "ar": "P600 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P600-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p800",
         "label": {
-          "en": "P800",
-          "ar": "P800"
+          "en": "P800 · 1 pc",
+          "ar": "P800 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P800",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p800-pack100",
+        "label": {
+          "en": "P800 · Pack 100",
+          "ar": "P800 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P800-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p1000",
         "label": {
-          "en": "P1000",
-          "ar": "P1000"
+          "en": "P1000 · 1 pc",
+          "ar": "P1000 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P1000",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p1000-pack100",
+        "label": {
+          "en": "P1000 · Pack 100",
+          "ar": "P1000 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P1000-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p1200",
         "label": {
-          "en": "P1200",
-          "ar": "P1200"
+          "en": "P1200 · 1 pc",
+          "ar": "P1200 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P1200",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p1200-pack100",
+        "label": {
+          "en": "P1200 · Pack 100",
+          "ar": "P1200 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P1200-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p1500",
         "label": {
-          "en": "P1500",
-          "ar": "P1500"
+          "en": "P1500 · 1 pc",
+          "ar": "P1500 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P1500",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p1500-pack100",
+        "label": {
+          "en": "P1500 · Pack 100",
+          "ar": "P1500 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P1500-100",
+        "inStock": false
       },
       {
         "id": "glory-a4-p2000",
         "label": {
-          "en": "P2000",
-          "ar": "P2000"
+          "en": "P2000 · 1 pc",
+          "ar": "P2000 · قطعة"
         },
-        "price": 0,
+        "price": 1,
         "sku": "JAH-GLORY-A4-P2000",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-a4-p2000-pack100",
+        "label": {
+          "en": "P2000 · Pack 100",
+          "ar": "P2000 · عبوة 100"
+        },
+        "price": 75,
+        "sku": "JAH-GLORY-A4-P2000-100",
+        "inStock": false
       }
     ],
     "featured": false,
@@ -14030,8 +14546,8 @@
     "category": "abrasives",
     "subcategory": "",
     "description": {
-      "en": "Glory round sanding paper discs for orbital sanders. Pick the grit from P80 to P2000. Price is per disc. For wholesale prices, contact us on WhatsApp.",
-      "ar": "أقراص ورق سنفرة دائرية من جلوري لماكينات السنفرة. اختر الخشونة من P80 إلى P2000. السعر للقرص الواحد. لأسعار الجملة تواصل معنا على واتساب."
+      "en": "Glory round sanding paper discs for orbital sanders. Pick the grit from P80 to P2000. Sold as 1 piece (AED 1.25) or full pack of 100 (AED 100). For wholesale prices, contact us on WhatsApp.",
+      "ar": "أقراص ورق سنفرة دائرية من جلوري لماكينات السنفرة. اختر الخشونة من P80 إلى P2000. يباع بالقطعة (1.25 درهم) أو عبوة 100 قطعة (100 درهم). لأسعار الجملة تواصل معنا على واتساب."
     },
     "images": [
       "/products/glory-abrasives-round-paper-1.webp",
@@ -14041,123 +14557,222 @@
       {
         "id": "glory-round-p80",
         "label": {
-          "en": "P80",
-          "ar": "P80"
+          "en": "P80 · 1 pc",
+          "ar": "P80 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P80",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p80-pack100",
+        "label": {
+          "en": "P80 · Pack 100",
+          "ar": "P80 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P80-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p120",
         "label": {
-          "en": "P120",
-          "ar": "P120"
+          "en": "P120 · 1 pc",
+          "ar": "P120 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P120",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p120-pack100",
+        "label": {
+          "en": "P120 · Pack 100",
+          "ar": "P120 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P120-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p220",
         "label": {
-          "en": "P220",
-          "ar": "P220"
+          "en": "P220 · 1 pc",
+          "ar": "P220 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P220",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p220-pack100",
+        "label": {
+          "en": "P220 · Pack 100",
+          "ar": "P220 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P220-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p320",
         "label": {
-          "en": "P320",
-          "ar": "P320"
+          "en": "P320 · 1 pc",
+          "ar": "P320 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P320",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p320-pack100",
+        "label": {
+          "en": "P320 · Pack 100",
+          "ar": "P320 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P320-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p400",
         "label": {
-          "en": "P400",
-          "ar": "P400"
+          "en": "P400 · 1 pc",
+          "ar": "P400 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P400",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p400-pack100",
+        "label": {
+          "en": "P400 · Pack 100",
+          "ar": "P400 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P400-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p600",
         "label": {
-          "en": "P600",
-          "ar": "P600"
+          "en": "P600 · 1 pc",
+          "ar": "P600 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P600",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p600-pack100",
+        "label": {
+          "en": "P600 · Pack 100",
+          "ar": "P600 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P600-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p800",
         "label": {
-          "en": "P800",
-          "ar": "P800"
+          "en": "P800 · 1 pc",
+          "ar": "P800 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P800",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p800-pack100",
+        "label": {
+          "en": "P800 · Pack 100",
+          "ar": "P800 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P800-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p1000",
         "label": {
-          "en": "P1000",
-          "ar": "P1000"
+          "en": "P1000 · 1 pc",
+          "ar": "P1000 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P1000",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p1000-pack100",
+        "label": {
+          "en": "P1000 · Pack 100",
+          "ar": "P1000 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P1000-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p1200",
         "label": {
-          "en": "P1200",
-          "ar": "P1200"
+          "en": "P1200 · 1 pc",
+          "ar": "P1200 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P1200",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p1200-pack100",
+        "label": {
+          "en": "P1200 · Pack 100",
+          "ar": "P1200 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P1200-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p1500",
         "label": {
-          "en": "P1500",
-          "ar": "P1500"
+          "en": "P1500 · 1 pc",
+          "ar": "P1500 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P1500",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p1500-pack100",
+        "label": {
+          "en": "P1500 · Pack 100",
+          "ar": "P1500 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P1500-100",
+        "inStock": false
       },
       {
         "id": "glory-round-p2000",
         "label": {
-          "en": "P2000",
-          "ar": "P2000"
+          "en": "P2000 · 1 pc",
+          "ar": "P2000 · قطعة"
         },
-        "price": 0,
+        "price": 1.25,
         "sku": "JAH-GLORY-RD-P2000",
-        "inStock": false,
-        "priceOnRequest": true
+        "inStock": false
+      },
+      {
+        "id": "glory-round-p2000-pack100",
+        "label": {
+          "en": "P2000 · Pack 100",
+          "ar": "P2000 · عبوة 100"
+        },
+        "price": 100,
+        "sku": "JAH-GLORY-RD-P2000-100",
+        "inStock": false
       }
     ],
     "featured": false,
@@ -14168,6 +14783,47 @@
     ],
     "example": false,
     "createdAt": "2026-10-28",
+    "hidden": false
+  },
+  {
+    "id": "jah-gmsa-extra-super-glue-20g",
+    "slug": "gmsa-extra-super-glue-20g",
+    "name": {
+      "en": "GMSA Extra Super Glue 20 g",
+      "ar": "جي إم إس إيه إكسترا سوبر جلو 20 غ"
+    },
+    "brand": "gmsa",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "GMSA Extra Super Glue, 20 g. Instant cyanoacrylate adhesive that bonds most materials in seconds with a strong hold. Suitable for quick repairs in the workshop and around the shop. Money-back guarantee stated on the pack — keep away from skin and eyes; follow label safety advice. Sold per box.",
+      "ar": "جي إم إس إيه إكسترا سوبر جلو، 20 غ. لاصق فوري يلصق معظم المواد خلال ثوانٍ بقوة عالية. مناسب للإصلاحات السريعة في الورشة والمحل. ضمان استرداد المال مذكور على العبوة — بعيداً عن الجلد والعينين؛ اتبع تعليمات السلامة. يُباع بالعلبة."
+    },
+    "images": [
+      "/products/gmsa-extra-super-glue-20g.webp",
+      "/products/gmsa-extra-super-glue-20g-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "gmsa-extra-super-glue-20g-box",
+        "label": {
+          "en": "Box",
+          "ar": "علبة"
+        },
+        "price": 115,
+        "sku": "JAH-GMSA-SUPER-GLUE-20G-BOX",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "gmsa",
+      "super-glue",
+      "adhesive",
+      "20g"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
     "hidden": false
   },
   {
@@ -14233,8 +14889,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1949,
         "sku": "JAH-39",
         "inStock": false
       }
@@ -14980,8 +15635,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 1300,
         "sku": "JAH-72",
         "inStock": false
       }
@@ -15019,8 +15673,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 670,
         "sku": "JAH-40",
         "inStock": false
       }
@@ -15059,8 +15712,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-41",
         "inStock": false
       }
@@ -15099,8 +15751,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-42",
         "inStock": false
       },
@@ -15110,8 +15761,7 @@
           "en": "1.8 MM",
           "ar": "1.8 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-43",
         "inStock": false
       }
@@ -15151,8 +15801,7 @@
           "en": "1.0 MM",
           "ar": "1.0 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-44",
         "inStock": false
       }
@@ -15191,8 +15840,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-45",
         "inStock": false
       },
@@ -15202,8 +15850,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-46",
         "inStock": false
       },
@@ -15213,8 +15860,7 @@
           "en": "1.7 MM",
           "ar": "1.7 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 485,
         "sku": "JAH-47",
         "inStock": false
       }
@@ -15255,8 +15901,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 150,
         "sku": "JAH-48",
         "inStock": false
       }
@@ -15294,8 +15939,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 150,
         "sku": "JAH-49",
         "inStock": false
       }
@@ -15333,8 +15977,7 @@
           "en": "0.8 MM",
           "ar": "0.8 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 370,
         "sku": "JAH-660",
         "inStock": false
       },
@@ -15344,8 +15987,7 @@
           "en": "1.0 MM",
           "ar": "1.0 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 370,
         "sku": "JAH-661",
         "inStock": false
       }
@@ -15385,8 +16027,7 @@
           "en": "1.3 MM",
           "ar": "1.3 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 649,
         "sku": "JAH-662",
         "inStock": false
       }
@@ -15425,8 +16066,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 670,
         "sku": "JAH-663",
         "inStock": false
       }
@@ -15465,8 +16105,7 @@
           "en": "0.8 MM",
           "ar": "0.8 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 370,
         "sku": "JAH-664",
         "inStock": false
       },
@@ -15476,8 +16115,7 @@
           "en": "1.0 MM",
           "ar": "1.0 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 370,
         "sku": "JAH-665",
         "inStock": false
       }
@@ -15517,8 +16155,7 @@
           "en": "1.4 MM",
           "ar": "1.4 MM"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 370,
         "sku": "JAH-666",
         "inStock": false
       }
@@ -16318,8 +16955,137 @@
       "masking"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-kapci-100",
+    "slug": "kapci-100-underbody-coating",
+    "name": {
+      "en": "Kapci 100 Underbody Coating",
+      "ar": "[AR_PLACEHOLDER] Kapci 100 Underbody Coating"
+    },
+    "brand": "kapci",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 100 underbody coating (1 L). Modified alkyd 1K coating that protects the car underbody from stone chips, moisture and road salt. Brush or spray onto clean, dry metal; allow to dry fully before refitting panels.",
+      "ar": "طلاء أسفل الهيكل كابسي 100 (1 لتر). طلاء 1K من الألكيد المعدّل يحمي أسفل السيارة من الحصى والرطوبة وملح الطريق. يُدهن أو يُرش على معدن نظيف وجاف؛ اتركه يجف تماماً قبل إعادة تركيب الألواح."
+    },
+    "images": [
+      "/products/kapci/kapci-100-underbody-coating.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-100-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 50,
+        "sku": "JAH-KAPCI-100-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "other",
+      "kapci",
+      "100"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "100",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-1k",
+    "slug": "kapci-1k-1k-filler",
+    "name": {
+      "en": "Kapci 1K 1K Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci 1K 1K Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 1K filler (1 L). Nitrocellulose-blend filler for quick filling of small dents and sanding scratches before primer. Easy to sand; apply thin coats and follow flash times on the TDS.",
+      "ar": "فيلر 1K كابسي (1 لتر). فيلر من مزيج النيتروسليلوز لتعبئة الخدوش والنتوءات الصغيرة بسرعة قبل البرايمر. سهل الصنفرة؛ ضع طبقات رقيقة واتبع أوقات التجفيف في ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/kapci/kapci-1k-1k-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-1k-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-1K-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "1k"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "1K",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-222",
+    "slug": "kapci-222-1k-underbody-coating",
+    "name": {
+      "en": "Kapci 222 1K Underbody Coating",
+      "ar": "[AR_PLACEHOLDER] Kapci 222 1K Underbody Coating"
+    },
+    "brand": "kapci",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 222 1K underbody coating (1 L). Alkyd-based underbody protection for wheel arches and chassis areas. Apply to prepared metal for a tough barrier against corrosion and abrasion.",
+      "ar": "طلاء أسفل الهيكل 1K كابسي 222 (1 لتر). حماية ألكيد لأقواس العجلات والشاسيه. يُطبَّق على معدن مجهّز لطبقة قوية ضد الصدأ والاحتكاك."
+    },
+    "images": [
+      "/products/kapci/kapci-222-1k-underbody-coating.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-222-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-222-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "other",
+      "kapci",
+      "222"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "222",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
   },
   {
     "id": "jah-652",
@@ -16332,8 +17098,8 @@
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Kapci 2K Clearcoat HS 3100 1L",
-      "ar": ""
+      "en": "Kapci 3100 2K HS clearcoat, 1 L. High-solids acrylic clear for a durable gloss finish over basecoat. Mix with the matching Kapci MS hardener per the TDS and spray 2 coats with flash between.",
+      "ar": "كلير كوت 2K عالي المواد الصلبة كابسي 3100، 1 لتر. كلير أكريليك لامع ومتين فوق البيسكوت. اخلطه مع هاردنر كابسي MS المناسب حسب ورقة البيانات، ورش طبقتين مع تجفيف أولي بينهما."
     },
     "images": [
       "/products/kapci-2k-clearcoat-hs-3100-1l.webp"
@@ -16345,49 +17111,8 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 55,
         "sku": "JAH-652",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "clear-coats",
-      "1 L"
-    ],
-    "example": false,
-    "hidden": false,
-    "createdAt": "2026-10-13"
-  },
-  {
-    "id": "jah-7",
-    "slug": "kapci-2k-ms-clearcoat-3001-1l",
-    "name": {
-      "en": "Kapci 2K Ms Clearcoat 3001 1L",
-      "ar": ""
-    },
-    "brand": "kapci",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci 2K Ms Clearcoat 3001 1L",
-      "ar": ""
-    },
-    "images": [
-      "/products/kapci-2k-ms-clearcoat-3001-1l.webp"
-    ],
-    "variants": [
-      {
-        "id": "7",
-        "label": {
-          "en": "1 L",
-          "ar": "1 L"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-7",
         "inStock": false
       }
     ],
@@ -16412,8 +17137,8 @@
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Kapci 2K Ms Clearcoat 3001 1L",
-      "ar": ""
+      "en": "Kapci 3001 2K MS clearcoat, 1 L. Medium-solids clear for smooth gloss refinish work. Mix with Kapci 651/652/656 hardener as directed; suitable for spot and full panel repairs.",
+      "ar": "كلير كوت 2K متوسط المواد الصلبة كابسي 3001، 1 لتر. كلير MS لطلاء لامع ناعم. اخلطه مع هاردنر كابسي 651 أو 652 أو 656 حسب التعليمات؛ مناسب لإصلاحات البقع والألواح الكاملة."
     },
     "images": [
       "/products/kapci-2k-ms-clearcoat-3001-1l-651.webp"
@@ -16425,8 +17150,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-651",
         "inStock": false
       }
@@ -16438,7 +17162,7 @@
       "1 L"
     ],
     "example": false,
-    "hidden": true,
+    "hidden": false,
     "createdAt": "2026-10-13"
   },
   {
@@ -16452,8 +17176,8 @@
     "category": "thinners",
     "subcategory": "",
     "description": {
-      "en": "Kapci 2K Thinner 601 Slow 1L",
-      "ar": ""
+      "en": "Kapci 601 slow 2K thinner, 1 L. Slow-evaporating thinner for 2K acrylic fillers, sealers and clears in warm conditions. Adjust viscosity per the product TDS; also useful for gun cleaning.",
+      "ar": "ثنر بطيء 2K كابسي 601، 1 لتر. ثنر بطيء التبخر لفيلر وسيلر وكلير 2K أكريليك في الجو الحار. اضبط اللزوجة حسب ورقة البيانات؛ يصلح أيضاً لتنظيف المسدس."
     },
     "images": [
       "/products/kapci-2k-thinner-601-slow-1l.webp"
@@ -16465,8 +17189,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-668",
         "inStock": false
       }
@@ -16482,6 +17205,1287 @@
     "createdAt": "2026-10-13"
   },
   {
+    "id": "jah-kapci-3150",
+    "slug": "kapci-3150-2k-ms-clearcoat-matt",
+    "name": {
+      "en": "Kapci 3150 2K MS Clearcoat Matt",
+      "ar": "[AR_PLACEHOLDER] Kapci 3150 2K MS Clearcoat Matt"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 3150 2K MS matt clearcoat (1 L). Medium-solids acrylic clear for matt or satin finishes on body repairs. Mix with the matching MS hardener and spray evenly for a uniform low-gloss look.",
+      "ar": "كلير كوت مطفي 2K MS كابسي 3150 (1 لتر). كلير أكريليك متوسط المواد الصلبة لمسة مطفية أو ساتان على إصلاحات الهيكل. اخلطه مع هاردنر MS المناسب ورش بشكل متساوٍ لمظهر موحّد قليل اللمعان."
+    },
+    "images": [
+      "/products/kapci/kapci-3150-2k-ms-clearcoat-matt.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-3150-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 55,
+        "sku": "JAH-KAPCI-3150-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "kapci",
+      "3150"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "3150",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-3200",
+    "slug": "kapci-3200-2k-ms-clearcoat",
+    "name": {
+      "en": "Kapci 3200 2K MS Clearcoat",
+      "ar": "[AR_PLACEHOLDER] Kapci 3200 2K MS Clearcoat"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 3200 2K MS clearcoat (1 L). Acrylic clear formulated for spraying over solvent basecoats. Mix with Kapci MS hardener; apply 2 coats for a deep gloss finish on spot or full repairs.",
+      "ar": "كلير كوت 2K MS كابسي 3200 (1 لتر). كلير أكريليك فوق البيسكوت بالمذيب. اخلطه مع هاردنر كابسي MS؛ طبقتان لطلاء لامع عميق في الإصلاحات الجزئية أو الكاملة."
+    },
+    "images": [
+      "/products/kapci/kapci-3200-2k-ms-clearcoat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-3200-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-3200-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "kapci",
+      "3200"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "3200",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-360",
+    "slug": "kapci-360-polyfiber-pe-putty",
+    "name": {
+      "en": "Kapci 360 Polyfiber PE Putty",
+      "ar": "[AR_PLACEHOLDER] Kapci 360 Polyfiber PE Putty"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 360 polyfiber PE putty (2 KG). Polyester putty with glass fibre for bridging holes and thicker builds on bodywork. Mix with the hardener tube, apply, then sand smooth before primer.",
+      "ar": "معجون بوليستر بألياف زجاج كابسي 360 (2 كغ). معجون بوليستر بالألياف لسد الثقوب والطبقات السميكة على الهيكل. اخلطه مع أنبوب المصلّب ثم صنفر ناعماً قبل البرايمر."
+    },
+    "images": [
+      "/products/kapci/kapci-360-polyfiber-pe-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-360-2kg",
+        "label": {
+          "en": "2 KG",
+          "ar": "2 كغ"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-360-2KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "360"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "360",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-365",
+    "slug": "kapci-365-mixed-fiber",
+    "name": {
+      "en": "Kapci 365 Mixed Fiber",
+      "ar": "[AR_PLACEHOLDER] Kapci 365 Mixed Fiber"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 365 mixed-fiber PE putty (2 KG). Polyester putty with mixed fibres for strong fills where extra strength is needed. Mix thoroughly with hardener, fill, cure and sand before priming.",
+      "ar": "معجون بوليستر بألياف مختلطة كابسي 365 (2 كغ). معجون بوليستر بألياف إضافية للتعبئة القوية. اخلطه جيداً مع المصلّب، عبّئ، اتركه يتصلب ثم صنفر قبل البرايمر."
+    },
+    "images": [
+      "/products/kapci/kapci-365-mixed-fiber.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-365-2kg",
+        "label": {
+          "en": "2 KG",
+          "ar": "2 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-KAPCI-365-2KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "365"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "365",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-380",
+    "slug": "kapci-380-aluminum-pe-putty",
+    "name": {
+      "en": "Kapci 380 Aluminum PE Putty",
+      "ar": "[AR_PLACEHOLDER] Kapci 380 Aluminum PE Putty"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 380 aluminium PE putty (2 KG). Polyester putty with fine aluminium flakes for tough, heat-resistant fills. Ideal on steel panels; mix with hardener and sand after full cure.",
+      "ar": "معجون بوليستر بالألمنيوم كابسي 380 (2 كغ). معجون بوليستر برقائق ألمنيوم ناعمة لتعبئة قوية ومقاومة للحرارة. مناسب للألواح الفولاذية؛ اخلطه مع المصلّب وصنفر بعد التصلب الكامل."
+    },
+    "images": [
+      "/products/kapci/kapci-380-aluminum-pe-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-380-2kg",
+        "label": {
+          "en": "2 KG",
+          "ar": "2 كغ"
+        },
+        "price": 80,
+        "sku": "JAH-KAPCI-380-2KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "380"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "380",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-400",
+    "slug": "kapci-400-nc-putty",
+    "name": {
+      "en": "Kapci 400 NC Putty",
+      "ar": "[AR_PLACEHOLDER] Kapci 400 NC Putty"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 400 NC putty (2 KG). Extra-fast 1K nitrocellulose putty for fine finishing of small defects before primer. Spread thinly, dry quickly and sand to a smooth surface.",
+      "ar": "معجون نيترو كابسي 400 (2 كغ). معجون 1K سريع جداً من النيتروسليلوز لإنهاء العيوب الصغيرة قبل البرايمر. افرده رقيقاً، يجف بسرعة، ثم صنفر لسطح أملس."
+    },
+    "images": [
+      "/products/kapci/kapci-400-nc-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-400-2kg",
+        "label": {
+          "en": "2 KG",
+          "ar": "2 كغ"
+        },
+        "price": 45,
+        "sku": "JAH-KAPCI-400-2KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "400"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "400",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-600",
+    "slug": "kapci-600-normal-thinner",
+    "name": {
+      "en": "Kapci 600 Normal Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci 600 Normal Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 600 normal thinner (1 L / 5 L). Universal thinner for 1K etch primers and TPA products at normal workshop temperature. Use to set spray viscosity as shown on the TDS.",
+      "ar": "ثنر عادي كابسي 600 (1 لتر / 5 لتر). ثنر عام لبرايمر الحفر 1K ومنتجات TPA في درجة حرارة الورشة العادية. استخدمه لضبط لزوجة الرش حسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-600-normal-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-600-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-600-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-600-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 160,
+        "sku": "JAH-KAPCI-600-5LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "600"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "600",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-600f",
+    "slug": "kapci-600f-fast-thinner",
+    "name": {
+      "en": "Kapci 600F Fast Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci 600F Fast Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 600F fast thinner (1 L / 5 L). Faster-evaporating thinner for 1K etch primers, TPA and related acrylic systems in cooler conditions. Adjust mix per the product data sheet.",
+      "ar": "ثنر سريع كابسي 600F (1 لتر / 5 لتر). ثنر أسرع تبخراً لبرايمر الحفر 1K وTPA والأنظمة الأكريليكية في الجو البارد. اضبط الخلط حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/kapci/kapci-600f-fast-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-600f-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 45,
+        "sku": "JAH-KAPCI-600F-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-600f-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 170,
+        "sku": "JAH-KAPCI-600F-5LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "600f"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "600F",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-601",
+    "slug": "kapci-601-slow-thinner",
+    "name": {
+      "en": "Kapci 601 Slow Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci 601 Slow Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 601 slow thinner (1 L / 5 L). Slow thinner for 2K acrylic fillers, sealers and clears when you need longer open time. Follow TDS ratios for each product.",
+      "ar": "ثنر بطيء كابسي 601 (1 لتر / 5 لتر). ثنر بطيء لفيلر وسيلر وكلير 2K أكريليك عندما تحتاج وقت عمل أطول. نسب الخلط حسب ورقة البيانات لكل منتج."
+    },
+    "images": [
+      "/products/kapci/kapci-601-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-601-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-601-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-601-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 160,
+        "sku": "JAH-KAPCI-601-5LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "601"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "601",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-602",
+    "slug": "kapci-602-extra-slow-thinner",
+    "name": {
+      "en": "Kapci 602 Extra Slow Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci 602 Extra Slow Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 602 extra-slow thinner (1 L / 5 L). Extra-slow thinner for large 2K acrylic jobs and high temperatures. Helps avoid dry spray and poor flow; use only as directed on the TDS.",
+      "ar": "ثنر بطيء جداً كابسي 602 (1 لتر / 5 لتر). ثنر بطيء جداً لأعمال 2K أكريليك الكبيرة والجو الحار. يقلل الرش الجاف ويحسّن الانسياب؛ استخدمه حسب ورقة البيانات فقط."
+    },
+    "images": [
+      "/products/kapci/kapci-602-extra-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-602-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-602-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-602-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 160,
+        "sku": "JAH-KAPCI-602-5LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "602"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "602",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-605",
+    "slug": "kapci-605-degreaser",
+    "name": {
+      "en": "Kapci 605 Degreaser",
+      "ar": "[AR_PLACEHOLDER] Kapci 605 Degreaser"
+    },
+    "brand": "kapci",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 605 degreaser (1 L). Panel wipe for removing grease, silicone and polishing residue before painting. Wipe on with a clean cloth, then wipe dry — keep away from sparks.",
+      "ar": "مزيل دهون كابسي 605 (1 لتر). منظف ألواح لإزالة الزيوت والسيليكون وبقايا التلميع قبل الطلاء. امسحه بقطعة نظيفة ثم جفف — بعيداً عن الشرر."
+    },
+    "images": [
+      "/products/kapci/kapci-605-degreaser.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-605-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 45,
+        "sku": "JAH-KAPCI-605-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "other",
+      "kapci",
+      "605"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "605",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-608",
+    "slug": "kapci-608-thinner-for-kapci-626-filler",
+    "name": {
+      "en": "Kapci 608 Thinner for Kapci 626 Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci 608 Thinner for Kapci 626 Filler"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 608 thinner for Kapci 626 filler (1 L). Dedicated thinner to set the spray viscosity of Kapci 626 2K filler. Do not substitute with general thinners unless the TDS allows it.",
+      "ar": "ثنر كابسي 608 لفيلر كابسي 626 (1 لتر). ثنر مخصص لضبط لزوجة رش فيلر 626 ثنائي المكون. لا تستبدله بثنر عام إلا إذا سمحت ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-608-thinner-for-kapci-626-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-608-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-608-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "608"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "608",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-610",
+    "slug": "kapci-610-basecoat-thinner",
+    "name": {
+      "en": "Kapci 610 Basecoat Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci 610 Basecoat Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 610 basecoat thinner (1 L). Thinner made for Kapci solvent basecoat systems. Use only in basecoat mixes as shown on the colour or system TDS.",
+      "ar": "ثنر بيسكوت كابسي 610 (1 لتر). ثنر لأنظمة البيسكوت بالمذيب من كابسي. استخدمه فقط في خلط البيسكوت حسب ورقة بيانات اللون أو النظام."
+    },
+    "images": [
+      "/products/kapci/kapci-610-basecoat-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-610-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 45,
+        "sku": "JAH-KAPCI-610-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "610"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "610",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-611",
+    "slug": "kapci-611-spot-repair-thinner",
+    "name": {
+      "en": "Kapci 611 Spot Repair Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci 611 Spot Repair Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 611 spot-repair thinner (1 L). Blending thinner for fading Kapci 670 solvent basecoat into surrounding paint. Spray lightly at the edge of the repair as directed on the TDS.",
+      "ar": "ثنر إصلاح البقع كابسي 611 (1 لتر). ثنر دمج لتدريج بيسكوت كابسي 670 بالمذيب مع الطلاء المحيط. رش خفيفاً على حافة الإصلاح حسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-611-spot-repair-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-611-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 50,
+        "sku": "JAH-KAPCI-611-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "kapci",
+      "611"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "611",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-615",
+    "slug": "kapci-615-adplast-plastic-primer",
+    "name": {
+      "en": "Kapci 615 Adplast Plastic Primer",
+      "ar": "[AR_PLACEHOLDER] Kapci 615 Adplast Plastic Primer"
+    },
+    "brand": "kapci",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 615 Adplast plastic primer (1 L). 1K adhesion primer for many automotive plastics before filler or topcoat. Apply a light coat on clean plastic; overcoat within the window on the TDS.",
+      "ar": "برايمر بلاستيك أدبلاست كابسي 615 (1 لتر). برايمر التصاق 1K لمعظم بلاستيك السيارات قبل الفيلر أو الطلاء النهائي. رش طبقة خفيفة على بلاستيك نظيف؛ أعد الطلاء ضمن النافذة الزمنية في ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-615-adplast-plastic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-615-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 60,
+        "sku": "JAH-KAPCI-615-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "other",
+      "kapci",
+      "615"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "615",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-616",
+    "slug": "kapci-616-adflex-flexible-additive",
+    "name": {
+      "en": "Kapci 616 Adflex Flexible Additive",
+      "ar": "[AR_PLACEHOLDER] Kapci 616 Adflex Flexible Additive"
+    },
+    "brand": "kapci",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 616 Adflex flexible additive (1 L). Flex additive for Kapci 2K fillers and clears on plastic parts. Add the TDS percentage so the film moves with bumpers and trim without cracking.",
+      "ar": "مضاف مرونة أدفليكس كابسي 616 (1 لتر). مضاف مرونة لفيلر وكلير كابسي 2K على القطع البلاستيكية. أضف النسبة المذكورة في ورقة البيانات ليتحرك الفيلم مع المصد دون تشقق."
+    },
+    "images": [
+      "/products/kapci/kapci-616-adflex-flexible-additive.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-616-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-KAPCI-616-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "other",
+      "kapci",
+      "616"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "616",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-625",
+    "slug": "kapci-625-2k-acrylic-filler",
+    "name": {
+      "en": "Kapci 625 2K Acrylic Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci 625 2K Acrylic Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 625 2K acrylic filler (1 L). Two-component acrylic primer filler under Kapcicryl and solvent topcoats. Mix with hardener, spray, dry and sand for a level base before colour.",
+      "ar": "فيلر أكريليك 2K كابسي 625 (1 لتر). برايمر فيلر ثنائي المكون تحت طلاءات Kapcicryl والمواد بالمذيب. اخلطه مع الهاردنر، رش، جفف وصنفر لأساس مستوٍ قبل اللون."
+    },
+    "images": [
+      "/products/kapci/kapci-625-2k-acrylic-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-625-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-625-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "625"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "625",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-630",
+    "slug": "kapci-630-2k-hs-acrylic-filler",
+    "name": {
+      "en": "Kapci 630 2K HS Acrylic Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci 630 2K HS Acrylic Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 630 2K HS acrylic filler (1 L). High-solids acrylic filler for solvent and waterborne systems. Builds quickly with good sanding; mix with the correct Kapci hardener per the TDS.",
+      "ar": "فيلر أكريليك 2K عالي المواد الصلبة كابسي 630 (1 لتر). فيلر أكريليك للأنظمة بالمذيب والمائية. يبني بسرعة وسهل الصنفرة؛ اخلطه مع هاردنر كابسي الصحيح حسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-630-2k-hs-acrylic-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-630-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 95,
+        "sku": "JAH-KAPCI-630-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "630"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "630",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-635",
+    "slug": "kapci-635-2k-acrylic-filler",
+    "name": {
+      "en": "Kapci 635 2K Acrylic Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci 635 2K Acrylic Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 635 2K acrylic filler (1 L). Acrylic primer filler developed for Kapcicryl 2K topcoats. Mix, spray and sand to create a smooth undercoat before basecoat or solid colour.",
+      "ar": "فيلر أكريليك 2K كابسي 635 (1 لتر). برايمر فيلر أكريليك لطلاءات Kapcicryl 2K. اخلط ورش وصنفر لطبقة أساس ناعمة قبل البيسكوت أو اللون الصلب."
+    },
+    "images": [
+      "/products/kapci/kapci-635-2k-acrylic-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-635-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 80,
+        "sku": "JAH-KAPCI-635-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "kapci",
+      "635"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "635",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-651",
+    "slug": "kapci-651-normal-ms-hardener",
+    "name": {
+      "en": "Kapci 651 Normal MS Hardener",
+      "ar": "[AR_PLACEHOLDER] Kapci 651 Normal MS Hardener"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 651 normal MS hardener (0.5 L / 1 L). Standard-speed hardener for Kapci MS clears and related 2K products at normal shop temperature. Use the mix ratio on the clear / filler TDS.",
+      "ar": "هاردنر MS عادي كابسي 651 (0.5 لتر / 1 لتر). مصلّب بسرعة قياسية لكلير كابسي MS ومنتجات 2K ذات الصلة في درجة حرارة الورشة العادية. نسبة الخلط حسب ورقة بيانات الكلير أو الفيلر."
+    },
+    "images": [
+      "/products/kapci/kapci-651-normal-ms-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-651-0-5lt",
+        "label": {
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
+        },
+        "price": 35,
+        "sku": "JAH-KAPCI-651-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-651-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-651-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "kapci",
+      "651"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "651",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-652",
+    "slug": "kapci-652-fast-ms-hardener",
+    "name": {
+      "en": "Kapci 652 Fast MS Hardener",
+      "ar": "[AR_PLACEHOLDER] Kapci 652 Fast MS Hardener"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 652 fast MS hardener (0.5 L / 1 L). Faster hardener for spot and medium repairs in cooler conditions. Pair with Kapci MS clears at the ratio shown on the product data sheet.",
+      "ar": "هاردنر MS سريع كابسي 652 (0.5 لتر / 1 لتر). مصلّب أسرع لإصلاحات البقع والمتوسطة في الجو البارد. استخدمه مع كلير كابسي MS بالنسبة المذكورة في ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-652-fast-ms-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-652-0-5lt",
+        "label": {
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
+        },
+        "price": 35,
+        "sku": "JAH-KAPCI-652-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-652-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-652-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "kapci",
+      "652"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "652",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-656",
+    "slug": "kapci-656-slow-ms-hardener",
+    "name": {
+      "en": "Kapci 656 Slow MS Hardener",
+      "ar": "[AR_PLACEHOLDER] Kapci 656 Slow MS Hardener"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 656 slow MS hardener (0.5 L / 1 L). Slow hardener for larger jobs and high ambient temperature. Extends pot life of Kapci MS clears; follow TDS mix ratios.",
+      "ar": "هاردنر MS بطيء كابسي 656 (0.5 لتر / 1 لتر). مصلّب بطيء للأعمال الكبيرة والجو الحار. يطيل عمر خلطة كلير كابسي MS؛ نسب الخلط حسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-656-slow-ms-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-656-0-5lt",
+        "label": {
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
+        },
+        "price": 35,
+        "sku": "JAH-KAPCI-656-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-656-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 65,
+        "sku": "JAH-KAPCI-656-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "kapci",
+      "656"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "656",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-800",
+    "slug": "kapci-800-1k-etch-primer",
+    "name": {
+      "en": "Kapci 800 1K Etch Primer",
+      "ar": "[AR_PLACEHOLDER] Kapci 800 1K Etch Primer"
+    },
+    "brand": "kapci",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 800 1K etch primer (1 L / 3.6 L). Etch primer for bare steel and treated metal under 1K/2K topcoats and Kapci basecoats. Spray a thin coat for adhesion; overcoat within the TDS window.",
+      "ar": "برايمر حفر 1K كابسي 800 (1 لتر / 3.6 لتر). برايمر حفر للحديد العاري والمعادن المعالجة تحت طلاءات 1K/2K وبيسكوت كابسي. رش طبقة رقيقة للالتصاق؛ أعد الطلاء ضمن نافذة ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-800-1k-etch-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-800-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-800-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-800-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 125,
+        "sku": "JAH-KAPCI-800-3.6LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "primers",
+      "kapci",
+      "800"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "800",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-805",
+    "slug": "kapci-805-2k-wash-primer",
+    "name": {
+      "en": "Kapci 805 2K Wash Primer",
+      "ar": "[AR_PLACEHOLDER] Kapci 805 2K Wash Primer"
+    },
+    "brand": "kapci",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 805 2K wash primer (1 L / 3.6 L). Two-component wash primer for steel, galvanised steel and aluminium. Mix with activator, spray lightly, then overcoat with filler or primer as directed.",
+      "ar": "واش برايمر 2K كابسي 805 (1 لتر / 3.6 لتر). برايمر غسيل ثنائي المكون للحديد والمجلفن والألمنيوم. اخلطه مع المنشط، رش خفيفاً، ثم غطه بالفيلر أو البرايمر حسب التعليمات."
+    },
+    "images": [
+      "/products/kapci/kapci-805-2k-wash-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-805-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-805-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-805-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 130,
+        "sku": "JAH-KAPCI-805-3.6LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "primers",
+      "kapci",
+      "805"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "805",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-835",
+    "slug": "kapci-835-1k-synthetic-primer",
+    "name": {
+      "en": "Kapci 835 1K Synthetic Primer",
+      "ar": "[AR_PLACEHOLDER] Kapci 835 1K Synthetic Primer"
+    },
+    "brand": "kapci",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 835 1K synthetic primer (1 L / 3.6 L). Fast-drying synthetic primer with good corrosion resistance and adhesion. Suitable under Kapci topcoat systems; sand lightly before colour.",
+      "ar": "برايمر صناعي 1K كابسي 835 (1 لتر / 3.6 لتر). برايمر صناعي سريع الجفاف بمقاومة جيدة للصدأ والالتصاق. مناسب تحت أنظمة كابسي؛ صنفر خفيفاً قبل اللون."
+    },
+    "images": [
+      "/products/kapci/kapci-835-1k-synthetic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-835-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 45,
+        "sku": "JAH-KAPCI-835-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-835-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 150,
+        "sku": "JAH-KAPCI-835-3.6LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "primers",
+      "kapci",
+      "835"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "835",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-850",
+    "slug": "kapci-850-synthetic-primer",
+    "name": {
+      "en": "Kapci 850 Synthetic Primer",
+      "ar": "[AR_PLACEHOLDER] Kapci 850 Synthetic Primer"
+    },
+    "brand": "kapci",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 850 synthetic primer (1 L / 3.6 L). 1K fast-dry synthetic primer for anticorrosion protection and adhesion on prepared panels. Apply evenly and allow flash before sanding or topcoating.",
+      "ar": "برايمر صناعي كابسي 850 (1 لتر / 3.6 لتر). برايمر 1K سريع الجفاف لحماية من الصدأ والالتصاق على الألواح المجهزة. رش بشكل متساوٍ واترك تجفيفاً أولياً قبل الصنفرة أو الطلاء النهائي."
+    },
+    "images": [
+      "/products/kapci/kapci-850-synthetic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-850-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 45,
+        "sku": "JAH-KAPCI-850-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-850-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 150,
+        "sku": "JAH-KAPCI-850-3.6LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "primers",
+      "kapci",
+      "850"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "850",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
+    "id": "jah-kapci-880",
+    "slug": "kapci-880-2k-epoxy-primer",
+    "name": {
+      "en": "Kapci 880 2K epoxy Primer",
+      "ar": "[AR_PLACEHOLDER] Kapci 880 2K epoxy Primer"
+    },
+    "brand": "kapci",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 880 2K epoxy primer (1 L / 3.6 L). Epoxy primer with strong chemical and corrosion resistance for demanding refinish work. Mix with epoxy hardener, spray, then overcoat per the TDS.",
+      "ar": "برايمر إيبوكسي 2K كابسي 880 (1 لتر / 3.6 لتر). برايمر إيبوكسي بمقاومة كيميائية وصدأ عالية للأعمال الصعبة. اخلطه مع هاردنر الإيبوكسي، رش، ثم غطه حسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/kapci-880-2k-epoxy-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-kapci-880-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-KAPCI-880-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-kapci-880-3-6lt",
+        "label": {
+          "en": "3.6 Litre",
+          "ar": "3.6 لتر"
+        },
+        "price": 215,
+        "sku": "JAH-KAPCI-880-3.6LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "primers",
+      "kapci",
+      "880"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "KAPCI",
+    "kapciCode": "880",
+    "sourceUrl": "https://kapci.com/automotive-refinish-kapci-system-3/",
+    "hidden": false
+  },
+  {
     "id": "jah-8",
     "slug": "kapci-anti-scratch-hs-clear-coat-6050-ltr",
     "name": {
@@ -16492,8 +18496,8 @@
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Kapci Anti-Scratch HS Clear Coat 6050 LTR",
-      "ar": ""
+      "en": "Kapci 6050 anti-scratch HS clearcoat. High-solids clear with improved scratch resistance for a long-lasting gloss over basecoat. Mix with the matching Kapci hardener and spray as per the TDS.",
+      "ar": "كلير كوت إتش إس مقاوم للخدش كابسي 6050. كلير عالي المواد الصلبة بمقاومة خدش أفضل ولمعان يدوم فوق البيسكوت. اخلطه مع هاردنر كابسي المطابق ورش حسب ورقة البيانات."
     },
     "images": [
       "/products/kapci-anti-scratch-hs-clear-coat-6050-ltr.webp"
@@ -16505,8 +18509,7 @@
           "en": "6050 L",
           "ar": "6050 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-8",
         "inStock": false
       }
@@ -16532,8 +18535,8 @@
     "category": "thinners",
     "subcategory": "",
     "description": {
-      "en": "Kapci Bace Coat Thinner Stnrd 610 1L",
-      "ar": ""
+      "en": "Kapci 610 standard basecoat thinner, 1 L. Thinner for Kapci solvent basecoat colours. Use only in basecoat mixes at the ratio on the colour or system TDS.",
+      "ar": "ثنر بيسكوت قياسي كابسي 610، 1 لتر. ثنر لألوان بيسكوت كابسي بالمذيب. استخدمه فقط في خلط البيسكوت بالنسبة المذكورة في ورقة بيانات اللون أو النظام."
     },
     "images": [
       "/products/kapci-bace-coat-thinner-stnrd-610-1l.webp"
@@ -16545,8 +18548,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 30,
         "sku": "JAH-667",
         "inStock": false
       }
@@ -16572,8 +18574,8 @@
     "category": "car-care",
     "subcategory": "",
     "description": {
-      "en": "Kapci Degreaser 605 1L",
-      "ar": ""
+      "en": "Kapci 605 degreaser, 1 L. Surface cleaner for wiping panels before primer or paint. Removes oils and silicone; wipe wet then dry with a clean cloth.",
+      "ar": "مزيل دهون كابسي 605، 1 لتر. منظف أسطح لمسح الألواح قبل البرايمر أو الطلاء. يزيل الزيوت والسيليكون؛ امسح رطباً ثم جفف بقطعة نظيفة."
     },
     "images": [
       "/products/kapci-degreaser-605-1l.webp"
@@ -16585,8 +18587,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-669",
         "inStock": false
       }
@@ -16602,6 +18603,59 @@
     "createdAt": "2026-10-13"
   },
   {
+    "id": "jah-dima-370",
+    "slug": "dima-370-lightweight-body-filler",
+    "name": {
+      "en": "Kapci Dima 370 Lightweight Body Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci Dima 370 Lightweight Body Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Dima 370 lightweight body filler (2 KG / 3.6 KG). Ultra-light polyester filler that is easy to spread and sand. Mix with hardener, fill dents, cure and shape before primer.",
+      "ar": "معجون هيكل خفيف كابسي ديما 370 (2 كغ / 3.6 كغ). معجون بوليستر خفيف جداً سهل الفرد والصنفرة. اخلطه مع المصلّب، عبّئ، اتركه يتصلب ثم شكّله قبل البرايمر."
+    },
+    "images": [
+      "/products/kapci/dima-370-lightweight-body-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-dima-370-2kg",
+        "label": {
+          "en": "2 KG",
+          "ar": "2 كغ"
+        },
+        "price": 40,
+        "sku": "JAH-DIMA-370-2KG",
+        "inStock": false
+      },
+      {
+        "id": "jah-dima-370-3-6kg",
+        "label": {
+          "en": "3.6 KG",
+          "ar": "3.6 كغ"
+        },
+        "price": 80,
+        "sku": "JAH-DIMA-370-3.6KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "dima",
+      "370"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "DIMA",
+    "kapciCode": "370",
+    "sourceUrl": "https://kapci.com/automotive-refinish-dima-low-voc/",
+    "hidden": false
+  },
+  {
     "id": "jah-265",
     "slug": "kapci-flkk20-300-k20-fast-cut-compound-300g",
     "name": {
@@ -16612,8 +18666,8 @@
     "category": "car-care",
     "subcategory": "",
     "description": {
-      "en": "Kapci FLKK20/300 K20 Fast Cut Compound 300G",
-      "ar": ""
+      "en": "Kapci K20 fast-cut compound, 300 g. Paste compound for removing sanding marks and restoring gloss after refinish. Use with a polishing machine and the right pad; wipe residue clean.",
+      "ar": "مركب قطع سريع كابسي K20، 300 غ. معجون لإزالة آثار الصنفرة واستعادة اللمعان بعد الطلاء. استخدمه مع جهاز التلميع واللبادة المناسبة؛ امسح البقايا جيداً."
     },
     "images": [
       "/products/kapci-flkk20-300-k20-fast-cut-compound-300g.webp"
@@ -16625,8 +18679,7 @@
           "en": "300 G",
           "ar": "300 G"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 25,
         "sku": "JAH-265",
         "inStock": false
       }
@@ -16652,8 +18705,8 @@
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Kapci Hardener 651 1LTR",
-      "ar": ""
+      "en": "Kapci 651 hardener, 1 L. Normal MS hardener for Kapci 2K clears and compatible products. Mix at the ratio printed on the clear or filler data sheet.",
+      "ar": "هاردنر كابسي 651، 1 لتر. مصلّب MS عادي لكلير كابسي 2K والمنتجات المتوافقة. اخلطه بالنسبة المطبوعة على ورقة بيانات الكلير أو الفيلر."
     },
     "images": [
       "/products/kapci-hardener-651-1ltr.webp"
@@ -16665,8 +18718,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 65,
         "sku": "JAH-22",
         "inStock": false
       }
@@ -16692,8 +18744,8 @@
     "category": "car-care",
     "subcategory": "",
     "description": {
-      "en": "Kapci K20 Fast Cut Compound 1L",
-      "ar": ""
+      "en": "Kapci K20 fast-cut compound, 1 L. Larger pack of K20 paste for cutting sanding haze and bringing back gloss. Machine polish with a cutting pad; finish with a finer polish if needed.",
+      "ar": "مركب قطع سريع كابسي K20، 1 لتر. عبوة أكبر من معجون K20 لإزالة ضباب الصنفرة واستعادة اللمعان. تلميع آلي بلبادة قطع؛ أنهِ بملمّع أنعم عند الحاجة."
     },
     "images": [
       "/products/kapci-k20-fast-cut-compound-1l.webp"
@@ -16705,8 +18757,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-1145",
         "inStock": false
       }
@@ -16732,8 +18783,8 @@
     "category": "car-care",
     "subcategory": "",
     "description": {
-      "en": "Kapci K40 Medium Cut Compound",
-      "ar": ""
+      "en": "Kapci K40 medium-cut compound. Mid-cut polish for refining after heavy cutting or light sanding marks. Use by machine with a medium pad for a cleaner gloss before wax.",
+      "ar": "مركب قطع متوسط كابسي K40. ملمّع متوسط بعد القطع الثقيل أو آثار الصنفرة الخفيفة. استخدمه آلياً بلبادة متوسطة للمعان أنظف قبل الشمع."
     },
     "images": [
       "/products/kapci-k40-medium-cut-compound.webp"
@@ -16745,8 +18796,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-1143",
         "inStock": false
       }
@@ -16771,8 +18821,8 @@
     "category": "car-care",
     "subcategory": "",
     "description": {
-      "en": "Kapci K40 Medium Cut Compound",
-      "ar": ""
+      "en": "Kapci K40 medium-cut compound (300 g / 1 L). Medium abrasive compound for refining paint after cutting. Machine apply, then wipe and inspect under good light.",
+      "ar": "مركب قطع متوسط كابسي K40 (300 غ / 1 لتر). مركب متوسط الحبيبات لتنعيم الطلاء بعد القطع. طبّقه آلياً ثم امسح وافحص تحت إضاءة جيدة."
     },
     "images": [
       "/products/kapci-k40-medium-cut-compound-266.webp"
@@ -16784,8 +18834,7 @@
           "en": "300 G",
           "ar": "300 G"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 25,
         "sku": "JAH-266",
         "inStock": false
       },
@@ -16795,8 +18844,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-1144",
         "inStock": false
       }
@@ -16813,31 +18861,656 @@
     "createdAt": "2026-10-13"
   },
   {
-    "id": "jah-kapci-putty-3-5kg",
-    "slug": "kapci-polyester-putty-3-5kg",
+    "id": "jah-latico-5250",
+    "slug": "latico-5250-lightweight-body-filler",
     "name": {
-      "en": "Kapci Polyester Putty 3.5 KG",
-      "ar": "معجون بوليستر كابسي 3.5 كغ"
+      "en": "Kapci Latico 5250 Lightweight Body Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5250 Lightweight Body Filler"
     },
     "brand": "kapci",
     "category": "body-fillers",
     "subcategory": "",
     "description": {
-      "en": "Kapci Coatings Polyester Putty body filler, 3.5 KG. Available in grey and yellow. For price, contact us on WhatsApp.",
-      "ar": "معجون بوليستر من كابسي كوتينغز لتعبئة الهيكل، 3.5 كغ. متوفر باللون الرمادي والأصفر. للسعر تواصل معنا على واتساب."
+      "en": "Kapci Latico 5250 lightweight body filler (3.6 KG). Lightweight polyester filler for general body repairs. Mix with hardener, fill, cure and sand smooth before priming.",
+      "ar": "معجون هيكل خفيف كابسي لاتيكو 5250 (3.6 كغ). معجون بوليستر خفيف لإصلاحات الهيكل العامة. اخلطه مع المصلّب، عبّئ، اتركه يتصلب وصنفر ناعماً قبل البرايمر."
     },
     "images": [
+      "/products/kapci/latico-5250-lightweight-body-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5250-3-6kg",
+        "label": {
+          "en": "3.6 KG",
+          "ar": "3.6 كغ"
+        },
+        "price": 70,
+        "sku": "JAH-LATICO-5250-3.6KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "latico",
+      "5250"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5250",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5300",
+    "slug": "latico-5300-1k-fast-dry-filler",
+    "name": {
+      "en": "Kapci Latico 5300 1K Fast Dry Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5300 1K Fast Dry Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5300 1K fast-dry filler. Nitrocellulose-blend 1K filler for quick build and easy sanding before topcoat. Apply thin coats and respect flash times.",
+      "ar": "فيلر 1K سريع الجفاف كابسي لاتيكو 5300. فيلر 1K من مزيج النيتروسليلوز للبناء السريع والصنفرة السهلة قبل الطلاء النهائي. ضع طبقات رقيقة واحترم أوقات التجفيف."
+    },
+    "images": [
+      "/products/kapci/latico-5300-1k-fast-dry-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5300-std",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 40,
+        "sku": "JAH-LATICO-5300",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "latico",
+      "5300"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5300",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5450",
+    "slug": "latico-5450-2k-acrylic-filler",
+    "name": {
+      "en": "Kapci Latico 5450 2K Acrylic Filler",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5450 2K Acrylic Filler"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5450 2K acrylic filler. Fast-dry 2K acrylic primer filler under solvent topcoats. Mix with Latico hardener, spray, dry and sand for a level base.",
+      "ar": "فيلر أكريليك 2K كابسي لاتيكو 5450. برايمر فيلر 2K سريع الجفاف تحت الطلاء بالمذيب. اخلطه مع هاردنر لاتيكو، رش، جفف وصنفر لأساس مستوٍ."
+    },
+    "images": [
+      "/products/kapci/latico-5450-2k-acrylic-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5450-std",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 60,
+        "sku": "JAH-LATICO-5450",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "body-fillers",
+      "latico",
+      "5450"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5450",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5550",
+    "slug": "latico-5550-normal-thinner",
+    "name": {
+      "en": "Kapci Latico 5550 Normal Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5550 Normal Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5550 normal thinner (1 L / 5 L). Universal thinner for Latico products at normal temperature. Sets spray viscosity as shown on each product TDS.",
+      "ar": "ثنر عادي كابسي لاتيكو 5550 (1 لتر / 5 لتر). ثنر عام لمنتجات لاتيكو في درجة الحرارة العادية. يضبط لزوجة الرش حسب ورقة بيانات كل منتج."
+    },
+    "images": [
+      "/products/kapci/latico-5550-normal-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5550-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-LATICO-5550-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5550-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 145,
+        "sku": "JAH-LATICO-5550-5LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "latico",
+      "5550"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5550",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5560",
+    "slug": "latico-5560-slow-thinner",
+    "name": {
+      "en": "Kapci Latico 5560 Slow Thinner",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5560 Slow Thinner"
+    },
+    "brand": "kapci",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5560 slow thinner (1 L / 5 L). Slow thinner for Latico systems in warm conditions or larger areas. Use the mix guidance on the product data sheet.",
+      "ar": "ثنر بطيء كابسي لاتيكو 5560 (1 لتر / 5 لتر). ثنر بطيء لأنظمة لاتيكو في الجو الحار أو المساحات الكبيرة. اتبع إرشادات الخلط في ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/latico-5560-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5560-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-LATICO-5560-1LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5560-5lt",
+        "label": {
+          "en": "5 Litre",
+          "ar": "5 لتر"
+        },
+        "price": 145,
+        "sku": "JAH-LATICO-5560-5LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "thinners",
+      "latico",
+      "5560"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5560",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5600",
+    "slug": "latico-5600-normal-hardener",
+    "name": {
+      "en": "Kapci Latico 5600 Normal Hardener",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5600 Normal Hardener"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5600 normal hardener (0.5 L / 1 L). Standard hardener for Latico 2K clears and fillers at normal shop temperature. Mix at the ratio on the companion product TDS.",
+      "ar": "هاردنر عادي كابسي لاتيكو 5600 (0.5 لتر / 1 لتر). مصلّب قياسي لكلير وفيلر لاتيكو 2K في درجة حرارة الورشة العادية. اخلطه بالنسبة في ورقة بيانات المنتج المرافق."
+    },
+    "images": [
+      "/products/kapci/latico-5600-normal-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5600-0-5lt",
+        "label": {
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-LATICO-5600-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5600-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-LATICO-5600-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5600"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5600",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5610",
+    "slug": "latico-5610-fast-hardener",
+    "name": {
+      "en": "Kapci Latico 5610 Fast Hardener",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5610 Fast Hardener"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5610 fast hardener (0.5 L / 1 L). Fast hardener for spot and partial Latico 2K repairs in cooler weather. Follow the clear or filler mix ratio on the TDS.",
+      "ar": "هاردنر سريع كابسي لاتيكو 5610 (0.5 لتر / 1 لتر). مصلّب سريع لإصلاحات لاتيكو 2K الجزئية في الجو البارد. نسبة الخلط حسب ورقة بيانات الكلير أو الفيلر."
+    },
+    "images": [
+      "/products/kapci/latico-5610-fast-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5610-0-5lt",
+        "label": {
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-LATICO-5610-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5610-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-LATICO-5610-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5610"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5610",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5620",
+    "slug": "latico-5620-slow-hardener",
+    "name": {
+      "en": "Kapci Latico 5620 Slow Hardener",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5620 Slow Hardener"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5620 slow hardener (0.5 L / 1 L). Slow hardener for full resprays and high temperature with Latico 2K products. Extends working time; use TDS ratios.",
+      "ar": "هاردنر بطيء كابسي لاتيكو 5620 (0.5 لتر / 1 لتر). مصلّب بطيء لإعادة الطلاء الكامل والجو الحار مع منتجات لاتيكو 2K. يطيل وقت العمل؛ استخدم نسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/latico-5620-slow-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5620-0-5lt",
+        "label": {
+          "en": "0.5 Litre",
+          "ar": "0.5 لتر"
+        },
+        "price": 40,
+        "sku": "JAH-LATICO-5620-0.5LT",
+        "inStock": false
+      },
+      {
+        "id": "jah-latico-5620-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-LATICO-5620-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5620"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5620",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5800",
+    "slug": "latico-5800-2k-acrylic-clearcoat",
+    "name": {
+      "en": "Kapci Latico 5800 2K Acrylic Clearcoat",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5800 2K Acrylic Clearcoat"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5800 2K acrylic clearcoat (1 L). Air-dry acrylic clear for a gloss finish over basecoat. Mix with Latico hardener and spray 2 coats with flash between.",
+      "ar": "كلير كوت أكريليك 2K كابسي لاتيكو 5800 (1 لتر). كلير أكريليك يجف بالهواء لطلاء لامع فوق البيسكوت. اخلطه مع هاردنر لاتيكو ورش طبقتين مع تجفيف أولي بينهما."
+    },
+    "images": [
+      "/products/kapci/latico-5800-2k-acrylic-clearcoat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5800-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 60,
+        "sku": "JAH-LATICO-5800-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5800"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5800",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5850",
+    "slug": "latico-5850-2k-acrylic-clearcoat",
+    "name": {
+      "en": "Kapci Latico 5850 2K Acrylic Clearcoat",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5850 2K Acrylic Clearcoat"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5850 2K acrylic clearcoat (1 L). Clearcoat suited to faster repairs and air-dry conditions. Mix with the correct Latico hardener per the TDS for a bright gloss.",
+      "ar": "كلير كوت أكريليك 2K كابسي لاتيكو 5850 (1 لتر). كلير مناسب للإصلاحات الأسرع والتجفيف بالهواء. اخلطه مع هاردنر لاتيكو الصحيح حسب ورقة البيانات للمعان واضح."
+    },
+    "images": [
+      "/products/kapci/latico-5850-2k-acrylic-clearcoat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5850-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 60,
+        "sku": "JAH-LATICO-5850-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5850"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5850",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5860",
+    "slug": "latico-5860-2k-acrylic-clearcoat",
+    "name": {
+      "en": "Kapci Latico 5860 2K Acrylic Clearcoat",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5860 2K Acrylic Clearcoat"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5860 2K acrylic clearcoat (1 L). Acrylic clear for air drying over solvent basecoat. Mix with hardener, spray evenly and allow full cure before polishing.",
+      "ar": "كلير كوت أكريليك 2K كابسي لاتيكو 5860 (1 لتر). كلير أكريليك للتجفيف بالهواء فوق البيسكوت بالمذيب. اخلطه مع الهاردنر، رش بشكل متساوٍ واتركه يتصلب قبل التلميع."
+    },
+    "images": [
+      "/products/kapci/latico-5860-2k-acrylic-clearcoat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5860-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 60,
+        "sku": "JAH-LATICO-5860-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5860"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5860",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-latico-5950",
+    "slug": "latico-5950-2k-hs-acrylic-clearcoat",
+    "name": {
+      "en": "Kapci Latico 5950 2K HS Acrylic Clearcoat",
+      "ar": "[AR_PLACEHOLDER] Kapci Latico 5950 2K HS Acrylic Clearcoat"
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Latico 5950 2K HS acrylic clearcoat (1 L). High-solids clear for all repair sizes with strong gloss and build. Mix with Latico hardener as directed on the TDS.",
+      "ar": "كلير كوت أكريليك 2K عالي المواد الصلبة كابسي لاتيكو 5950 (1 لتر). كلير عالي المواد الصلبة لكل أحجام الإصلاح بلمعان وبناء قوي. اخلطه مع هاردنر لاتيكو حسب ورقة البيانات."
+    },
+    "images": [
+      "/products/kapci/latico-5950-2k-hs-acrylic-clearcoat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-latico-5950-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-LATICO-5950-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "latico",
+      "5950"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "LATICO",
+    "kapciCode": "5950",
+    "sourceUrl": "https://kapci.com/automotive-refinish-latico/",
+    "hidden": false
+  },
+  {
+    "id": "jah-7",
+    "slug": "kapci-2k-ms-clearcoat-3001-1l",
+    "name": {
+      "en": "Kapci Matt Clearcoat 3001 1L",
+      "ar": ""
+    },
+    "brand": "kapci",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci 3001 matt clearcoat, 1 L. 2K MS matt clear for a low-gloss finish on body repairs. Mix with Kapci MS hardener and spray for an even satin/matt appearance.",
+      "ar": "كلير كوت مطفي كابسي 3001، 1 لتر. كلير 2K MS لمسة مطفية على إصلاحات الهيكل. اخلطه مع هاردنر كابسي MS ورش لمظهر ساتان/مطفٍ متساوٍ."
+    },
+    "images": [
+      "/products/kapci-2k-ms-clearcoat-3001-1l.webp"
+    ],
+    "variants": [
+      {
+        "id": "7",
+        "label": {
+          "en": "1 L",
+          "ar": "1 L"
+        },
+        "price": 50,
+        "sku": "JAH-7",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "clear-coats",
+      "1 L"
+    ],
+    "example": false,
+    "hidden": false,
+    "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-kapci-putty",
+    "slug": "kapci-polyester-putty",
+    "name": {
+      "en": "Kapci Polyester Putty",
+      "ar": "معجون بوليستر كابسي"
+    },
+    "brand": "kapci",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci polyester putty body filler in Grey or Yellow, 1.85 KG or 3.5 KG. Mix with the hardener tube, fill dents and sand smooth before primer. Choose size and colour to match the job.",
+      "ar": "معجون بوليستر كابسي لتعبئة الهيكل بالرمادي أو الأصفر، 1.85 كغ أو 3.5 كغ. اخلطه مع أنبوب المصلّب، عبّئ النتوءات وصنفر ناعماً قبل البرايمر. اختر المقاس واللون حسب العمل."
+    },
+    "images": [
+      "/products/kapci-polyester-putty-350-1-85kg.webp",
       "/products/kapci-polyester-putty-3-5kg.webp"
     ],
     "variants": [
+      {
+        "id": "kapci-putty-1-85kg-grey",
+        "label": {
+          "en": "Grey 1.85 KG",
+          "ar": "رمادي 1.85 كغ"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-PUTTY-1.85KG-GREY",
+        "inStock": false
+      },
+      {
+        "id": "kapci-putty-1-85kg-yellow",
+        "label": {
+          "en": "Yellow 1.85 KG",
+          "ar": "أصفر 1.85 كغ"
+        },
+        "price": 40,
+        "sku": "JAH-KAPCI-PUTTY-1.85KG-YELLOW",
+        "inStock": false
+      },
       {
         "id": "kapci-putty-3-5kg-grey",
         "label": {
           "en": "Grey 3.5 KG",
           "ar": "رمادي 3.5 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-KAPCI-PUTTY-3.5KG-GREY",
         "inStock": false
       },
@@ -16847,8 +19520,7 @@
           "en": "Yellow 3.5 KG",
           "ar": "أصفر 3.5 كغ"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-KAPCI-PUTTY-3.5KG-YELLOW",
         "inStock": false
       }
@@ -16858,61 +19530,8 @@
       "kapci",
       "body-fillers",
       "putty",
-      "3.5 KG",
-      "grey",
-      "yellow"
-    ],
-    "example": false,
-    "createdAt": "2026-10-30",
-    "hidden": false
-  },
-  {
-    "id": "jah-kapci-putty-1-85kg",
-    "slug": "kapci-polyester-putty-350-1-85kg",
-    "name": {
-      "en": "Kapci Polyester Putty 350 1.85KG",
-      "ar": "معجون بوليستر كابسي 350 1.85 كغ"
-    },
-    "brand": "kapci",
-    "category": "body-fillers",
-    "subcategory": "",
-    "description": {
-      "en": "Kapci Coatings Polyester Putty 350 body filler, 1.85 KG. Available in grey and yellow. For wholesale prices, contact us on WhatsApp.",
-      "ar": "معجون بوليستر 350 من كابسي كوتينغز لتعبئة الهيكل، 1.85 كغ. متوفر باللون الرمادي والأصفر. لأسعار الجملة تواصل معنا على واتساب."
-    },
-    "images": [
-      "/products/kapci-polyester-putty-350-1-85kg.webp"
-    ],
-    "variants": [
-      {
-        "id": "kapci-putty-1-85kg-grey",
-        "label": {
-          "en": "Grey 1.85 KG",
-          "ar": "رمادي 1.85 كغ"
-        },
-        "price": 0,
-        "sku": "JAH-KAPCI-PUTTY-1.85KG-GREY",
-        "inStock": false,
-        "priceOnRequest": true
-      },
-      {
-        "id": "kapci-putty-1-85kg-yellow",
-        "label": {
-          "en": "Yellow 1.85 KG",
-          "ar": "أصفر 1.85 كغ"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-KAPCI-PUTTY-1.85KG-YELLOW",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "kapci",
-      "body-fillers",
-      "putty",
       "1.85 KG",
+      "3.5 KG",
       "grey",
       "yellow"
     ],
@@ -16944,8 +19563,7 @@
           "en": "1.85 KG",
           "ar": "1.85 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-569",
         "inStock": false
       }
@@ -16971,8 +19589,8 @@
     "category": "body-fillers",
     "subcategory": "",
     "description": {
-      "en": "Kapci Polyester Putty Lw White 4KG",
-      "ar": ""
+      "en": "Kapci lightweight white polyester putty, 4 KG. Light PE filler for larger fills with easier sanding. Mix with hardener, apply, cure fully, then sand before primer.",
+      "ar": "معجون بوليستر أبيض خفيف كابسي، 4 كغ. معجون PE خفيف للتعبئة الأكبر مع صنفرة أسهل. اخلطه مع المصلّب، طبّق، اتركه يتصلب تماماً ثم صنفر قبل البرايمر."
     },
     "images": [
       "/products/kapci-polyester-putty-lw-white-4kg.webp"
@@ -16984,8 +19602,7 @@
           "en": "4 KG",
           "ar": "4 KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-570",
         "inStock": false
       }
@@ -16999,6 +19616,49 @@
     "example": false,
     "hidden": false,
     "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-prima-8080",
+    "slug": "prima-8080-degreaser",
+    "name": {
+      "en": "Kapci Prima 8080 Degreaser",
+      "ar": "[AR_PLACEHOLDER] Kapci Prima 8080 Degreaser"
+    },
+    "brand": "kapci",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Kapci Prima 8080 degreaser (1 L). Preparation wipe to remove dirt, grease and silicone before painting. Apply with a clean cloth and wipe dry; store away from heat and flame.",
+      "ar": "مزيل دهون كابسي بريما 8080 (1 لتر). مسح تحضيري لإزالة الأوساخ والزيوت والسيليكون قبل الطلاء. استخدم قطعة نظيفة ثم جفف؛ احفظه بعيداً عن الحرارة واللهب."
+    },
+    "images": [
+      "/products/kapci/prima-8080-degreaser.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-prima-8080-1lt",
+        "label": {
+          "en": "1 Litre",
+          "ar": "1 لتر"
+        },
+        "price": 70,
+        "sku": "JAH-PRIMA-8080-1LT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "kapci",
+      "other",
+      "prima",
+      "8080"
+    ],
+    "example": false,
+    "createdAt": "2026-12-01",
+    "kapciSystem": "PRIMA",
+    "kapciCode": "8080",
+    "sourceUrl": "https://kapci.com/automotive-refinish-prima-system/",
+    "hidden": false
   },
   {
     "id": "jah-734",
@@ -17274,6 +19934,48 @@
     "createdAt": "2026-10-13"
   },
   {
+    "id": "jah-liberty-605-2k-acrylic-thinner-slow",
+    "slug": "liberty-605-2k-acrylic-thinner-slow",
+    "name": {
+      "en": "Liberty 605 2K Acrylic Thinner Slow",
+      "ar": "ليبرتي 605 2K أكريليك ثنر سلو"
+    },
+    "brand": "liberty",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Liberty Paints 605 2K acrylic slow thinner for mixing 2K acrylic clears and topcoats. 1 US Gallon — slower evaporation for large panels and warmer conditions. Follow the product data sheet for mix ratios.",
+      "ar": "ثنر أكريليك 2K بطيء 605 من ليبرتي بينتس لخلط كلير كوت والأصباغ 2K. جالون أمريكي واحد — تبخر أبطأ للألواح الكبيرة والأجواء الحارة. نسبة الخلط حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/liberty-605-2k-acrylic-thinner-slow.webp"
+    ],
+    "variants": [
+      {
+        "id": "liberty-605-2k-acrylic-thinner-slow",
+        "label": {
+          "en": "1 US Gallon",
+          "ar": "جالون أمريكي"
+        },
+        "price": 45,
+        "sku": "JAH-LIBERTY-605-1USG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "liberty",
+      "thinners",
+      "605",
+      "2k",
+      "acrylic",
+      "slow"
+    ],
+    "example": false,
+    "createdAt": "2026-11-23",
+    "hidden": false
+  },
+  {
     "id": "jah-571",
     "slug": "liberty-body-filler",
     "name": {
@@ -17309,8 +20011,50 @@
       "body-fillers"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-liberty-grey-2250-2k-primer-hardener",
+    "slug": "liberty-grey-2250-2k-primer-hardener",
+    "name": {
+      "en": "Liberty Grey 2250 2K Primer & Hardener",
+      "ar": "ليبرتي رمادي 2250 برايمر 2K وهاردنر"
+    },
+    "brand": "liberty",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Liberty Paints Grey 2250 2K primer (1 L) with 2K Primer Hardener (0.25 L). Two-component grey undercoat for automotive refinish work. Follow the TDS for mix ratio, PPE, and ventilation guidance.",
+      "ar": "برايمر 2K رمادي ليبرتي 2250 (1 لتر) مع هاردنر برايمر 2K (0.25 لتر). طبقة أساس رمادية ثنائية المكون لأعمال طلاء السيارات. نسبة الخلط ومعدات الحماية والتهوية حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/liberty-grey-2250-2k-primer-hardener.webp",
+      "/products/liberty-grey-2250-2k-primer-hardener-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "liberty-grey-2250-2k-primer-hardener",
+        "label": {
+          "en": "1 L + hardener 0.25 L",
+          "ar": "1 لتر + هاردنر 0.25 لتر"
+        },
+        "price": 50,
+        "sku": "JAH-LIBERTY-GREY2250-H025",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "liberty",
+      "primers",
+      "2k",
+      "grey-2250",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-24",
+    "hidden": false
   },
   {
     "id": "jah-1005",
@@ -31014,8 +33758,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 75,
         "sku": "JAH-703",
         "inStock": false
       }
@@ -31054,8 +33797,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 75,
         "sku": "JAH-704",
         "inStock": false
       }
@@ -31153,14 +33895,14 @@
     "slug": "nason-1k-plastic-primer-n-3300-500ml",
     "name": {
       "en": "Nason 1K Plastic Primer N-3300 500ML",
-      "ar": ""
+      "ar": "ناسون برايمر بلاستيك 1K N-3300 500 مل"
     },
     "brand": "nason",
     "category": "primers",
     "subcategory": "",
     "description": {
-      "en": "Nason 1K Plastic Primer N-3300 500ML",
-      "ar": ""
+      "en": "Nason N-3300 1K plastic primer, 500 ml. Adhesion promoter for plastic bumpers and trim before primer or topcoat. Shake well and spray a light coat — follow the TDS.",
+      "ar": "برايمر بلاستيك 1K ناسون N-3300، 500 مل. محفز التصاق لمصدات البلاستيك والزخارف قبل البرايمر أو الطلاء النهائي. رج جيداً ورش طبقة خفيفة — اتبع ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-1k-plastic-primer-n-3300-500ml.webp"
@@ -31172,8 +33914,7 @@
           "en": "500 ML",
           "ar": "500 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 30,
         "sku": "JAH-655",
         "inStock": false
       }
@@ -31193,14 +33934,14 @@
     "slug": "nason-1k-primer-n-3000-1ltr",
     "name": {
       "en": "Nason 1K Primer N-3000 1LTR",
-      "ar": ""
+      "ar": "ناسون برايمر 1K N-3000 1 لتر"
     },
     "brand": "nason",
     "category": "primers",
     "subcategory": "",
     "description": {
-      "en": "Nason 1K Primer N-3000 1LTR",
-      "ar": ""
+      "en": "Nason N-3000 1K primer, 1 L. Single-component primer for prepared panels before basecoat. Easy to sand; follow the product data sheet for flash and overcoat times.",
+      "ar": "برايمر 1K ناسون N-3000، 1 لتر. برايمر أحادي المكون للألواح المجهزة قبل البيسكوت. سهل الصنفرة؛ أوقات التجفيف والطلاء حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-1k-primer-n-3000-1ltr.webp"
@@ -31212,8 +33953,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 55,
         "sku": "JAH-656",
         "inStock": false
       }
@@ -31233,14 +33973,14 @@
     "slug": "nason-2k-clear-hs-n-4100-1ltr",
     "name": {
       "en": "Nason 2K Clear HS N-4100 1LTR",
-      "ar": ""
+      "ar": "ناسون كلير كوت إتش إس 2K N-4100 1 لتر"
     },
     "brand": "nason",
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Clear HS N-4100 1LTR",
-      "ar": ""
+      "en": "Nason N-4100 2K high-solids clear coat, 1 L. Durable gloss clear for automotive refinish over basecoat. Mix with the matching Nason 2K hardener per the TDS.",
+      "ar": "كلير كوت 2K عالي المواد الصلبة ناسون N-4100، 1 لتر. كلير لامع ومتين لطلاء السيارات فوق البيسكوت. اخلط مع هاردنر ناسون 2K المطابق حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-clear-hs-n-4100-1ltr.webp"
@@ -31252,8 +33992,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-11",
         "inStock": false
       }
@@ -31273,14 +34012,14 @@
     "slug": "nason-2k-clear-ms-n-4000-1ltr",
     "name": {
       "en": "Nason 2K Clear Ms N-4000 1LTR",
-      "ar": ""
+      "ar": "ناسون كلير كوت إم إس 2K N-4000 1 لتر"
     },
     "brand": "nason",
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Clear Ms N-4000 1LTR",
-      "ar": ""
+      "en": "Nason N-4000 2K medium-solids clear coat, 1 L. MS clear for a smooth gloss finish on car bodies. Mix with the matching Nason 2K hardener — follow the TDS for ratio and spray settings.",
+      "ar": "كلير كوت 2K متوسط المواد الصلبة ناسون N-4000، 1 لتر. كلير MS لطلاء لامع ناعم على هياكل السيارات. اخلط مع هاردنر ناسون 2K المطابق — نسبة الخلط وإعدادات الرش حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-clear-ms-n-4000-1ltr.webp"
@@ -31292,8 +34031,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 55,
         "sku": "JAH-12",
         "inStock": false
       }
@@ -31313,14 +34051,14 @@
     "slug": "nason-2k-filler-black-n-3501",
     "name": {
       "en": "Nason 2K Filler Black N-3501",
-      "ar": ""
+      "ar": "ناسون فيلر 2K أسود N-3501"
     },
     "brand": "nason",
     "category": "body-fillers",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Filler Black N-3501",
-      "ar": ""
+      "en": "Nason N-3501 2K filler in black. Two-component primer filler for filling and levelling before topcoat. Mix with Nason 2K hardener as directed on the TDS.",
+      "ar": "فيلر 2K ناسون N-3501 لون أسود. برايمر فيلر ثنائي المكون للتسوية والتعبئة قبل الطلاء النهائي. اخلط مع هاردنر ناسون 2K حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-filler-black-n-3501.webp"
@@ -31332,8 +34070,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-857",
         "inStock": false
       }
@@ -31352,14 +34089,14 @@
     "slug": "nason-2k-filler-grey-n-3503-1ltr",
     "name": {
       "en": "Nason 2K Filler Grey N-3503 1LTR",
-      "ar": ""
+      "ar": "ناسون فيلر 2K رمادي N-3503 1 لتر"
     },
     "brand": "nason",
     "category": "body-fillers",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Filler Grey N-3503 1LTR",
-      "ar": ""
+      "en": "Nason N-3503 2K filler grey, 1 L. Two-component primer filler for a smooth undercoat before basecoat. Mix with Nason 2K hardener per the product data sheet.",
+      "ar": "فيلر 2K ناسون N-3503 رمادي، 1 لتر. برايمر فيلر ثنائي المكون لطبقة أساس ناعمة قبل البيسكوت. اخلط مع هاردنر ناسون 2K حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-filler-grey-n-3503-1ltr.webp"
@@ -31371,8 +34108,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-856",
         "inStock": false
       }
@@ -31392,14 +34128,14 @@
     "slug": "nason-2k-filler-white-n-3505-1ltr",
     "name": {
       "en": "Nason 2K Filler White N-3505 1LTR",
-      "ar": ""
+      "ar": "ناسون فيلر 2K أبيض N-3505 1 لتر"
     },
     "brand": "nason",
     "category": "primers",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Filler White N-3505 1LTR",
-      "ar": ""
+      "en": "Nason N-3505 2K filler white, 1 L. Two-component primer filler for filling and levelling before topcoat. Mix with Nason 2K hardener as directed on the TDS.",
+      "ar": "فيلر 2K ناسون N-3505 أبيض، 1 لتر. برايمر فيلر ثنائي المكون للتسوية والتعبئة قبل الطلاء النهائي. اخلط مع هاردنر ناسون 2K حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-filler-white-n-3505-1ltr.webp"
@@ -31411,8 +34147,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-657",
         "inStock": false
       }
@@ -31432,14 +34167,14 @@
     "slug": "nason-2k-hardener-n-5000-500ml",
     "name": {
       "en": "Nason 2K Hardener N-5000 500ML",
-      "ar": ""
+      "ar": "ناسون هاردنر 2K N-5000 500 مل"
     },
     "brand": "nason",
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Hardener N-5000 500ML",
-      "ar": ""
+      "en": "Nason N-5000 2K hardener, 500 ml. Hardener for Nason 2K clears and fillers. Use the mix ratio shown on the clear or filler can / TDS.",
+      "ar": "هاردنر 2K ناسون N-5000، 500 مل. مصلّب لكلير كوت وفيلر ناسون 2K. استخدم نسبة الخلط المذكورة على عبوة الكلير أو الفيلر / ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-hardener-n-5000-500ml.webp"
@@ -31451,8 +34186,7 @@
           "en": "500 ML",
           "ar": "500 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-658",
         "inStock": false
       }
@@ -31472,14 +34206,14 @@
     "slug": "nason-2k-hardener-n-5100-1ltr",
     "name": {
       "en": "Nason 2K Hardener N-5100 1LTR",
-      "ar": ""
+      "ar": "ناسون هاردنر 2K N-5100 1 لتر"
     },
     "brand": "nason",
     "category": "clear-coats",
     "subcategory": "",
     "description": {
-      "en": "Nason 2K Hardener N-5100 1LTR",
-      "ar": ""
+      "en": "Nason N-5100 2K hardener, 1 L. Hardener for Nason 2K clears and fillers in a larger pack. Follow the TDS for the correct mix ratio with each product.",
+      "ar": "هاردنر 2K ناسون N-5100، 1 لتر. مصلّب لكلير كوت وفيلر ناسون 2K بعبوة أكبر. نسبة الخلط الصحيحة لكل منتج حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-2k-hardener-n-5100-1ltr.webp"
@@ -31491,8 +34225,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 65,
         "sku": "JAH-659",
         "inStock": false
       }
@@ -31512,14 +34245,14 @@
     "slug": "nason-cleaner-n-1000-5ltr",
     "name": {
       "en": "Nason Cleaner N-1000 5LTR",
-      "ar": ""
+      "ar": "ناسون كلينر N-1000 5 لتر"
     },
     "brand": "nason",
     "category": "car-care",
     "subcategory": "",
     "description": {
-      "en": "Nason Cleaner N-1000 5LTR",
-      "ar": ""
+      "en": "Nason N-1000 cleaner, 5 L. Surface cleaner / degreaser for panels before painting. Wipe on, wipe off — keep away from ignition sources and follow label safety advice.",
+      "ar": "منظف ناسون N-1000، 5 لتر. منظف / مزيل دهون للأسطح قبل الطلاء. امسح ثم جفف — بعيداً عن مصادر الاشتعال واتبع تعليمات السلامة على العبوة."
     },
     "images": [
       "/products/nason-cleaner-n-1000-5ltr.webp"
@@ -31531,8 +34264,7 @@
           "en": "5 L",
           "ar": "5 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 130,
         "sku": "JAH-858",
         "inStock": false
       }
@@ -31552,14 +34284,14 @@
     "slug": "nason-thinner-n-6000-5ltr",
     "name": {
       "en": "Nason Thinner N-6000 5LTR",
-      "ar": ""
+      "ar": "ناسون ثنر N-6000 5 لتر"
     },
     "brand": "nason",
     "category": "thinners",
     "subcategory": "",
     "description": {
-      "en": "Nason Thinner N-6000 5LTR",
-      "ar": ""
+      "en": "Nason N-6000 thinner, 5 L. Thinner for mixing Nason 2K clears, fillers and related products, and for gun cleaning. Follow the TDS for mix ratios.",
+      "ar": "ثنر ناسون N-6000، 5 لتر. ثنر لخلط كلير كوت وفيلر ناسون 2K والمنتجات ذات الصلة، ولتنظيف مسدس الرش. نسب الخلط حسب ورقة البيانات الفنية."
     },
     "images": [
       "/products/nason-thinner-n-6000-5ltr.webp"
@@ -31571,8 +34303,7 @@
           "en": "5 L",
           "ar": "5 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 135,
         "sku": "JAH-705",
         "inStock": false
       }
@@ -31586,6 +34317,270 @@
     "example": false,
     "hidden": false,
     "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-numix-204-slow-thinner",
+    "slug": "numix-204-slow-thinner",
+    "name": {
+      "en": "Numix 204 Slow Thinner",
+      "ar": "نوميكس 204 سلو ثنر"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Numix (National Paints) 204 Slow Thinner for 2K car refinish colours and clears. Slower evaporation for large panels and warmer conditions. Available in 1 L, 3.6 L and 5 L. Made in UAE — follow the TDS for mix ratios.",
+      "ar": "ثنر بطيء نوميكس (ناشيونال بينتس) 204 لألوان وكلير كوت 2K. تبخر أبطأ للألواح الكبيرة والأجواء الحارة. متوفر بعبوات 1 لتر و 3.6 لتر و 5 لتر. صنع في الإمارات — نسبة الخلط حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/numix-204-slow-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "numix-204-slow-thinner-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 35,
+        "sku": "JAH-NUMIX-204-1L",
+        "inStock": false
+      },
+      {
+        "id": "numix-204-slow-thinner-3-6l",
+        "label": {
+          "en": "3.6 L",
+          "ar": "3.6 لتر"
+        },
+        "price": 80,
+        "sku": "JAH-NUMIX-204-3.6L",
+        "inStock": false
+      },
+      {
+        "id": "numix-204-slow-thinner-5l",
+        "label": {
+          "en": "5 L",
+          "ar": "5 لتر"
+        },
+        "price": 115,
+        "sku": "JAH-NUMIX-204-5L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners",
+      "204",
+      "slow",
+      "2k"
+    ],
+    "example": false,
+    "createdAt": "2026-11-25",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-2k-easy-sanding-primer-grey",
+    "slug": "numix-2k-easy-sanding-primer-grey-hardener",
+    "name": {
+      "en": "Numix 2K Easy Sanding Primer Grey & Hardener",
+      "ar": "نوميكس برايمر 2K إيزي ساندينغ رمادي مع هاردنر"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix (National Paints) automotive refinishing kit: 2K Easy Sanding Primer Grey with matching hardener (250 ml). Easy-to-sand two-component grey primer for a smooth undercoat before topcoat. Made in UAE — follow the product data sheet for mix ratio.",
+      "ar": "طقم طلاء سيارات من نوميكس (ناشيونال بينتس): برايمر 2K إيزي ساندينغ رمادي مع هاردنر (250 مل). برايمر ثنائي المكون سهل الصنفرة لطبقة أساس ناعمة قبل الطلاء النهائي. صنع في الإمارات — نسبة الخلط حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/numix-2k-easy-sanding-primer-grey.webp",
+      "/products/numix-2k-easy-sanding-primer-grey-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "numix-2k-easy-sanding-primer-grey",
+        "label": {
+          "en": "Primer + hardener 250 ml",
+          "ar": "برايمر + هاردنر 250 مل"
+        },
+        "price": 60,
+        "sku": "JAH-NUMIX-2K-ESP-GREY",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers",
+      "2k",
+      "easy-sanding",
+      "grey",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-24",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-anti-scratch-clearcoat-hardener",
+    "slug": "numix-anti-scratch-clearcoat-hardener",
+    "name": {
+      "en": "Numix Anti-Scratch 2K Clear Coat & Top Coat Hardener",
+      "ar": "نوميكس كلير كوت 2K مضاد للخدش وهاردنر توب كوت"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Numix (National Paints) anti-scratch 2K clear coat with matching top coat hardener. Harder clear film for better scratch resistance and lasting gloss on car bodies. Made in UAE — follow the product data sheet for mix ratio and application.",
+      "ar": "كلير كوت 2K مضاد للخدش من نوميكس (ناشيونال بينتس) مع هاردنر توب كوت مطابق. طبقة كلير أقسى لمقاومة أفضل للخدوش ولمعان يدوم على هياكل السيارات. صنع في الإمارات — نسبة الخلط والتطبيق حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/numix-anti-scratch-clearcoat-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "numix-anti-scratch-clearcoat-hardener",
+        "label": {
+          "en": "Clear coat + hardener",
+          "ar": "كلير كوت + هاردنر"
+        },
+        "price": 85,
+        "sku": "JAH-NUMIX-ANTI-SCRATCH-CLEAR-H",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "anti-scratch",
+      "2k",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-25",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-ms700-clearcoat-hardener",
+    "slug": "numix-ms700-clearcoat-hardener",
+    "name": {
+      "en": "Numix MS 700 2K Clear Coat & Hardener",
+      "ar": "نوميكس MS 700 كلير كوت 2K وهاردنر"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Numix (National Paints) MS 700 2K clear coat kit with matching 2K hardener. Medium-solids automotive clear for a durable gloss finish over basecoat. Made in UAE — follow the product data sheet for mix ratio and spray settings.",
+      "ar": "طقم كلير كوت 2K نوميكس (ناشيونال بينتس) MS 700 مع هاردنر 2K مطابق. كلير متوسط المواد الصلبة لطلاء لامع ومتين فوق البيسكوت. صنع في الإمارات — نسبة الخلط وإعدادات الرش حسب ورقة البيانات الفنية."
+    },
+    "images": [
+      "/products/numix-ms700-clearcoat-hardener.webp"
+    ],
+    "variants": [
+      {
+        "id": "numix-ms700-clearcoat-hardener",
+        "label": {
+          "en": "Clear coat + hardener",
+          "ar": "كلير كوت + هاردنر"
+        },
+        "price": 70,
+        "sku": "JAH-NUMIX-MS700-CLEAR-H",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "ms-700",
+      "2k",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-25",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-polyester-putty-beige-3-6kg",
+    "slug": "numix-polyester-putty-beige-3-6kg",
+    "name": {
+      "en": "Numix Polyester Putty with Hardener",
+      "ar": "نوميكس بوليستر بوتي مع هاردنر"
+    },
+    "brand": "numix",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix (National Paints) polyester body putty supplied with hardener tube. Available in Beige and Grey, in 2 KG and 3.6 KG. For filling dents and levelling panels before primer. Mix putty with hardener as directed on the can — made in UAE.",
+      "ar": "معجون بوليستر نوميكس (ناشيونال بينتس) مع أنبوب هاردنر. متوفر بلوني بيج ورمادي، وبوزني 2 كغ و 3.6 كغ. لملء الخدوش وتسوية الألواح قبل البرايمر. اخلط المعجون مع الهاردنر حسب التعليمات على العبوة — صنع في الإمارات."
+    },
+    "images": [
+      "/products/numix-polyester-putty-beige-3-6kg.webp"
+    ],
+    "variants": [
+      {
+        "id": "numix-polyester-putty-beige-2kg",
+        "label": {
+          "en": "Beige 2 KG",
+          "ar": "بيج 2 كغ"
+        },
+        "price": 35,
+        "sku": "JAH-NUMIX-PUTTY-BEIGE-2KG",
+        "inStock": false
+      },
+      {
+        "id": "numix-polyester-putty-beige-3-6kg",
+        "label": {
+          "en": "Beige 3.6 KG",
+          "ar": "بيج 3.6 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-NUMIX-PUTTY-BEIGE-3-6KG",
+        "inStock": false
+      },
+      {
+        "id": "numix-polyester-putty-grey-2kg",
+        "label": {
+          "en": "Grey 2 KG",
+          "ar": "رمادي 2 كغ"
+        },
+        "price": 35,
+        "sku": "JAH-NUMIX-PUTTY-GREY-2KG",
+        "inStock": false
+      },
+      {
+        "id": "numix-polyester-putty-grey-3-6kg",
+        "label": {
+          "en": "Grey 3.6 KG",
+          "ar": "رمادي 3.6 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-NUMIX-PUTTY-GREY-3-6KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "body-fillers",
+      "polyester",
+      "putty",
+      "beige",
+      "grey",
+      "hardener"
+    ],
+    "example": false,
+    "createdAt": "2026-11-24",
+    "hidden": false
   },
   {
     "id": "jah-1148",
@@ -33717,6 +36712,79 @@
     "example": false,
     "hidden": false,
     "createdAt": "2026-10-13"
+  },
+  {
+    "id": "jah-ritver-polyester-putty",
+    "slug": "ritver-polyester-putty",
+    "name": {
+      "en": "Ritver Polyester Putty Body Filler",
+      "ar": "ريتفر بوليستر بوتي بودي فيلر"
+    },
+    "brand": "ritver",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Ritver polyester putty body filler (made in UAE). Two-component polyester resin putty for repairing dents on metal, wood and fiberglass — good drying, sanding and toughness. Mix with the supplied hardener on a clean non-absorbent surface; the mix hardens in about 5–10 minutes. Sand after ~30 minutes. Available in Grey and Beige, in 2 KG and 3.6 KG. Store 5–35°C away from heat and sunlight.",
+      "ar": "معجون بوليستر ريتفر بودي فيلر (صنع في الإمارات). معجون ثنائي المكون لإصلاح الخدوش على المعدن والخشب والفيبرجلاس — جفاف وصنفرة ومتانة جيدة. اخلط مع الهاردنر المرفق على سطح نظيف غير ماص؛ يتصلب المزيج خلال حوالي 5–10 دقائق. الصنفرة بعد نحو 30 دقيقة. متوفر بلوني رمادي وبيج، وبوزني 2 كغ و 3.6 كغ. يُخزن بين 5–35°م بعيداً عن الحرارة والشمس."
+    },
+    "images": [
+      "/products/ritver-polyester-putty.webp",
+      "/products/ritver-polyester-putty-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "ritver-polyester-putty-grey-2kg",
+        "label": {
+          "en": "Grey 2 KG",
+          "ar": "رمادي 2 كغ"
+        },
+        "price": 30,
+        "sku": "JAH-RITVER-PUTTY-GREY-2KG",
+        "inStock": false
+      },
+      {
+        "id": "ritver-polyester-putty-grey-3-6kg",
+        "label": {
+          "en": "Grey 3.6 KG",
+          "ar": "رمادي 3.6 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-RITVER-PUTTY-GREY-3.6KG",
+        "inStock": false
+      },
+      {
+        "id": "ritver-polyester-putty-beige-2kg",
+        "label": {
+          "en": "Beige 2 KG",
+          "ar": "بيج 2 كغ"
+        },
+        "price": 30,
+        "sku": "JAH-RITVER-PUTTY-BEIGE-2KG",
+        "inStock": false
+      },
+      {
+        "id": "ritver-polyester-putty-beige-3-6kg",
+        "label": {
+          "en": "Beige 3.6 KG",
+          "ar": "بيج 3.6 كغ"
+        },
+        "price": 50,
+        "sku": "JAH-RITVER-PUTTY-BEIGE-3.6KG",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "ritver",
+      "body-fillers",
+      "polyester",
+      "putty",
+      "grey",
+      "beige"
+    ],
+    "example": false,
+    "createdAt": "2026-11-26",
+    "hidden": false
   },
   {
     "id": "jah-1325",
@@ -43260,6 +46328,58 @@
     "createdAt": "2026-10-13"
   },
   {
+    "id": "jah-speed-all-purpose-paint-remover",
+    "slug": "speed-all-purpose-paint-remover",
+    "name": {
+      "en": "Speed Industrial Strength All Purpose Paint Remover",
+      "ar": "سبيد مزيل طلاء صناعي متعدد الاستخدام"
+    },
+    "brand": "speed",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Speed industrial-strength all-purpose paint remover by VR Chemical Industries (UAE). Fast-acting, non-flammable, water-rinsable. Removes paint, varnish, lacquer, enamel, urethane, polyurethane, epoxy and graffiti. Will not harm metal, genuine leather or natural fabrics. Apply liberally, wait 10–20 minutes, then scrape or rinse. Available in 1 L and 3.6 L. Keep out of reach of children — follow label safety instructions.",
+      "ar": "مزيل طلاء صناعي متعدد الاستخدام من سبيد (VR Chemical Industries، الإمارات). سريع المفعول، غير قابل للاشتعال، يُشطف بالماء. يزيل الطلاء والورنيش واللاكيه والإينامل واليوريثان والبولي يوريثان والإيبوكسي والكتابات. لا يضر المعدن أو الجلد الطبيعي أو الأقمشة الطبيعية. ضع بسخاء، انتظر 10–20 دقيقة، ثم اكشط أو اشطف. متوفر بعبوتي 1 لتر و 3.6 لتر. يُحفظ بعيداً عن الأطفال — اتبع تعليمات السلامة على العبوة."
+    },
+    "images": [
+      "/products/speed-all-purpose-paint-remover.webp",
+      "/products/speed-all-purpose-paint-remover-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "speed-all-purpose-paint-remover-1l",
+        "label": {
+          "en": "1 L",
+          "ar": "1 لتر"
+        },
+        "price": 35,
+        "sku": "JAH-SPEED-PAINT-REMOVER-1L",
+        "inStock": false
+      },
+      {
+        "id": "speed-all-purpose-paint-remover-3-6l",
+        "label": {
+          "en": "3.6 L",
+          "ar": "3.6 لتر"
+        },
+        "price": 105,
+        "sku": "JAH-SPEED-PAINT-REMOVER-3.6L",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "speed",
+      "paint-remover",
+      "stripper",
+      "industrial",
+      "vr-chemical"
+    ],
+    "example": false,
+    "createdAt": "2026-11-24",
+    "hidden": false
+  },
+  {
     "id": "jah-15",
     "slug": "sprint-2k-clear-coat-1l-with-hardener-500ml",
     "name": {
@@ -43363,8 +46483,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 105,
         "sku": "JAH-16",
         "inStock": false
       }
@@ -43403,8 +46522,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 105,
         "sku": "JAH-17",
         "inStock": false
       }
@@ -43443,8 +46561,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 140,
         "sku": "JAH-30",
         "inStock": false
       }
@@ -43483,8 +46600,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 155,
         "sku": "JAH-31",
         "inStock": false
       }
@@ -43523,8 +46639,7 @@
           "en": "1 L",
           "ar": "1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 150,
         "sku": "JAH-32",
         "inStock": false
       }
@@ -43563,8 +46678,7 @@
           "en": "500 ML",
           "ar": "500 ML"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 85,
         "sku": "JAH-33",
         "inStock": false
       }
@@ -43603,8 +46717,7 @@
           "en": "One",
           "ar": "One"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 80,
         "sku": "JAH-672",
         "inStock": false
       }
@@ -48577,7 +51690,7 @@
       "1 INCH"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {
@@ -48617,7 +51730,7 @@
       "2 INCH"
     ],
     "example": false,
-    "hidden": false,
+    "hidden": true,
     "createdAt": "2026-10-13"
   },
   {

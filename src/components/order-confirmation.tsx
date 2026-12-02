@@ -14,11 +14,14 @@ export function OrderConfirmation() {
   const t = useTranslations("confirmation");
   const { clear } = useCart();
   const [order, setOrder] = useState<SavedOrder | null | undefined>(undefined);
-  const [cleared, setCleared] = useState(false);
 
   useEffect(() => {
     setOrder(ref ? getOrder(ref) ?? null : null);
   }, [ref]);
+
+  useEffect(() => {
+    clear();
+  }, [clear]);
 
   if (order === undefined) return <div className="min-h-40 border border-line bg-white" />;
 
@@ -38,22 +41,13 @@ export function OrderConfirmation() {
       <p className="text-sm text-muted">
         {t("ref")}: <span className="font-semibold text-ink">{order.ref}</span>
       </p>
-      <p>{cleared ? t("cleared") : t("body")}</p>
+      <p>{t("body")}</p>
+      <p className="text-sm text-muted">{t("cleared")}</p>
       <pre className="overflow-auto whitespace-pre-wrap border border-line bg-paper p-3 text-sm">{order.message}</pre>
       <div className="flex flex-wrap gap-3">
         <a href={order.url} target="_blank" rel="noopener noreferrer" className={buttonClass("primary")}>
           {t("resend")}
         </a>
-        <button
-          type="button"
-          className={buttonClass("secondary")}
-          onClick={() => {
-            clear();
-            setCleared(true);
-          }}
-        >
-          {t("sent")}
-        </button>
         <Link href="/shop" className={buttonClass("secondary")}>
           {t("backShop")}
         </Link>

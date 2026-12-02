@@ -1,6 +1,6 @@
 # Project Context — Jabal Al Heerah Auto Paints
 
-Last updated: 2026-11-22
+Last updated: 2026-12-01
 
 ## What it is
 
@@ -31,6 +31,8 @@ Bilingual (English `/en`, Arabic `/ar`, RTL) shop website for **Jabal Al Heerah 
 | `data/category-map.json` | Supplier category -> site category |
 | `data/brands-extra.csv` | Brands listed even with no products yet (merged into `brands.json` by the importer with `count: 0`); its `name` is also used as the display name for brands that only have extra products |
 | `data/brand-logos.csv`, `public/brands/*.webp`, `scripts/brand-logos.ts` | Brand logos. CSV `slug,background` (`light`/`dark` card well). `npx tsx scripts/brand-logos.ts <folder>` turns `<slug>.svg/png/jpg/webp` files into trimmed `public/brands/<slug>.webp`. The importer sets `brand.logo` + `logoBackground` only when the CSV row and the webp both exist. `src/components/brand-media.tsx` shows logo, else product photo, else the brand name |
+| `data/descriptions-extra.json` | Owner EN/AR product descriptions keyed by product id or slug; applied by the importer on every run |
+| `data/names.override.csv` | Owner EN/AR product display names keyed by product id or slug (`id,name_en,name_ar`); applied by the importer on every run (keeps slug stable) |
 | `data/products-extra.json` | Owner-added products not in the supplier source (full `Product` shape). Appended by the importer on every run; variant ids work with hidden/featured/in-stock CSVs |
 | `data/price-on-request.csv` | `offer_id` (or extra-product variant id) whose price is not shown. Importer sets `price: 0, priceOnRequest: true`; site shows "Price on WhatsApp", hides add-to-cart/qty, skips schema offer; catalog-index `price` is null when every size is on request |
 | `data/import-report.md` | Output of last import |
@@ -86,7 +88,7 @@ Bilingual (English `/en`, Arabic `/ar`, RTL) shop website for **Jabal Al Heerah 
 - `npm install` done (npm 11 skipped install scripts for `@parcel/watcher`, `esbuild`, `@swc/core`, `unrs-resolver`; dev server works without them, `tsx` import scripts may need `npm install-scripts approve esbuild`).
 - `npm run dev` serves http://localhost:3000. First compile of `/[locale]` takes ~60 s (13.8k modules, large JSON).
 - Git 2.56 installed via winget (`C:\Program Files\Git\cmd`). This folder is now a git repo linked to `origin` = https://github.com/Itszeshan/Jabal-Heerah (branch `master`), repo-local author `imzeshan <malik_zeshan83@hotmail.com>` (same as earlier commits).
-- Live Netlify deploys so far were **uploads** (`Deploy triggered by upload`, no commit ref), not GitHub-triggered. Pushing to GitHub alone does not update the live site unless the Netlify site is linked to the repo or a new deploy is uploaded.
+- Live production updates must be **full local upload deploys** (Netlify MCP). `netlify.toml` has `ignore = "exit 0"` so GitHub pushes **never** build/overwrite production (partial commits used to wipe Doctor/Speed/Kapci extras). To allow a git build again, remove that ignore line first.
 - Hydration warnings mentioning `data-cursor-ref` in the Next.js overlay come from Cursor's browser automation, not the site.
 
 ## Facebook page (studied 2026-11-06, logged-out)
@@ -107,7 +109,52 @@ Facts that do **not** match the site (do not copy onto the site without the owne
 Intro: Sharjah paint correction, colour matching, refinishing, detailing supplies, car care; "DM for a quote." Cover (marked AI content, 21 Sep 2026) is the logo car plus QR codes for Facebook, call, WhatsApp, and location; brands readable on it include MaxMeyer, Numix, EasiCoat. Profile photo is the shop sign. Recent posts are sparse: profile photo 22 Sep 2026, cover 21 Sep 2026, Eid greeting 27 May 2026 (1 like), three Sonax product posts on 24 Mar 2026 (upholstery cleaner, wheel cleaner, engine cleaner). Ten reels visible, views about 8–283 (top reel 283); clips are people talking, Sonax cans, and a polishing machine. Logged-out Facebook hides anything past a login wall, so older posts were not fully visible.
 
 ## Work log
+- 2026-12-02: GitHub auto-deploy `6b0f839a…` overwrote live with incomplete git (only Kapci photos committed) — Doctor/Speed/K&M/etc. gone. Restored via full local upload deploy `6b0f88f15af287cdf3b621ec`. Lesson: do not push partial commits while Netlify builds from GitHub until full catalog is committed.
+- 2026-12-02: EN + AR medium descriptions for all **58** visible Kapci products via `data/descriptions-extra.json` (included in restore deploy).
+- 2026-12-02: Merged Grok branch `cursor/add-kapci-products-6a2c` Kapci extras (+44 priced products, images under `public/products/kapci/`) into local catalog; kept putty 40/60 + prior local work. Visible 926 / Kapci 58. **Deployed** `6b0f291d81dbb28e49d5c061` live.
+- 2026-12-01: **Deployed** pending local catalog/UI work via Netlify upload `6b0f23cbaad09808e2deb064` live on https://jabalheerah.ae (Kapci prices + merged putty, Glory/Italco/Formula1/etc. prices, Matt Clearcoat rename, K&M brand name, VAT cart, prior pending items).
+- 2026-12-01: Brand display name **KnM → K&M** (`data/brands-extra.csv`, slug `knm` unchanged).
+- 2026-11-30: Kapci Polyester Putty 3.5 KG Grey/Yellow → **AED 60** (1.85 KG stays AED 40).
+- 2026-11-30: Renamed Kapci offer `7` display name to **Kapci Matt Clearcoat 3001 1L** via new `data/names.override.csv` (slug unchanged).
+- 2026-11-30: Kapci Polyester Putty merged into **one** listing `kapci-polyester-putty` (Grey/Yellow × 1.85 KG AED 40 / 3.5 KG). Hid offer `569`; redirects from old 1.85 / 3.5 / grey-350 slugs.
+- 2026-11-30: Kapci prices set for all 15 Ugarit offers (AED 25–90); unhid 651 + 569; removed grey putty redirect. Not deployed.
+- 2026-11-30: Kapci Ugarit chart — 15 offers; 13 visible on Jabal, 2 hidden (651 dup clearcoat, 569 old grey putty). Ask for price. Canvas: kapci-ugarit-vs-jabal.
+- 2026-11-30: Italco prices set for all 18 offers (AED 150–1300). Not deployed.
+- 2026-11-30: Italco Ugarit chart — all 18 offers on Jabal (Ask for price). Ugarit AED 100–900. Live spot-check H600 1.3mm = AED 275. Canvas: italco-ugarit-vs-jabal.
+- 2026-11-30: Glory Abrasives prices — A4 1 AED/pc + Pack 100 AED 75; Round 1.25 AED/pc + Pack 100 AED 100 (all 11 grits). Override prices keep fils (`overridePrice`). Not deployed.
+- 2026-11-30: Glory Abrasives price chart (2 products × 11 grits = 22 variants, Ask for price). Canvas: glory-abrasives-price-chart.
+- 2026-11-29: **Deployed** pending local work via Netlify upload `6b0b994944a8ade63652b01b` live on https://jabalheerah.ae (Formula 1/DeVilbiss/Standox/Armor All/Farecla/Nason prices, VAT cart totals, cart clear, Other brand hide, AED display, prior catalog kits).
+- 2026-11-29: Price display always uses literal `AED` (EN+AR) via `formatAed` — no longer Arabic د.إ only.
+- 2026-11-29: Formula 1 prices complete for all 19 products (AED 25–45). Not deployed.
+- 2026-11-29: Formula 1 prices set for chart items 1–13 (AED 40–45). Items 14–19 still Ask for price. Not deployed.
+- 2026-11-29: Formula 1 Ugarit chart — all 19 FORMULA1 products on Jabal Heerah (Ask for price). Ugarit AED 15–40 (avg 30). Live spot-check offer 258 = AED 40. Canvas: formula-1-ugarit-vs-jabal.
+- 2026-11-29: DeVilbiss prices set for all 28 Ugarit guns/gauge (AED 449–2890), including Blue GTI Pro Lite Dig TE10 extras variant AED 2099. Not deployed.
+- 2026-11-29: Standox prices — Hardener 20-30 AED 155; 2K 25-40 AED 150; 15-30 Fast AED 140; Crystal Clear / Easy Clear K9020 AED 105; MS Hardener 500ml AED 85; Smart Blend AED 80; MSB 15-25 / 35-40 AED 75. Not deployed.
+- 2026-11-29: Cart clears automatically when an order is sent on WhatsApp (checkout submit + confirmation page). Not deployed.
+- 2026-11-29: Cart/checkout/WhatsApp orders now show **Subtotal → VAT 5% → Grand total** (`src/lib/vat.ts`, `pricesIncludeVat: false`). Not deployed.
+- 2026-11-29: Armor All prices set from Ugarit chart markup — Protectant Gallon AED 170; Ultra Shine / Wheel&Tire AED 75; A/C AED 70; Leather 3in1 AED 80; Carpet foam AED 70; Waterless AED 85; Air Fresh Protectant AED 70; MP Cleaner Spray AED 65; Carpet Upholstery AED 70; Headlight AED 75; Glass AED 55; MP Cleaner 500ml AED 50; Tire Foam AED 55. Not deployed.
+- 2026-11-29: Removed all **Other** brand products from shop (offers 481–486 CR Rubber Comp, 547 Devabys, 1479 J Tape, 571 Liberty Body Filler, 534–535 Vira tape) via `hidden.csv`. Other brand gone from brands list. Visible 882. Not deployed.
+- 2026-11-26: Farecla prices — G10 1L AED 125; G3 Fine 1KG AED 110; Flexi Cut 1KG AED 60; Premium Abrasive 1KG AED 130; Regular Paste 1KG/3KG AED 90/230; G3 Wax 1L AED 120; Universal Rubbing 1KG AED 60. Not deployed.
+- 2026-11-26: E2 E2C-8700 HS Clearcoat + E2H 6003 — price AED 65 + refreshed EN/AR description. Not deployed.
+- 2026-11-26: **Deployed** pending catalog work via Netlify upload `6b07a59c87c53edfeb89183d` live on https://jabalheerah.ae (Speed, Numix kits/prices/descriptions, Liberty primer, E2 primer, Ritver putty, Challenger x6, GMSA glue, Nason prices+descriptions, Dewalt removed / DeVilbiss fix, Doctor/Liberty/etc. from prior local work).
+- 2026-11-26: GMSA Extra Super Glue 20 g — category `other`, box AED 115, brand GMSA. Photos `gmsa-extra-super-glue-20g{,-2}`. Not deployed.
+- 2026-11-26: Nason — EN/AR descriptions for all 11 products via `data/descriptions-extra.json` + importer support; Arabic names in translations. Not deployed.
+- 2026-11-26: Nason remaining prices — Filler Grey/White AED 90; Hardener N-5000 500ML AED 35; N-5100 1L AED 65; Cleaner N-1000 5L AED 130; Thinner N-6000 5L AED 135. Not deployed.
+- 2026-11-26: Nason prices — Plastic Primer N-3300 500ML AED 30; 1K Primer N-3000 1L AED 55; Clear HS N-4100 1L AED 60; Clear MS N-4000 1L AED 55; Filler Black N-3501 AED 90. Not deployed.
+- 2026-11-26: DeVilbiss GTI Pro Lite Dig TE10 Blu (offer `855`) moved off mis-branded Dewalt → `devilbiss` via extras; hide `855`+`67` (Dewalt polisher). Dewalt brand removed (no visible products); logo CSV row dropped; redirect old Dewalt slug. Not deployed.
+- 2026-11-26: Challenger (slug `challanger`) +6 — CL119i Fast Clear+H AED 130; CL4100 Plastic Primer AED 95; CL240 HS Appearance Clear+CL640 AED 90; CL4000 Wash Primer AED 80; CH7000 Reducer 1USG AED 75; CL490 Speed Filler+CL640 AED 75. Display name fixed to Challenger. Not deployed.
+- 2026-11-26: Ritver Polyester Putty Body Filler — Grey/Beige × 2 KG AED 30 / 3.6 KG AED 50. Photos `ritver-polyester-putty{,-2}`. Not deployed.
+- 2026-11-25: Numix polyester putty — Grey colour variants added (same sizes/prices as Beige: 2 KG AED 35 / 3.6 KG AED 50). Not deployed.
+- 2026-11-25: Numix +3 — MS 700 Clear+Hardener AED 70; 204 Slow Thinner 1 L / 3.6 L / 5 L AED 35 / 80 / 115; Anti-Scratch Clear+Hardener AED 85. Photos `numix-ms700-clearcoat-hardener`, `numix-204-slow-thinner`, `numix-anti-scratch-clearcoat-hardener`. Import 886 visible. Not deployed.
 
+- 2026-11-24: Localhost 500 again from D: `.next/prerender-manifest.json` leftover bytes after JSON. Cleared `.next`, restarted `npm run dev`; `/en` 200.
+- 2026-11-24: New brand **Speed** + Industrial Strength All Purpose Paint Remover (1 L AED 35 / 3.6 L AED 105). Logo `public/brands/speed.webp`. Photos → `speed-all-purpose-paint-remover{,-2}.webp`. Category `other`. Not deployed.
+- 2026-11-24: Prices set — E2 2K Primer Filler + Hardener AED 65; Numix 2K Easy Sanding Primer + Hardener AED 60; Liberty Grey 2250 2K Primer + Hardener AED 50; Numix Polyester Putty Beige 2 KG AED 35 / 3.6 KG AED 50 (2 KG variant added). Not deployed.
+- 2026-11-24: Owner photos → 4 kits under correct brands (price on request, EN/AR descriptions): **E2** 2K Primer Filler 25-40 + Hardener 30-20; **Numix** 2K Easy Sanding Primer Grey + Hardener 250 ml; **Liberty** Grey 2250 2K Primer 1 L + Hardener 0.25 L; **Numix** Polyester Putty Beige 3.6 KG + hardener tube. Photos → `e2-2k-primer-filler-hardener{,-2}`, `numix-2k-easy-sanding-primer-grey{,-2}`, `liberty-grey-2250-2k-primer-hardener{,-2}`, `numix-polyester-putty-beige-3-6kg`. Import: 882 visible. Not deployed.
+- 2026-11-23: Owner: new brand Doctor + 2 products — HS 3000 Clear + HS 3003 Hardener AED 55; Rubbing Compound Heavy Cut 100 (250 g AED 15 / 1 KG AED 50). Logo `public/brands/doctor.webp`. Photos → `doctor-hs3000-*`, `doctor-rubbing-compound.webp`. Not deployed.
+- 2026-11-23: Owner: Liberty 605 2K Acrylic Thinner Slow 1 USG AED 45, thinners. Photo → `liberty-605-2k-acrylic-thinner-slow.webp`. Not deployed.
+- 2026-11-23: Owner: E2 brand logo + product E2C-8700 HS Clearcoat & E2H 6003 Hardener (price on request). Photos → `e2-e2c8700-clearcoat-hardener{,-2}.webp`, logo `public/brands/e2.webp` (light). E2 count 1. Not deployed.
+- 2026-11-23: **Redeployed** `6b03ac8b63af0950678d6dd6` after first upload (`6b03a7d2…`) went live without new catalog (pages soft-404 / shop brand filters empty; images 404). Cause: prior upload missed working-tree catalog/assets. Committed `aaba55f`, redeployed; verified live catalog chunk has First/EasiCoat/Zeal/Alva/Dixie/Shaji/Wellcoat, shop brand filters + product images 200.
 - 2026-11-23: **Deployed** all pending catalog/UI work via Netlify upload. Deploy `6b03a7d2845585ac69607d8a` live on https://jabalheerah.ae. Verified 200: home, brands, Alva G.P. Thinner, EasiCoat EC-800, Zeal clear, First NC thinner, Wellcoat 2K thinner; old Alva blue thinner URL 308 → G.P. Thinner.
 - 2026-11-22: Owner: rename supplier Alva Thinner Blue 1USG (`695`) + Drum (`697`) → **Alva G.P. Thinner** (1 US Gallon AED 40 / Drum 18 L AED 160). Hid offers, extras product `alva-gp-thinner`, redirects from old slugs. Not deployed.
 - 2026-11-22: Owner: 5 Alva products — Thinner LV-103 1 gal AED 60; Slow Thinner 3 L AED 40; N.C. Primer Surfacer Grey 1 L / 3.5 L AED 30 / 75; N.C. Putty Grey 1 L / 3.5 L AED 30 / 75; 2K Clear + Hardener AED 40. Photos → `alva-*.webp`. Alva brand count 5 (+ any prior). Visible ~875. Not deployed.

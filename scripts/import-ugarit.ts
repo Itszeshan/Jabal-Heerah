@@ -196,6 +196,11 @@ function roundPrice(value: number): number {
   return Math.round(rounded * 100) / 100;
 }
 
+/** Overrides keep the typed amount (fils ok); only clean float noise. */
+function overridePrice(value: number): number {
+  return Math.round(value * 100) / 100;
+}
+
 function applyMarkup(base: number, brandSlug: string, category: string): number {
   const brandRate = pricing.brandMarkup[brandSlug];
   const categoryRate = pricing.categoryMarkup[category];
@@ -347,7 +352,7 @@ function main() {
     const brandSlug = brandSlugFor(brandName);
     const sized = pullSize(item.name);
     const override = overrides.get(String(item.offer_id));
-    const price = override != null && Number.isFinite(override) ? roundPrice(override) : applyMarkup(basePrice, brandSlug, category);
+    const price = override != null && Number.isFinite(override) ? overridePrice(override) : applyMarkup(basePrice, brandSlug, category);
     const oldPrice = Number(item.old_price_aed);
     const compareAt = pricing.showCompareAt && Number.isFinite(oldPrice) && oldPrice > basePrice ? roundPrice(oldPrice) : null;
     rows.push({
@@ -418,7 +423,7 @@ function main() {
           return {
             id: offerKey,
             label: { en: label, ar: label },
-            price: roundPrice(forced),
+            price: overridePrice(forced),
             sku: row.sku,
             inStock: stockIds.has(offerKey),
           };
@@ -481,7 +486,7 @@ function main() {
       const forced = overrides.get(variant.id);
       if (forced != null && Number.isFinite(forced)) {
         const { priceOnRequest: _drop, ...rest } = variant;
-        return { ...rest, price: roundPrice(forced), inStock: variant.inStock || stockIds.has(variant.id) };
+        return { ...rest, price: overridePrice(forced), inStock: variant.inStock || stockIds.has(variant.id) };
       }
       return {
         ...variant,
@@ -505,6 +510,37 @@ function main() {
         return [(row.slug || "").trim() || brandSlugFor(name), name] as const;
       }),
   );
+
+  const descriptionsFile = resolve(ROOT, "data/descriptions-extra.json");
+  if (existsSync(descriptionsFile)) {
+    const descriptionOverrides = readJson<Record<string, { en?: string; ar?: string }>>(descriptionsFile);
+    for (const product of products) {
+      const override = descriptionOverrides[product.id] ?? descriptionOverrides[product.slug];
+      if (!override) continue;
+      product.description = {
+        en: (override.en || "").trim() || product.description.en,
+        ar: (override.ar || "").trim() || product.description.ar,
+      };
+    }
+  }
+
+  const namesFile = resolve(ROOT, "data/names.override.csv");
+  if (existsSync(namesFile)) {
+    const nameOverrides = new Map(
+      readCsv(namesFile)
+        .filter((row) => (row.id || "").trim() && ((row.name_en || "").trim() || (row.name_ar || "").trim()))
+        .map((row) => [row.id.trim(), { en: (row.name_en || "").trim(), ar: (row.name_ar || "").trim() }] as const),
+    );
+    for (const product of products) {
+      const override = nameOverrides.get(product.id) ?? nameOverrides.get(product.slug);
+      if (!override) continue;
+      const nextEn = override.en || product.name.en;
+      const nextAr = override.ar || product.name.ar;
+      if (product.description.en === product.name.en) product.description.en = nextEn;
+      if (product.description.ar === product.name.ar) product.description.ar = nextAr;
+      product.name = { en: nextEn, ar: nextAr };
+    }
+  }
 
   products.sort((a, b) => a.name.en.localeCompare(b.name.en));
 

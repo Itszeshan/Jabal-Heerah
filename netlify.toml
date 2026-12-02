@@ -1,6 +1,9 @@
 [build]
   command = "npm run build"
   publish = ".next"
+  # Skip ALL GitHub/git-triggered builds so a partial push cannot wipe the live catalog.
+  # Production updates must use a full local upload deploy (Netlify MCP / manual upload).
+  ignore = "exit 0"
 
 [build.environment]
   NODE_VERSION = "22"

@@ -5,9 +5,10 @@ const numberFormat = new Intl.NumberFormat("en-AE", {
   maximumFractionDigits: 2,
 });
 
-export function formatAed(value: number, locale: Locale): string {
+export function formatAed(value: number, _locale: Locale): string {
   const amount = numberFormat.format(value);
-  return locale === "ar" ? `${amount} د.إ` : `AED ${amount}`;
+  // Always show literal "AED" (EN + AR) — owner requirement.
+  return `AED ${amount}`;
 }
 
 export function formatAedPlain(value: number): string {
