@@ -11,7 +11,7 @@
       "ar": "كلير كوت والمصلّبات التي تُخلط معه."
     },
     "featured": true,
-    "count": 55
+    "count": 50
   },
   {
     "id": "primers",
@@ -39,7 +39,7 @@
       "ar": "معجون وحشو للخدوش وإصلاح القطع."
     },
     "featured": true,
-    "count": 30
+    "count": 29
   },
   {
     "id": "thinners",
@@ -53,7 +53,7 @@
       "ar": "ثنر للخلط وتنظيف مسدس الرش."
     },
     "featured": false,
-    "count": 35
+    "count": 34
   },
   {
     "id": "spray-paints",
@@ -67,7 +67,7 @@
       "ar": "بخاخات وبيس كوت لأعمال اللون."
     },
     "featured": true,
-    "count": 16
+    "count": 11
   },
   {
     "id": "abrasives",
@@ -123,7 +123,7 @@
       "ar": "مسدسات الرش وأدوات السمكرة."
     },
     "featured": false,
-    "count": 55
+    "count": 51
   },
   {
     "id": "ppe",
@@ -165,7 +165,7 @@
       "ar": "بطانة الحماية والطلاء المحبب."
     },
     "featured": true,
-    "count": 2
+    "count": 1
   },
   {
     "id": "other",
@@ -179,6 +179,6 @@
       "ar": "منتجات لم تُوضع في رف آخر بعد."
     },
     "featured": false,
-    "count": 46
+    "count": 41
   }
 ]
