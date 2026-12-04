@@ -1,6 +1,6 @@
 # Project Context — Jabal Al Heerah Auto Paints
 
-Last updated: 2026-12-04
+Last updated: 2026-12-04 (live deploy)
 
 ## What it is
 
@@ -109,6 +109,7 @@ Facts that do **not** match the site (do not copy onto the site without the owne
 Intro: Sharjah paint correction, colour matching, refinishing, detailing supplies, car care; "DM for a quote." Cover (marked AI content, 21 Sep 2026) is the logo car plus QR codes for Facebook, call, WhatsApp, and location; brands readable on it include MaxMeyer, Numix, EasiCoat. Profile photo is the shop sign. Recent posts are sparse: profile photo 22 Sep 2026, cover 21 Sep 2026, Eid greeting 27 May 2026 (1 like), three Sonax product posts on 24 Mar 2026 (upholstery cleaner, wheel cleaner, engine cleaner). Ten reels visible, views about 8–283 (top reel 283); clips are people talking, Sonax cans, and a polishing machine. Logged-out Facebook hides anything past a login wall, so older posts were not fully visible.
 
 ## Work log
+- 2026-12-04: **Deployed** full catalog via Netlify CLI upload/build `6b128449fb227e962bfc2ac0` live on https://jabalheerah.ae — Numix 49 (+prices for 27), Kapci 58, Doctor/Speed/Glory intact, visible 970. GitHub auto-deploy still blocked (`ignore = exit 0`).
 - 2026-12-02: GitHub auto-deploy `6b0f839a…` overwrote live with incomplete git (only Kapci photos committed) — Doctor/Speed/K&M/etc. gone. Restored via full local upload deploy `6b0f88f15af287cdf3b621ec`. Lesson: do not push partial commits while Netlify builds from GitHub until full catalog is committed.
 - 2026-12-02: EN + AR medium descriptions for all **58** visible Kapci products via `data/descriptions-extra.json` (included in restore deploy).
 - 2026-12-02: Merged Grok branch `cursor/add-kapci-products-6a2c` Kapci extras (+44 priced products, images under `public/products/kapci/`) into local catalog; kept putty 40/60 + prior local work. Visible 926 / Kapci 58. **Deployed** `6b0f291d81dbb28e49d5c061` live.
