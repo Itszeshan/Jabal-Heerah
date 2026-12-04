@@ -34423,25 +34423,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-1k-base-coat-1-l-visible-on-the-official-small-can",
+        "id": "jah-numix-1k-base-coat-default",
         "label": {
-          "en": "1 L visible on the official small can",
-          "ar": "[AR] 1 L visible on the official small can"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-1K-BASE-COAT-1-L-VISIBLE-ON-THE-OFFICIAL-SMALL-CAN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-1k-base-coat-set-photo-also-shows-a-larger-can-size-not-stated-on-official-tds",
-        "label": {
-          "en": "set photo also shows a larger can (size not stated on official TDS)",
-          "ar": "[AR] set photo also shows a larger can (size not stated on official TDS)"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-1K-BASE-COAT-SET-PHOTO-ALSO-SHOWS-A-LARGER-CAN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
+        "sku": "JAH-NUMIX-1K-BASE-COAT",
         "inStock": false
       }
     ],
@@ -34456,6 +34445,7 @@
     "sourceUrl": "https://www.numix.com/products/basecoats",
     "tdsUrl": "/numix-tds/numix-1k-base-coat-tds.pdf",
     "mixRatio": "By volume 100 base coat : 80-100 thinner (202 / 204 / 206)",
+    "packNote": "1 L visible on the official small can; set photo also shows a larger can (size not stated on official TDS)",
     "hidden": false
   },
   {
@@ -34545,61 +34535,6 @@
     "hidden": false
   },
   {
-    "id": "jah-numix-202",
-    "slug": "numix-2k-thinner-fast-202-202",
-    "name": {
-      "en": "Numix 202 2K Thinner Fast 202",
-      "ar": "[AR_PLACEHOLDER] Numix 202 2K Thinner Fast 202"
-    },
-    "brand": "numix",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Fast 202 grade in the official Numix 2K Thinners range: a specially formulated thinner for automotive refinishes, described as a universal solvent for 1K and 2K Numix products. Official TDS: for spot repairs or complete respray when the temperature is below 20C.",
-      "ar": "[AR_PLACEHOLDER] Fast 202 grade in the official Numix 2K Thinners range: a specially formulated thinner for automotive refinishes, described as a universal solvent for 1K and 2K Numix products. Official TDS: for spot repairs or complete respray when the temperature is below 20C."
-    },
-    "images": [
-      "/products/numix/numix-2k-thinner-fast-202-202.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-202-1-l-visible-on-the-small-official-tin",
-        "label": {
-          "en": "1 L visible on the small official tin",
-          "ar": "[AR] 1 L visible on the small official tin"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-202-1-L-VISIBLE-ON-THE-SMALL-OFFICIAL-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-202-larger-tin-size-not-stated-on-official-tds",
-        "label": {
-          "en": "larger tin size not stated on official TDS",
-          "ar": "[AR] larger tin size not stated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-202-LARGER-TIN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "thinners",
-      "202"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "202",
-    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
-    "tdsUrl": "/numix-tds/numix-2k-thinner-fast-202-tds.pdf",
-    "hidden": false
-  },
-  {
     "id": "jah-numix-204-slow-thinner",
     "slug": "numix-204-slow-thinner",
     "name": {
@@ -34661,61 +34596,7 @@
     "createdAt": "2026-11-25",
     "tdsUrl": "/numix-tds/numix-2k-thinner-medium-slow-204-tds.pdf",
     "sourceUrl": "https://www.numix.com/products/thinners-solvents",
-    "hidden": false
-  },
-  {
-    "id": "jah-numix-206",
-    "slug": "numix-2k-thinner-extra-slow-206-206",
-    "name": {
-      "en": "Numix 206 2K Thinner Extra Slow 206",
-      "ar": "[AR_PLACEHOLDER] Numix 206 2K Thinner Extra Slow 206"
-    },
-    "brand": "numix",
-    "category": "thinners",
-    "subcategory": "",
-    "description": {
-      "en": "Extra Slow 206 grade in the official Numix 2K Thinners range. Official TDS: for the repair of full vehicle panels at 30-40C.",
-      "ar": "[AR_PLACEHOLDER] Extra Slow 206 grade in the official Numix 2K Thinners range. Official TDS: for the repair of full vehicle panels at 30-40C."
-    },
-    "images": [
-      "/products/numix/numix-2k-thinner-extra-slow-206-206.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-206-1-l-visible-on-the-small-official-tin",
-        "label": {
-          "en": "1 L visible on the small official tin",
-          "ar": "[AR] 1 L visible on the small official tin"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-206-1-L-VISIBLE-ON-THE-SMALL-OFFICIAL-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-206-larger-tin-size-not-stated-on-official-tds",
-        "label": {
-          "en": "larger tin size not stated on official TDS",
-          "ar": "[AR] larger tin size not stated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-206-LARGER-TIN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "thinners",
-      "206"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "206",
-    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
-    "tdsUrl": "/numix-tds/numix-2k-thinner-extra-slow-206-tds.pdf",
+    "numixCode": "204",
     "hidden": false
   },
   {
@@ -34809,6 +34690,186 @@
     "hidden": false
   },
   {
+    "id": "jah-numix-l10",
+    "slug": "numix-2k-hardener-l10",
+    "name": {
+      "en": "Numix 2K Hardener L10",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener L10"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade L10 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 10 min, tack free 20 min, hard dry 3 hours, fully cured 7 days. This is the fastest grade in the TDS table.",
+      "ar": "[AR_PLACEHOLDER] Grade L10 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 10 min, tack free 20 min, hard dry 3 hours, fully cured 7 days. This is the fastest grade in the TDS table."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-l10.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-l10-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-L10",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "l10"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "L10",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-l10-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; set photo also shows larger Top Coat Hardener tins (sizes not stated on official TDS)",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-l20",
+    "slug": "numix-2k-hardener-l20",
+    "name": {
+      "en": "Numix 2K Hardener L20",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener L20"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade L20 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 15 min, tack free 1 hour, hard dry 6 hours, fully cured 7 days.",
+      "ar": "[AR_PLACEHOLDER] Grade L20 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 15 min, tack free 1 hour, hard dry 6 hours, fully cured 7 days."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-l20.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-l20-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-L20",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "l20"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "L20",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-l20-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; larger tins in the set are unstated on official TDS",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-m30",
+    "slug": "numix-2k-hardener-m30",
+    "name": {
+      "en": "Numix 2K Hardener M30",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener M30"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade M30 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 1 hour, tack free 3 hours, hard dry 12 hours, fully cured 7 days. This is the slowest grade in the TDS table.",
+      "ar": "[AR_PLACEHOLDER] Grade M30 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 1 hour, tack free 3 hours, hard dry 12 hours, fully cured 7 days. This is the slowest grade in the TDS table."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-m30.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-m30-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-M30",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "m30"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "M30",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-m30-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; larger tins in the set are unstated on official TDS",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-s2030",
+    "slug": "numix-2k-hardener-s2030",
+    "name": {
+      "en": "Numix 2K Hardener S2030",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener S2030"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade S2030 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 45 min, tack free 2.5 hours, hard dry 11 hours, fully cured 7 days. Other Numix TDS drying tables refer to Hardener 2030.",
+      "ar": "[AR_PLACEHOLDER] Grade S2030 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 45 min, tack free 2.5 hours, hard dry 11 hours, fully cured 7 days. Other Numix TDS drying tables refer to Hardener 2030."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-s2030.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-s2030-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-S2030",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "s2030"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "S2030",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-s2030-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; larger tins in the set are unstated on official TDS",
+    "hidden": false
+  },
+  {
     "id": "jah-numix-2k-hs-fast-dry-clear",
     "slug": "numix-2k-high-solid-fast-dry-clear-coat",
     "name": {
@@ -34827,25 +34888,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-2k-hs-fast-dry-clear-1-l-visible-on-the-small-official-clear-coat-tin",
+        "id": "jah-numix-2k-hs-fast-dry-clear-default",
         "label": {
-          "en": "1 L visible on the small official CLEAR COAT tin",
-          "ar": "[AR] 1 L visible on the small official CLEAR COAT tin"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-HS-FAST-DRY-CLEAR-1-L-VISIBLE-ON-THE-SMALL-OFFICIAL-CLEAR-COAT-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-2k-hs-fast-dry-clear-larger-tin-size-not-stated-on-official-tds",
-        "label": {
-          "en": "larger tin size not stated on official TDS",
-          "ar": "[AR] larger tin size not stated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-HS-FAST-DRY-CLEAR-LARGER-TIN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
+        "sku": "JAH-NUMIX-2K-HS-FAST-DRY-CLEAR",
         "inStock": false
       }
     ],
@@ -34860,6 +34910,7 @@
     "sourceUrl": "https://www.numix.com/products/clearcoats",
     "tdsUrl": "/numix-tds/numix-2k-high-solid-fast-dry-clear-coat-tds.pdf",
     "mixRatio": "By volume 100 clear : 50 hardener, thinner 0-5; by weight 100 g : 49 g hardener : 0-4 g thinner",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS",
     "hidden": false
   },
   {
@@ -34881,25 +34932,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-2k-matt-clear-1-l-visible-on-the-small-official-clear-coat-tin",
+        "id": "jah-numix-2k-matt-clear-default",
         "label": {
-          "en": "1 L visible on the small official CLEAR COAT tin",
-          "ar": "[AR] 1 L visible on the small official CLEAR COAT tin"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-MATT-CLEAR-1-L-VISIBLE-ON-THE-SMALL-OFFICIAL-CLEAR-COAT-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-2k-matt-clear-larger-tin-size-not-stated-on-official-tds",
-        "label": {
-          "en": "larger tin size not stated on official TDS",
-          "ar": "[AR] larger tin size not stated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-MATT-CLEAR-LARGER-TIN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
+        "sku": "JAH-NUMIX-2K-MATT-CLEAR",
         "inStock": false
       }
     ],
@@ -34914,6 +34954,7 @@
     "sourceUrl": "https://www.numix.com/products/clearcoats",
     "tdsUrl": "/numix-tds/numix-2k-matt-clear-coat-tds.pdf",
     "mixRatio": "By volume 100 clear : 50 hardener, thinner 10-20; by weight 100 g : 49 g hardener : 9-17 g thinner 202/204 or 9-19 g thinner 206",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS",
     "hidden": false
   },
   {
@@ -35021,25 +35062,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-2k-satin-clear-1-l-visible-on-the-small-official-clear-coat-tin",
+        "id": "jah-numix-2k-satin-clear-default",
         "label": {
-          "en": "1 L visible on the small official CLEAR COAT tin",
-          "ar": "[AR] 1 L visible on the small official CLEAR COAT tin"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-SATIN-CLEAR-1-L-VISIBLE-ON-THE-SMALL-OFFICIAL-CLEAR-COAT-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-2k-satin-clear-larger-tin-size-not-stated-on-official-tds",
-        "label": {
-          "en": "larger tin size not stated on official TDS",
-          "ar": "[AR] larger tin size not stated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-SATIN-CLEAR-LARGER-TIN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
+        "sku": "JAH-NUMIX-2K-SATIN-CLEAR",
         "inStock": false
       }
     ],
@@ -35054,6 +35084,7 @@
     "sourceUrl": "https://www.numix.com/products/clearcoats",
     "tdsUrl": "/numix-tds/numix-2k-satin-clear-coat-tds.pdf",
     "mixRatio": "By volume 100 clear : 50 hardener, thinner 10-20; by weight 100 g : 49 g hardener : 9-17 g thinner 202/204 or 9-19 g thinner 206",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS",
     "hidden": false
   },
   {
@@ -35075,25 +35106,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-2k-texture-paint-1-l-paint-can-official-image-filename",
+        "id": "jah-numix-2k-texture-paint-default",
         "label": {
-          "en": "1 L paint can (official image filename)",
-          "ar": "[AR] 1 L paint can (official image filename)"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-TEXTURE-PAINT-1-L-PAINT-CAN-OFFICIAL-IMAGE-FILENAME",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-2k-texture-paint-shown-with-a-hardener-bottle-whose-size-is-not-stated",
-        "label": {
-          "en": "shown with a hardener bottle whose size is not stated",
-          "ar": "[AR] shown with a hardener bottle whose size is not stated"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-TEXTURE-PAINT-SHOWN-WITH-A-HARDENER-BOTTLE-WHOSE-SIZE-IS-NOT-STATED",
+        "sku": "JAH-NUMIX-2K-TEXTURE-PAINT",
         "inStock": false
       }
     ],
@@ -35108,6 +35128,97 @@
     "sourceUrl": "https://www.numix.com/products/bedliners",
     "tdsUrl": "/numix-tds/numix-2k-texture-paint-tds.pdf",
     "mixRatio": "Part A : Part B hardener 4:1 by volume (100:25). Mix B into A can. Optional tint: add 10-15% Numix 1K Basecoat mixture (about 80-140 g) for colour. For coarse/fine texture with HVLP, TDS also allows 10-15% thinner.",
+    "packNote": "1 L paint can (official image filename); shown with a hardener bottle whose size is not stated",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-206",
+    "slug": "numix-2k-thinner-extra-slow-206",
+    "name": {
+      "en": "Numix 2K Thinner Extra Slow 206",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Thinner Extra Slow 206"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Extra Slow 206 grade in the official Numix 2K Thinners range. Official TDS: for the repair of full vehicle panels at 30-40C.",
+      "ar": "[AR_PLACEHOLDER] Extra Slow 206 grade in the official Numix 2K Thinners range. Official TDS: for the repair of full vehicle panels at 30-40C."
+    },
+    "images": [
+      "/products/numix/numix-2k-thinner-extra-slow-206.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-206-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-206",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners",
+      "206"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "206",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-2k-thinner-extra-slow-206-tds.pdf",
+    "packNote": "1 L visible on the small official tin; larger tin size not stated on official TDS",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-202",
+    "slug": "numix-2k-thinner-fast-202",
+    "name": {
+      "en": "Numix 2K Thinner Fast 202",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Thinner Fast 202"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Fast 202 grade in the official Numix 2K Thinners range: a specially formulated thinner for automotive refinishes, described as a universal solvent for 1K and 2K Numix products. Official TDS: for spot repairs or complete respray when the temperature is below 20C.",
+      "ar": "[AR_PLACEHOLDER] Fast 202 grade in the official Numix 2K Thinners range: a specially formulated thinner for automotive refinishes, described as a universal solvent for 1K and 2K Numix products. Official TDS: for spot repairs or complete respray when the temperature is below 20C."
+    },
+    "images": [
+      "/products/numix/numix-2k-thinner-fast-202.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-202-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-202",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners",
+      "202"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "202",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-2k-thinner-fast-202-tds.pdf",
+    "packNote": "1 L visible on the small official tin; larger tin size not stated on official TDS",
     "hidden": false
   },
   {
@@ -35172,25 +35283,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-2k-ultra-fast-clear-1-l-visible-on-the-small-official-clear-coat-tin",
+        "id": "jah-numix-2k-ultra-fast-clear-default",
         "label": {
-          "en": "1 L visible on the small official CLEAR COAT tin",
-          "ar": "[AR] 1 L visible on the small official CLEAR COAT tin"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-ULTRA-FAST-CLEAR-1-L-VISIBLE-ON-THE-SMALL-OFFICIAL-CLEAR-COAT-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-2k-ultra-fast-clear-larger-tin-size-not-stated-on-official-tds",
-        "label": {
-          "en": "larger tin size not stated on official TDS",
-          "ar": "[AR] larger tin size not stated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-2K-ULTRA-FAST-CLEAR-LARGER-TIN-SIZE-NOT-STATED-ON-OFFICIAL-TDS",
+        "sku": "JAH-NUMIX-2K-ULTRA-FAST-CLEAR",
         "inStock": false
       }
     ],
@@ -35205,51 +35305,7 @@
     "sourceUrl": "https://www.numix.com/products/clearcoats",
     "tdsUrl": "/numix-tds/numix-2k-ultra-fast-drying-clear-coat-tds.pdf",
     "mixRatio": "By volume 100 clear : 50 hardener, thinner 0-5; by weight 100 g : 51 g hardener : 5 g thinner",
-    "hidden": false
-  },
-  {
-    "id": "jah-numix-401",
-    "slug": "numix-plasticizer-401-401",
-    "name": {
-      "en": "Numix 401 Plasticizer 401",
-      "ar": "[AR_PLACEHOLDER] Numix 401 Plasticizer 401"
-    },
-    "brand": "numix",
-    "category": "other",
-    "subcategory": "",
-    "description": {
-      "en": "Numix Plasticizer 401 is a specialized additive designed to improve flexibility and durability of paint films. It enhances the mechanical properties and resistance to cracking. Features: Improves flexibility; Enhanced durability; Better mechanical properties; Crack resistance; Professional grade.",
-      "ar": "[AR_PLACEHOLDER] Numix Plasticizer 401 is a specialized additive designed to improve flexibility and durability of paint films. It enhances the mechanical properties and resistance to cracking. Features: Improves flexibility; Enhanced durability; Better mechanical properties; Crack resistance; Professional grade."
-    },
-    "images": [
-      "/products/numix/numix-plasticizer-401-401.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-401-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-401",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "other",
-      "401"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "401",
-    "sourceUrl": "https://www.numix.com/products/paint-additives",
-    "tdsUrl": "/numix-tds/numix-plasticizer-401-tds.pdf",
-    "mixRatio": "Add 5-10% to a litre of paint mixture (with hardener and thinner)",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS",
     "hidden": false
   },
   {
@@ -35809,43 +35865,32 @@
     "hidden": false
   },
   {
-    "id": "jah-numix-l10",
-    "slug": "numix-2k-hardener-l10-l10",
+    "id": "jah-numix-ma-5c",
+    "slug": "numix-ma-5c-spectrophotometer",
     "name": {
-      "en": "Numix L10 2K Hardener L10",
-      "ar": "[AR_PLACEHOLDER] Numix L10 2K Hardener L10"
+      "en": "Numix MA-5C Spectrophotometer",
+      "ar": "[AR_PLACEHOLDER] Numix MA-5C Spectrophotometer"
     },
     "brand": "numix",
-    "category": "clear-coats",
+    "category": "spray-guns",
     "subcategory": "",
     "description": {
-      "en": "Grade L10 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 10 min, tack free 20 min, hard dry 3 hours, fully cured 7 days. This is the fastest grade in the TDS table.",
-      "ar": "[AR_PLACEHOLDER] Grade L10 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 10 min, tack free 20 min, hard dry 3 hours, fully cured 7 days. This is the fastest grade in the TDS table."
+      "en": "Numix MA-5C spectrophotometer for automotive colour measurement and matching, presented on numix.com as an X-Rite MA-5C device offered with the Numix system.",
+      "ar": "[AR_PLACEHOLDER] Numix MA-5C spectrophotometer for automotive colour measurement and matching, presented on numix.com as an X-Rite MA-5C device offered with the Numix system."
     },
     "images": [
-      "/products/numix/numix-2k-hardener-l10-l10.webp"
+      "/products/numix/numix-ma-5c-spectrophotometer.webp"
     ],
     "variants": [
       {
-        "id": "jah-numix-l10-0-5-l-visible-on-the-official-small-2k-hardener-tin",
+        "id": "jah-numix-ma-5c-default",
         "label": {
-          "en": "0.5 L visible on the official small 2K Hardener tin",
-          "ar": "[AR] 0.5 L visible on the official small 2K Hardener tin"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-L10-0-5-L-VISIBLE-ON-THE-OFFICIAL-SMALL-2K-HARDENER-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-l10-set-photo-also-shows-larger-top-coat-hardener-tins-sizes-not-stated-on-official-tds",
-        "label": {
-          "en": "set photo also shows larger Top Coat Hardener tins (sizes not stated on official TDS)",
-          "ar": "[AR] set photo also shows larger Top Coat Hardener tins (sizes not stated on official TDS)"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-L10-SET-PHOTO-ALSO-SHOWS-LARGER-TOP-COAT-HARDENER-TINS-SIZES-NOT-STATED-ON-OFFICIAL-TDS",
+        "sku": "JAH-NUMIX-MA-5C",
         "inStock": false
       }
     ],
@@ -35853,132 +35898,21 @@
     "tags": [
       "numix",
       "national-paints",
-      "clear-coats",
-      "l10"
+      "spray-guns",
+      "ma-5c"
     ],
     "example": false,
     "createdAt": "2026-12-04",
-    "numixCode": "L10",
-    "sourceUrl": "https://www.numix.com/products/hardeners",
-    "tdsUrl": "/numix-tds/numix-2k-hardener-l10-tds.pdf",
-    "hidden": false
-  },
-  {
-    "id": "jah-numix-l20",
-    "slug": "numix-2k-hardener-l20-l20",
-    "name": {
-      "en": "Numix L20 2K Hardener L20",
-      "ar": "[AR_PLACEHOLDER] Numix L20 2K Hardener L20"
-    },
-    "brand": "numix",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Grade L20 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 15 min, tack free 1 hour, hard dry 6 hours, fully cured 7 days.",
-      "ar": "[AR_PLACEHOLDER] Grade L20 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 15 min, tack free 1 hour, hard dry 6 hours, fully cured 7 days."
-    },
-    "images": [
-      "/products/numix/numix-2k-hardener-l20-l20.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-l20-0-5-l-visible-on-the-official-small-2k-hardener-tin",
-        "label": {
-          "en": "0.5 L visible on the official small 2K Hardener tin",
-          "ar": "[AR] 0.5 L visible on the official small 2K Hardener tin"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-L20-0-5-L-VISIBLE-ON-THE-OFFICIAL-SMALL-2K-HARDENER-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-l20-larger-tins-in-the-set-are-unstated-on-official-tds",
-        "label": {
-          "en": "larger tins in the set are unstated on official TDS",
-          "ar": "[AR] larger tins in the set are unstated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-L20-LARGER-TINS-IN-THE-SET-ARE-UNSTATED-ON-OFFICIAL-TDS",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "clear-coats",
-      "l20"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "L20",
-    "sourceUrl": "https://www.numix.com/products/hardeners",
-    "tdsUrl": "/numix-tds/numix-2k-hardener-l20-tds.pdf",
-    "hidden": false
-  },
-  {
-    "id": "jah-numix-m30",
-    "slug": "numix-2k-hardener-m30-m30",
-    "name": {
-      "en": "Numix M30 2K Hardener M30",
-      "ar": "[AR_PLACEHOLDER] Numix M30 2K Hardener M30"
-    },
-    "brand": "numix",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Grade M30 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 1 hour, tack free 3 hours, hard dry 12 hours, fully cured 7 days. This is the slowest grade in the TDS table.",
-      "ar": "[AR_PLACEHOLDER] Grade M30 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 1 hour, tack free 3 hours, hard dry 12 hours, fully cured 7 days. This is the slowest grade in the TDS table."
-    },
-    "images": [
-      "/products/numix/numix-2k-hardener-m30-m30.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-m30-0-5-l-visible-on-the-official-small-2k-hardener-tin",
-        "label": {
-          "en": "0.5 L visible on the official small 2K Hardener tin",
-          "ar": "[AR] 0.5 L visible on the official small 2K Hardener tin"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-M30-0-5-L-VISIBLE-ON-THE-OFFICIAL-SMALL-2K-HARDENER-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-m30-larger-tins-in-the-set-are-unstated-on-official-tds",
-        "label": {
-          "en": "larger tins in the set are unstated on official TDS",
-          "ar": "[AR] larger tins in the set are unstated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-M30-LARGER-TINS-IN-THE-SET-ARE-UNSTATED-ON-OFFICIAL-TDS",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "clear-coats",
-      "m30"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "M30",
-    "sourceUrl": "https://www.numix.com/products/hardeners",
-    "tdsUrl": "/numix-tds/numix-2k-hardener-m30-tds.pdf",
+    "numixCode": "MA-5C",
+    "sourceUrl": "https://www.numix.com/spectrophotometer",
     "hidden": false
   },
   {
     "id": "jah-numix-ma-3",
-    "slug": "numix-matting-agent-3-ma-3-ma-3",
+    "slug": "numix-matting-agent-3-ma-3",
     "name": {
-      "en": "Numix MA-3 Matting Agent 3 (MA-3)",
-      "ar": "[AR_PLACEHOLDER] Numix MA-3 Matting Agent 3 (MA-3)"
+      "en": "Numix Matting Agent 3 (MA-3)",
+      "ar": "[AR_PLACEHOLDER] Numix Matting Agent 3 (MA-3)"
     },
     "brand": "numix",
     "category": "other",
@@ -35988,7 +35922,7 @@
       "ar": "[AR_PLACEHOLDER] Numix Matting Agent 3 is a specialized matting additive designed specifically to reduce the gloss level of Numix top coat 2K colors and clear coats. This premium matting agent provides excellent matting performance for both 2K top coat and clear coat applications. Features: Excellent matting effect for 2K top coat and clear coat; Does not affect the color; Easily soluble in Numix Product; Professional-grade matting performance; Compatible with all Numix 2K systems."
     },
     "images": [
-      "/products/numix/numix-matting-agent-3-ma-3-ma-3.webp"
+      "/products/numix/numix-matting-agent-3-ma-3.webp"
     ],
     "variants": [
       {
@@ -36020,10 +35954,10 @@
   },
   {
     "id": "jah-numix-ma-4",
-    "slug": "numix-matting-agent-4-ma-4-ma-4",
+    "slug": "numix-matting-agent-4-ma-4",
     "name": {
-      "en": "Numix MA-4 Matting Agent 4 (MA-4)",
-      "ar": "[AR_PLACEHOLDER] Numix MA-4 Matting Agent 4 (MA-4)"
+      "en": "Numix Matting Agent 4 (MA-4)",
+      "ar": "[AR_PLACEHOLDER] Numix Matting Agent 4 (MA-4)"
     },
     "brand": "numix",
     "category": "other",
@@ -36033,7 +35967,7 @@
       "ar": "[AR_PLACEHOLDER] Numix Matting Agent 4 is a specialized matting additive designed specifically to reduce the gloss level of Numix top coat 2K colors. This premium matting agent is formulated exclusively for 2K paint applications, providing superior matting performance. Features: Excellent matting effect for 2K paint only; Does not affect the color; Easily soluble in Numix Product; Optimized for 2K top coat applications; Professional-grade matting performance."
     },
     "images": [
-      "/products/numix/numix-matting-agent-4-ma-4-ma-4.webp"
+      "/products/numix/numix-matting-agent-4-ma-4.webp"
     ],
     "variants": [
       {
@@ -36061,49 +35995,6 @@
     "sourceUrl": "https://www.numix.com/products/paint-additives",
     "tdsUrl": "/numix-tds/numix-matting-agent-4-ma-4-tds.pdf",
     "mixRatio": "2K topcoat colours: semi-gloss 50 colour : 50 MA-4; dead matt 30 : 70. Then mix with hardener and thinner 2:1 (TDS example: 100 topcoat : 50 hardener : 40-50 thinner)",
-    "hidden": false
-  },
-  {
-    "id": "jah-numix-ma-5c",
-    "slug": "numix-ma-5c-spectrophotometer-ma-5c",
-    "name": {
-      "en": "Numix MA-5C MA-5C Spectrophotometer",
-      "ar": "[AR_PLACEHOLDER] Numix MA-5C MA-5C Spectrophotometer"
-    },
-    "brand": "numix",
-    "category": "spray-guns",
-    "subcategory": "",
-    "description": {
-      "en": "Numix MA-5C spectrophotometer for automotive colour measurement and matching, presented on numix.com as an X-Rite MA-5C device offered with the Numix system.",
-      "ar": "[AR_PLACEHOLDER] Numix MA-5C spectrophotometer for automotive colour measurement and matching, presented on numix.com as an X-Rite MA-5C device offered with the Numix system."
-    },
-    "images": [
-      "/products/numix/numix-ma-5c-spectrophotometer-ma-5c.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-ma-5c-default",
-        "label": {
-          "en": "Standard",
-          "ar": "قياسي"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-MA-5C",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "spray-guns",
-      "ma-5c"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "MA-5C",
-    "sourceUrl": "https://www.numix.com/spectrophotometer",
     "hidden": false
   },
   {
@@ -36190,6 +36081,7 @@
     "tdsUrl": "/numix-tds/numix-2k-ms-700-clear-coat-tds.pdf",
     "mixRatio": "By volume 100 clear : 50 hardener, thinner 10-20; by weight 100 g : 49 g hardener : 9-17 g thinner 202/204 or 9-19 g thinner 206",
     "sourceUrl": "https://www.numix.com/products/clearcoats",
+    "numixCode": "MS 700",
     "hidden": false
   },
   {
@@ -36254,14 +36146,14 @@
     ],
     "variants": [
       {
-        "id": "jah-numix-plastic-primer-1-l-official-image-filename-plastic-primer-1-ltr",
+        "id": "jah-numix-plastic-primer-default",
         "label": {
-          "en": "1 L (official image filename: plastic primer 1 ltr)",
-          "ar": "[AR] 1 L (official image filename: plastic primer 1 ltr)"
+          "en": "Standard",
+          "ar": "قياسي"
         },
         "price": 0,
         "priceOnRequest": true,
-        "sku": "JAH-NUMIX-PLASTIC-PRIMER-1-L-OFFICIAL-IMAGE-FILENAME-PLASTIC-PRIMER-1-LTR",
+        "sku": "JAH-NUMIX-PLASTIC-PRIMER",
         "inStock": false
       }
     ],
@@ -36276,6 +36168,52 @@
     "sourceUrl": "https://www.numix.com/products/primers",
     "tdsUrl": "/numix-tds/numix-plastic-primer-tds.pdf",
     "mixRatio": "Ready to use",
+    "packNote": "1 L (official image filename: plastic primer 1 ltr)",
+    "hidden": false
+  },
+  {
+    "id": "jah-numix-401",
+    "slug": "numix-plasticizer-401",
+    "name": {
+      "en": "Numix Plasticizer 401",
+      "ar": "[AR_PLACEHOLDER] Numix Plasticizer 401"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Plasticizer 401 is a specialized additive designed to improve flexibility and durability of paint films. It enhances the mechanical properties and resistance to cracking. Features: Improves flexibility; Enhanced durability; Better mechanical properties; Crack resistance; Professional grade.",
+      "ar": "[AR_PLACEHOLDER] Numix Plasticizer 401 is a specialized additive designed to improve flexibility and durability of paint films. It enhances the mechanical properties and resistance to cracking. Features: Improves flexibility; Enhanced durability; Better mechanical properties; Crack resistance; Professional grade."
+    },
+    "images": [
+      "/products/numix/numix-plasticizer-401.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-401-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-401",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other",
+      "401"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "401",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-plasticizer-401-tds.pdf",
+    "mixRatio": "Add 5-10% to a litre of paint mixture (with hardener and thinner)",
     "hidden": false
   },
   {
@@ -36396,61 +36334,6 @@
     "sourceUrl": "https://www.numix.com/products/thinners-solvents",
     "tdsUrl": "/numix-tds/numix-retarder-tds.pdf",
     "mixRatio": "At over 40C add 10-30% by volume of Retarder to the specified thinner (e.g. 204 or 206), then mix as per the product TDS; or use Retarder as a full substitute for the recommended thinner",
-    "hidden": false
-  },
-  {
-    "id": "jah-numix-s2030",
-    "slug": "numix-2k-hardener-s2030-s2030",
-    "name": {
-      "en": "Numix S2030 2K Hardener S2030",
-      "ar": "[AR_PLACEHOLDER] Numix S2030 2K Hardener S2030"
-    },
-    "brand": "numix",
-    "category": "clear-coats",
-    "subcategory": "",
-    "description": {
-      "en": "Grade S2030 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 45 min, tack free 2.5 hours, hard dry 11 hours, fully cured 7 days. Other Numix TDS drying tables refer to Hardener 2030.",
-      "ar": "[AR_PLACEHOLDER] Grade S2030 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 45 min, tack free 2.5 hours, hard dry 11 hours, fully cured 7 days. Other Numix TDS drying tables refer to Hardener 2030."
-    },
-    "images": [
-      "/products/numix/numix-2k-hardener-s2030-s2030.webp"
-    ],
-    "variants": [
-      {
-        "id": "jah-numix-s2030-0-5-l-visible-on-the-official-small-2k-hardener-tin",
-        "label": {
-          "en": "0.5 L visible on the official small 2K Hardener tin",
-          "ar": "[AR] 0.5 L visible on the official small 2K Hardener tin"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-S2030-0-5-L-VISIBLE-ON-THE-OFFICIAL-SMALL-2K-HARDENER-TIN",
-        "inStock": false
-      },
-      {
-        "id": "jah-numix-s2030-larger-tins-in-the-set-are-unstated-on-official-tds",
-        "label": {
-          "en": "larger tins in the set are unstated on official TDS",
-          "ar": "[AR] larger tins in the set are unstated on official TDS"
-        },
-        "price": 0,
-        "priceOnRequest": true,
-        "sku": "JAH-NUMIX-S2030-LARGER-TINS-IN-THE-SET-ARE-UNSTATED-ON-OFFICIAL-TDS",
-        "inStock": false
-      }
-    ],
-    "featured": false,
-    "tags": [
-      "numix",
-      "national-paints",
-      "clear-coats",
-      "s2030"
-    ],
-    "example": false,
-    "createdAt": "2026-12-04",
-    "numixCode": "S2030",
-    "sourceUrl": "https://www.numix.com/products/hardeners",
-    "tdsUrl": "/numix-tds/numix-2k-hardener-s2030-tds.pdf",
     "hidden": false
   },
   {
