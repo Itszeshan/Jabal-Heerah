@@ -34382,11 +34382,10 @@
       {
         "id": "jah-numix-1k-acrylic-primer-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-1K-ACRYLIC-PRIMER",
         "inStock": false
       }
@@ -34667,11 +34666,10 @@
       {
         "id": "jah-numix-2k-express-fast-primer-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 70,
         "sku": "JAH-NUMIX-2K-EXPRESS-FAST-PRIMER",
         "inStock": false
       }
@@ -34890,11 +34888,10 @@
       {
         "id": "jah-numix-2k-hs-fast-dry-clear-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "Clear coat + hardener",
+          "ar": "[AR] Clear coat + hardener"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-NUMIX-2K-HS-FAST-DRY-CLEAR",
         "inStock": false
       }
@@ -34934,11 +34931,10 @@
       {
         "id": "jah-numix-2k-matt-clear-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "Clear coat + hardener",
+          "ar": "[AR] Clear coat + hardener"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 115,
         "sku": "JAH-NUMIX-2K-MATT-CLEAR",
         "inStock": false
       }
@@ -34978,11 +34974,10 @@
       {
         "id": "jah-numix-2k-non-sanding-primer-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 65,
         "sku": "JAH-NUMIX-2K-NON-SANDING-PRIMER",
         "inStock": false
       }
@@ -35152,11 +35147,10 @@
       {
         "id": "jah-numix-206-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-206",
         "inStock": false
       }
@@ -35197,11 +35191,10 @@
       {
         "id": "jah-numix-202-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-202",
         "inStock": false
       }
@@ -35285,11 +35278,10 @@
       {
         "id": "jah-numix-2k-ultra-fast-clear-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "Clear coat + hardener",
+          "ar": "[AR] Clear coat + hardener"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 90,
         "sku": "JAH-NUMIX-2K-ULTRA-FAST-CLEAR",
         "inStock": false
       }
@@ -35417,11 +35409,10 @@
       {
         "id": "jah-numix-anti-silicone-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "0.5L",
+          "ar": "[AR] 0.5L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 35,
         "sku": "JAH-NUMIX-ANTI-SILICONE",
         "inStock": false
       }
@@ -35585,11 +35576,10 @@
       {
         "id": "jah-numix-degreaser-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-DEGREASER",
         "inStock": false
       }
@@ -35628,11 +35618,10 @@
       {
         "id": "jah-numix-epoxy-primer-non-sanding-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "3.6L",
+          "ar": "[AR] 3.6L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 135,
         "sku": "JAH-NUMIX-EPOXY-PRIMER-NON-SANDING",
         "inStock": false
       }
@@ -35671,11 +35660,10 @@
       {
         "id": "jah-numix-fade-out-thinner-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 45,
         "sku": "JAH-NUMIX-FADE-OUT-THINNER",
         "inStock": false
       }
@@ -35714,11 +35702,10 @@
       {
         "id": "jah-numix-fiber-putty-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2KG",
+          "ar": "[AR] 2KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-FIBER-PUTTY",
         "inStock": false
       }
@@ -35757,11 +35744,10 @@
       {
         "id": "jah-numix-guma-vinyl-guard-sb-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-GUMA-VINYL-GUARD-SB",
         "inStock": false
       }
@@ -35800,11 +35786,10 @@
       {
         "id": "jah-numix-guma-vinyl-guard-wb-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-GUMA-VINYL-GUARD-WB",
         "inStock": false
       }
@@ -35842,11 +35827,10 @@
       {
         "id": "jah-numix-heat-resistant-paint-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 95,
         "sku": "JAH-NUMIX-HEAT-RESISTANT-PAINT",
         "inStock": false
       }
@@ -35928,11 +35912,10 @@
       {
         "id": "jah-numix-ma-3-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 78,
         "sku": "JAH-NUMIX-MA-3",
         "inStock": false
       }
@@ -36105,11 +36088,10 @@
       {
         "id": "jah-numix-multifunctional-putty-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2KG",
+          "ar": "[AR] 2KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 60,
         "sku": "JAH-NUMIX-MULTIFUNCTIONAL-PUTTY",
         "inStock": false
       }
@@ -36148,11 +36130,10 @@
       {
         "id": "jah-numix-plastic-primer-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 50,
         "sku": "JAH-NUMIX-PLASTIC-PRIMER",
         "inStock": false
       }
@@ -36314,11 +36295,10 @@
       {
         "id": "jah-numix-retarder-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1 L",
+          "ar": "[AR] 1 L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 40,
         "sku": "JAH-NUMIX-RETARDER",
         "inStock": false
       }
@@ -36400,11 +36380,10 @@
       {
         "id": "jah-numix-spot-putty-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "2KG",
+          "ar": "[AR] 2KG"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 50,
         "sku": "JAH-NUMIX-SPOT-PUTTY",
         "inStock": false
       }
@@ -36485,11 +36464,10 @@
       {
         "id": "jah-numix-wash-primer-default",
         "label": {
-          "en": "Standard",
-          "ar": "قياسي"
+          "en": "1L",
+          "ar": "[AR] 1L"
         },
-        "price": 0,
-        "priceOnRequest": true,
+        "price": 50,
         "sku": "JAH-NUMIX-WASH-PRIMER",
         "inStock": false
       }
