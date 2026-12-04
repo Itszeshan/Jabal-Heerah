@@ -34382,7 +34382,7 @@
         "id": "numix-204-slow-thinner-1l",
         "label": {
           "en": "1 L",
-          "ar": "1 لتر"
+          "ar": "[AR] 1 L"
         },
         "price": 35,
         "sku": "JAH-NUMIX-204-1L",
@@ -34392,7 +34392,7 @@
         "id": "numix-204-slow-thinner-3-6l",
         "label": {
           "en": "3.6 L",
-          "ar": "3.6 لتر"
+          "ar": "[AR] 3.6 L"
         },
         "price": 80,
         "sku": "JAH-NUMIX-204-3.6L",
@@ -34402,7 +34402,7 @@
         "id": "numix-204-slow-thinner-5l",
         "label": {
           "en": "5 L",
-          "ar": "5 لتر"
+          "ar": "[AR] 5 L"
         },
         "price": 115,
         "sku": "JAH-NUMIX-204-5L",
@@ -34663,11 +34663,31 @@
       {
         "id": "jah-numix-206-default",
         "label": {
-          "en": "1L",
-          "ar": "[AR] 1L"
+          "en": "1 L",
+          "ar": "[AR] 1 L"
         },
         "price": 40,
         "sku": "JAH-NUMIX-206",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-206-3-6l",
+        "label": {
+          "en": "3.6 L",
+          "ar": "[AR] 3.6 L"
+        },
+        "price": 80,
+        "sku": "JAH-NUMIX-206-3.6L",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-206-5l",
+        "label": {
+          "en": "5 L",
+          "ar": "[AR] 5 L"
+        },
+        "price": 115,
+        "sku": "JAH-NUMIX-206-5L",
         "inStock": false
       }
     ],
@@ -34707,11 +34727,31 @@
       {
         "id": "jah-numix-202-default",
         "label": {
-          "en": "1L",
-          "ar": "[AR] 1L"
+          "en": "1 L",
+          "ar": "[AR] 1 L"
         },
         "price": 40,
         "sku": "JAH-NUMIX-202",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-202-3-6l",
+        "label": {
+          "en": "3.6 L",
+          "ar": "[AR] 3.6 L"
+        },
+        "price": 80,
+        "sku": "JAH-NUMIX-202-3.6L",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-202-5l",
+        "label": {
+          "en": "5 L",
+          "ar": "[AR] 5 L"
+        },
+        "price": 115,
+        "sku": "JAH-NUMIX-202-5L",
         "inStock": false
       }
     ],

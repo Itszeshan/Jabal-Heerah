@@ -2346,34 +2346,34 @@
         "id": "numix-204-slow-thinner-1l",
         "label": {
           "en": "1 L",
-          "ar": "1 \u0644\u062a\u0631"
+          "ar": "[AR] 1 L"
         },
-        "price": 35,
+        "price": 35.0,
+        "priceOnRequest": false,
         "sku": "JAH-NUMIX-204-1L",
-        "inStock": false,
-        "priceOnRequest": false
+        "inStock": false
       },
       {
         "id": "numix-204-slow-thinner-3-6l",
         "label": {
           "en": "3.6 L",
-          "ar": "3.6 \u0644\u062a\u0631"
+          "ar": "[AR] 3.6 L"
         },
-        "price": 80,
+        "price": 80.0,
+        "priceOnRequest": false,
         "sku": "JAH-NUMIX-204-3.6L",
-        "inStock": false,
-        "priceOnRequest": false
+        "inStock": false
       },
       {
         "id": "numix-204-slow-thinner-5l",
         "label": {
           "en": "5 L",
-          "ar": "5 \u0644\u062a\u0631"
+          "ar": "[AR] 5 L"
         },
-        "price": 115,
+        "price": 115.0,
+        "priceOnRequest": false,
         "sku": "JAH-NUMIX-204-5L",
-        "inStock": false,
-        "priceOnRequest": false
+        "inStock": false
       }
     ],
     "featured": false,
@@ -5538,12 +5538,34 @@
       {
         "id": "jah-numix-202-default",
         "label": {
-          "en": "1L",
-          "ar": "[AR] 1L"
+          "en": "1 L",
+          "ar": "[AR] 1 L"
         },
-        "price": 40,
+        "price": 40.0,
         "priceOnRequest": false,
         "sku": "JAH-NUMIX-202",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-202-3-6l",
+        "label": {
+          "en": "3.6 L",
+          "ar": "[AR] 3.6 L"
+        },
+        "price": 80.0,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-202-3.6L",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-202-5l",
+        "label": {
+          "en": "5 L",
+          "ar": "[AR] 5 L"
+        },
+        "price": 115.0,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-202-5L",
         "inStock": false
       }
     ],
@@ -5582,12 +5604,34 @@
       {
         "id": "jah-numix-206-default",
         "label": {
-          "en": "1L",
-          "ar": "[AR] 1L"
+          "en": "1 L",
+          "ar": "[AR] 1 L"
         },
-        "price": 40,
+        "price": 40.0,
         "priceOnRequest": false,
         "sku": "JAH-NUMIX-206",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-206-3-6l",
+        "label": {
+          "en": "3.6 L",
+          "ar": "[AR] 3.6 L"
+        },
+        "price": 80.0,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-206-3.6L",
+        "inStock": false
+      },
+      {
+        "id": "jah-numix-206-5l",
+        "label": {
+          "en": "5 L",
+          "ar": "[AR] 5 L"
+        },
+        "price": 115.0,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-206-5L",
         "inStock": false
       }
     ],

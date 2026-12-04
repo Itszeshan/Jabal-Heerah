@@ -1,10 +1,10 @@
-sku,code,name_en,pack_size,price_aed,note,status
-JAH-NUMIX-202,202,Numix 2K Thinner Fast 202,1 L,40,Fast — spot / full respray below 20°C,already priced
-JAH-NUMIX-202-3.6L,202,Numix 2K Thinner Fast 202,3.6 L,,,FILL PRICE
-JAH-NUMIX-202-5L,202,Numix 2K Thinner Fast 202,5 L,,,FILL PRICE
-JAH-NUMIX-204-1L,204,Numix 2K Thinner Medium Slow 204,1 L,35,Medium Slow — 4–5 panels at 25–30°C,already priced
-JAH-NUMIX-204-3.6L,204,Numix 2K Thinner Medium Slow 204,3.6 L,80,,already priced
-JAH-NUMIX-204-5L,204,Numix 2K Thinner Medium Slow 204,5 L,115,,already priced
-JAH-NUMIX-206,206,Numix 2K Thinner Extra Slow 206,1 L,40,Extra Slow — full vehicle at 30–40°C,already priced
-JAH-NUMIX-206-3.6L,206,Numix 2K Thinner Extra Slow 206,3.6 L,,,FILL PRICE
-JAH-NUMIX-206-5L,206,Numix 2K Thinner Extra Slow 206,5 L,,,FILL PRICE
+sku,code,name_en,pack_size,price_aed
+JAH-NUMIX-202,202,Numix 2K Thinner Fast 202,1 L,40
+JAH-NUMIX-202-3.6L,202,Numix 2K Thinner Fast 202,3.6 L,80
+JAH-NUMIX-202-5L,202,Numix 2K Thinner Fast 202,5 L,115
+JAH-NUMIX-204-1L,204,Numix 2K Thinner Medium Slow 204,1 L,35
+JAH-NUMIX-204-3.6L,204,Numix 2K Thinner Medium Slow 204,3.6 L,80
+JAH-NUMIX-204-5L,204,Numix 2K Thinner Medium Slow 204,5 L,115
+JAH-NUMIX-206,206,Numix 2K Thinner Extra Slow 206,1 L,40
+JAH-NUMIX-206-3.6L,206,Numix 2K Thinner Extra Slow 206,3.6 L,80
+JAH-NUMIX-206-5L,206,Numix 2K Thinner Extra Slow 206,5 L,115
