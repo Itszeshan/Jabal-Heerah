@@ -40,7 +40,7 @@ Bilingual (English `/en`, Arabic `/ar`, RTL) shop website for **Jabal Al Heerah 
 | `scripts/import-csv.ts` | Older/simple Excel CSV importer |
 | `scripts/fetch-images.ts` | Downloads product photos to `public/products/*.webp` |
 | `scripts/make-flyer.ts`, `marketing/` | Marketing flyers (not part of the site); text and phone come from `config/site.ts` |
-| `src/app/[locale]/...` | Pages: home, shop, shop/[category], product/[slug], cart, checkout, confirmation, services, services/[slug], brands, about, faq, contact |
+| `src/app/[locale]/...` | Pages: home, shop, shop/[category], product/[slug], cart, checkout, confirmation, services, services/[slug], brands, about, faq, contact, privacy, terms |
 | `src/lib/catalog.ts` | Server-only data access layer for all content (swap point for CMS/Shopify later) |
 | `src/lib/cart.ts` | Cart in `localStorage` (`jah-cart-v1`) via `useSyncExternalStore` |
 | `src/lib/whatsapp.ts` | Builds order / service / product-question messages and `wa.me` links |
@@ -109,6 +109,7 @@ Facts that do **not** match the site (do not copy onto the site without the owne
 Intro: Sharjah paint correction, colour matching, refinishing, detailing supplies, car care; "DM for a quote." Cover (marked AI content, 21 Sep 2026) is the logo car plus QR codes for Facebook, call, WhatsApp, and location; brands readable on it include MaxMeyer, Numix, EasiCoat. Profile photo is the shop sign. Recent posts are sparse: profile photo 22 Sep 2026, cover 21 Sep 2026, Eid greeting 27 May 2026 (1 like), three Sonax product posts on 24 Mar 2026 (upholstery cleaner, wheel cleaner, engine cleaner). Ten reels visible, views about 8–283 (top reel 283); clips are people talking, Sonax cans, and a polishing machine. Logged-out Facebook hides anything past a login wall, so older posts were not fully visible.
 
 ## Work log
+- 2026-12-04: **Restored Dec 2 home work into branch** after a later upload had kept National Day live but left this branch without it (and live Numix had dropped back to 5). Restored: UAE National Day offer block (2–31 Dec, 20% colour match / 25% full body material, WhatsApp CTA) + carousel slide; Camry before/after accident banner; privacy + terms pages from live copy; footer legal/cookie-settings links; `public/home/camry-before-after.webp`. Kept Numix 27 priced products. Build OK. Redeploy planned as full Netlify upload so production keeps National Day + Numix together.
 - 2026-12-04: **Deployed** full catalog via Netlify CLI upload/build `6b128449fb227e962bfc2ac0` live on https://jabalheerah.ae — Numix 49 (+prices for 27), Kapci 58, Doctor/Speed/Glory intact, visible 970. GitHub auto-deploy still blocked (`ignore = exit 0`).
 - 2026-12-02: GitHub auto-deploy `6b0f839a…` overwrote live with incomplete git (only Kapci photos committed) — Doctor/Speed/K&M/etc. gone. Restored via full local upload deploy `6b0f88f15af287cdf3b621ec`. Lesson: do not push partial commits while Netlify builds from GitHub until full catalog is committed.
 - 2026-12-02: EN + AR medium descriptions for all **58** visible Kapci products via `data/descriptions-extra.json` (included in restore deploy).

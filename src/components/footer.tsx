@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { site } from "../../config/site";
+import { CookieSettingsButton } from "@/components/cookie-settings-button";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/types/content";
 
@@ -7,6 +8,7 @@ export async function Footer() {
   const t = await getTranslations("footer");
   const nav = await getTranslations("nav");
   const contact = await getTranslations("contact");
+  const cookie = await getTranslations("cookie");
   const locale = (await getLocale()) as Locale;
   const year = new Date().getFullYear();
   const socials: { href: string; label: string }[] = [];
@@ -29,6 +31,9 @@ export async function Footer() {
             <li><Link href="/brands" className="hover:underline">{nav("brands")}</Link></li>
             <li><Link href="/faq" className="hover:underline">{nav("faq")}</Link></li>
             <li><Link href="/about" className="hover:underline">{nav("about")}</Link></li>
+            <li><Link href="/privacy" className="hover:underline">{t("privacy")}</Link></li>
+            <li><Link href="/terms" className="hover:underline">{t("terms")}</Link></li>
+            <li><CookieSettingsButton label={cookie("settings")} /></li>
           </ul>
         </div>
         <div>
@@ -49,9 +54,16 @@ export async function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-7xl px-4 py-4 pb-20 text-xs text-white/70 lg:pb-4">
-          © {year} {site.name[locale]}. {t("rights")}
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4 pb-20 text-xs text-white/70 lg:flex-row lg:items-center lg:justify-between lg:pb-4">
+          <p>
+            © {year} {site.name[locale]}. {t("rights")}
+          </p>
+          <ul className="flex flex-wrap gap-x-3 gap-y-1">
+            <li><Link href="/privacy" className="hover:underline">{t("privacy")}</Link></li>
+            <li><Link href="/terms" className="hover:underline">{t("terms")}</Link></li>
+            <li><CookieSettingsButton label={cookie("settings")} /></li>
+          </ul>
+        </div>
       </div>
     </footer>
   );

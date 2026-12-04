@@ -79,10 +79,26 @@
 
     "offersTitle": "Ask what is on offer",
     "offersBody": "The counter confirms this week's reductions. The price on the product is the WhatsApp price.",
-    "accidentLabel": "Offer",
-    "accidentAlt": "Flyer: accident car repair service available at a good price. Before and after photo of a repaired car, with the shop's phone number.",
-    "accidentTitle": "Accident car repair, good price",
-    "accidentBody": "Denting, painting, bumper and body repair with exact colour matching. Send photos of the damage on WhatsApp for a price.",
+    "nationalDayLabel": "Special offer",
+    "nationalDayTitle": "National Day",
+    "nationalDayFlagAlt": "United Arab Emirates flag",
+    "nationalDayDates": "2 Dec – 31 Dec",
+    "nationalDayMatchTitle": "Colour match any car",
+    "nationalDayMatchBody": "Match paint for any car — straight discount on the job.",
+    "nationalDayMatchDiscount": "DISCOUNT",
+    "nationalDayMaterialTitle": "Full body paint material",
+    "nationalDayMaterialBody": "Buy full body paint material for any car and save more.",
+    "nationalDayMaterialDiscount": "DISCOUNT",
+    "nationalDayCta": "Claim on WhatsApp",
+    "nationalDayOffersTitle": "National Day offers",
+    "nationalDayOffersBody": "2–31 Dec: colour match any car for 20% off, or buy full body paint material for 25% off.",
+    "accidentLabel": "Body repair",
+    "accidentAlt": "Before and after of a car repaired after accident damage, ready for paint matching at the shop.",
+    "accidentTitle": "Accident damage, fixed and painted",
+    "accidentBody": "Denting, bumper work, and full colour-matched paint. Send photos on WhatsApp for a clear price.",
+    "accidentBefore": "Before",
+    "accidentAfter": "After",
+    "accidentCall": "Call the shop",
     "activityLabel": "In the shop",
     "newLabel": "New",
     "newTitle": "Latest additions",
@@ -109,6 +125,10 @@
     "contactDescription": "Visit, call, or WhatsApp Jabal Al Heerah Auto Paints in Sharjah Industrial Area 4.",
     "faqTitle": "FAQ",
     "faqDescription": "Colour matching, pickup, delivery, WhatsApp orders, and payment at Jabal Al Heerah Auto Paints.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "How Jabal Al Heerah Auto Paints collects, uses, and protects personal information on jabalheerah.ae.",
+    "termsTitle": "Terms & Conditions",
+    "termsDescription": "Terms for using jabalheerah.ae, WhatsApp orders, pickup, delivery, services, and payment at Jabal Al Heerah Auto Paints.",
     "cartTitle": "Cart",
     "cartDescription": "Review products before sending the order on WhatsApp.",
     "checkoutTitle": "Checkout",
@@ -254,6 +274,8 @@
   "footer": {
     "shop": "Shop",
     "visit": "Visit",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
     "rights": "All rights reserved."
   },
   "notFound": {
@@ -266,7 +288,12 @@
     "quote": "Get a quote"
   },
   "cookie": {
-    "text": "We save your cart on this device and use cookies to improve your visit.",
-    "accept": "OK"
+    "title": "Cookies and local storage",
+    "text": "We use necessary local storage for your cart and order draft on this device. With your OK, we may also use analytics cookies (Meta Pixel, Google Analytics, or Google Ads when those tags are on) to understand visits and improve the shop. You can change this any time.",
+    "privacy": "Privacy Policy",
+    "accept": "OK",
+    "acceptAll": "Accept all",
+    "necessaryOnly": "Necessary only",
+    "settings": "Cookie settings"
   }
 }

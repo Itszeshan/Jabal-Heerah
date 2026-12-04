@@ -4,8 +4,10 @@ import aboutJson from "../../content/about.json";
 import brandsJson from "../../content/brands.json";
 import categoriesJson from "../../content/categories.json";
 import faqJson from "../../content/faq.json";
+import privacyJson from "../../content/privacy.json";
 import productsJson from "../../content/products.json";
 import servicesJson from "../../content/services.json";
+import termsJson from "../../content/terms.json";
 import type {
   AboutContent,
   Brand,
@@ -15,6 +17,13 @@ import type {
   Product,
   Service,
 } from "@/types/content";
+
+export type LegalDocument = {
+  title: string;
+  updated: string;
+  intro: string[];
+  sections: { id: string; heading: string; paragraphs: string[] }[];
+};
 
 /**
  * Content access. Pages call these functions only.
@@ -95,6 +104,14 @@ export function getFaq(): FaqItem[] {
 
 export function getAbout(): AboutContent {
   return about;
+}
+
+export function getPrivacy(locale: Locale): LegalDocument {
+  return (privacyJson as Record<Locale, LegalDocument>)[locale];
+}
+
+export function getTerms(locale: Locale): LegalDocument {
+  return (termsJson as Record<Locale, LegalDocument>)[locale];
 }
 
 export function hasExampleProducts(): boolean {
