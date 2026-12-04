@@ -31,6 +31,9 @@ export type Product = {
   example: boolean;
   hidden?: boolean;
   createdAt: string;
+  tdsUrl?: string;
+  mixRatio?: string;
+  sourceUrl?: string;
 };
 
 export type Category = {

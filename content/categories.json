@@ -11,7 +11,7 @@
       "ar": "كلير كوت والمصلّبات التي تُخلط معه."
     },
     "featured": true,
-    "count": 47
+    "count": 55
   },
   {
     "id": "primers",
@@ -25,7 +25,7 @@
       "ar": "برايمر للمعدن العاري والبلاستيك والقطع بعد الإصلاح."
     },
     "featured": true,
-    "count": 26
+    "count": 32
   },
   {
     "id": "body-fillers",
@@ -39,7 +39,7 @@
       "ar": "معجون وحشو للخدوش وإصلاح القطع."
     },
     "featured": true,
-    "count": 26
+    "count": 30
   },
   {
     "id": "thinners",
@@ -53,7 +53,7 @@
       "ar": "ثنر للخلط وتنظيف مسدس الرش."
     },
     "featured": false,
-    "count": 29
+    "count": 35
   },
   {
     "id": "spray-paints",
@@ -67,7 +67,7 @@
       "ar": "بخاخات وبيس كوت لأعمال اللون."
     },
     "featured": true,
-    "count": 11
+    "count": 16
   },
   {
     "id": "abrasives",
@@ -123,7 +123,7 @@
       "ar": "مسدسات الرش وأدوات السمكرة."
     },
     "featured": false,
-    "count": 51
+    "count": 55
   },
   {
     "id": "ppe",
@@ -165,7 +165,7 @@
       "ar": "بطانة الحماية والطلاء المحبب."
     },
     "featured": true,
-    "count": 1
+    "count": 2
   },
   {
     "id": "other",
@@ -179,6 +179,6 @@
       "ar": "منتجات لم تُوضع في رف آخر بعد."
     },
     "featured": false,
-    "count": 36
+    "count": 46
   }
 ]

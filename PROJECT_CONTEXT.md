@@ -1,6 +1,6 @@
 # Project Context — Jabal Al Heerah Auto Paints
 
-Last updated: 2026-12-01
+Last updated: 2026-12-04
 
 ## What it is
 
@@ -127,6 +127,7 @@ Intro: Sharjah paint correction, colour matching, refinishing, detailing supplie
 - 2026-11-29: Price display always uses literal `AED` (EN+AR) via `formatAed` — no longer Arabic د.إ only.
 - 2026-11-29: Formula 1 prices complete for all 19 products (AED 25–45). Not deployed.
 - 2026-11-29: Formula 1 prices set for chart items 1–13 (AED 40–45). Items 14–19 still Ask for price. Not deployed.
+- 2026-12-04: **Numix full catalog** — added all 49 Numix (National Paints UAE) products from official catalog. 44 new products + 5 existing updated with TDS/metadata. 46 optimized product images in `public/products/numix/`, 47 official TDS PDFs in `public/numix-tds/`. Product pages now show TDS download link and mix ratio when available. Added `tdsUrl`/`mixRatio` fields to Product type. Price list in `data/numix-price-list.csv` for owner to fill in prices; run `npx tsx scripts/import-numix.ts --prices-only` to apply. Duplicates handled: Polyester Putty, 2K Easy Sanding Primer, MS 700 Clear, 204 Thinner, Anti-Scratch Clear. PR #4. Not deployed.
 - 2026-11-29: Formula 1 Ugarit chart — all 19 FORMULA1 products on Jabal Heerah (Ask for price). Ugarit AED 15–40 (avg 30). Live spot-check offer 258 = AED 40. Canvas: formula-1-ugarit-vs-jabal.
 - 2026-11-29: DeVilbiss prices set for all 28 Ugarit guns/gauge (AED 449–2890), including Blue GTI Pro Lite Dig TE10 extras variant AED 2099. Not deployed.
 - 2026-11-29: Standox prices — Hardener 20-30 AED 155; 2K 25-40 AED 150; 15-30 Fast AED 140; Crystal Clear / Easy Clear K9020 AED 105; MS Hardener 500ml AED 85; Smart Blend AED 80; MSB 15-25 / 35-40 AED 75. Not deployed.

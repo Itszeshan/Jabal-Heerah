@@ -2086,7 +2086,8 @@
         },
         "price": 60,
         "sku": "JAH-NUMIX-2K-ESP-GREY",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       }
     ],
     "featured": false,
@@ -2100,7 +2101,10 @@
       "hardener"
     ],
     "example": false,
-    "createdAt": "2026-11-24"
+    "createdAt": "2026-11-24",
+    "tdsUrl": "/numix-tds/numix-2k-easy-sanding-acrylic-primer-tds.pdf",
+    "mixRatio": "By volume 4 primer : 1 hardener, thinner 20-30; by weight 100 g primer : 16 g hardener : 11-16 g thinner 202/204 or 12-18 g thinner 206",
+    "sourceUrl": "https://www.numix.com/products/primers"
   },
   {
     "id": "jah-liberty-grey-2250-2k-primer-hardener",
@@ -2169,7 +2173,8 @@
         },
         "price": 35,
         "sku": "JAH-NUMIX-PUTTY-BEIGE-2KG",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       },
       {
         "id": "numix-polyester-putty-beige-3-6kg",
@@ -2179,7 +2184,8 @@
         },
         "price": 50,
         "sku": "JAH-NUMIX-PUTTY-BEIGE-3-6KG",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       },
       {
         "id": "numix-polyester-putty-grey-2kg",
@@ -2189,7 +2195,8 @@
         },
         "price": 35,
         "sku": "JAH-NUMIX-PUTTY-GREY-2KG",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       },
       {
         "id": "numix-polyester-putty-grey-3-6kg",
@@ -2199,7 +2206,8 @@
         },
         "price": 50,
         "sku": "JAH-NUMIX-PUTTY-GREY-3-6KG",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       }
     ],
     "featured": false,
@@ -2214,7 +2222,10 @@
       "hardener"
     ],
     "example": false,
-    "createdAt": "2026-11-24"
+    "createdAt": "2026-11-24",
+    "tdsUrl": "/numix-tds/numix-polyester-putty-tds.pdf",
+    "mixRatio": "100 base : 1-2.5 hardener (by weight as stated on TDS)",
+    "sourceUrl": "https://www.numix.com/products/putties"
   },
   {
     "id": "jah-speed-all-purpose-paint-remover",
@@ -2293,7 +2304,8 @@
         },
         "price": 70,
         "sku": "JAH-NUMIX-MS700-CLEAR-H",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       }
     ],
     "featured": false,
@@ -2306,7 +2318,11 @@
       "hardener"
     ],
     "example": false,
-    "createdAt": "2026-11-25"
+    "createdAt": "2026-11-25",
+    "tdsUrl": "/numix-tds/numix-2k-ms-700-clear-coat-tds.pdf",
+    "mixRatio": "By volume 100 clear : 50 hardener, thinner 10-20; by weight 100 g : 49 g hardener : 9-17 g thinner 202/204 or 9-19 g thinner 206",
+    "sourceUrl": "https://www.numix.com/products/clearcoats",
+    "numixCode": "MS 700"
   },
   {
     "id": "jah-numix-204-slow-thinner",
@@ -2334,7 +2350,8 @@
         },
         "price": 35,
         "sku": "JAH-NUMIX-204-1L",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       },
       {
         "id": "numix-204-slow-thinner-3-6l",
@@ -2344,7 +2361,8 @@
         },
         "price": 80,
         "sku": "JAH-NUMIX-204-3.6L",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       },
       {
         "id": "numix-204-slow-thinner-5l",
@@ -2354,7 +2372,8 @@
         },
         "price": 115,
         "sku": "JAH-NUMIX-204-5L",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       }
     ],
     "featured": false,
@@ -2367,7 +2386,10 @@
       "2k"
     ],
     "example": false,
-    "createdAt": "2026-11-25"
+    "createdAt": "2026-11-25",
+    "tdsUrl": "/numix-tds/numix-2k-thinner-medium-slow-204-tds.pdf",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "numixCode": "204"
   },
   {
     "id": "jah-numix-anti-scratch-clearcoat-hardener",
@@ -2395,7 +2417,8 @@
         },
         "price": 85,
         "sku": "JAH-NUMIX-ANTI-SCRATCH-CLEAR-H",
-        "inStock": false
+        "inStock": false,
+        "priceOnRequest": false
       }
     ],
     "featured": false,
@@ -2408,7 +2431,10 @@
       "hardener"
     ],
     "example": false,
-    "createdAt": "2026-11-25"
+    "createdAt": "2026-11-25",
+    "tdsUrl": "/numix-tds/numix-2k-high-solid-anti-scratch-clear-coat-tds.pdf",
+    "mixRatio": "By volume 100 clear : 50 hardener, thinner 0-5; by weight 100 g : 49 g hardener : 0-4 g thinner 202/204 or 0-5 g thinner 206",
+    "sourceUrl": "https://www.numix.com/products/clearcoats"
   },
   {
     "id": "jah-ritver-polyester-putty",
@@ -4982,5 +5008,1870 @@
     "kapciSystem": "LATICO",
     "kapciCode": "5950",
     "sourceUrl": "https://kapci.com/automotive-refinish-latico/"
+  },
+  {
+    "id": "jah-numix-body-filler",
+    "slug": "numix-body-filler",
+    "name": {
+      "en": "Numix Body Filler",
+      "ar": "[AR_PLACEHOLDER] Numix Body Filler"
+    },
+    "brand": "numix",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Body Filler is a two-component material that is vacuum processed to provide a smooth and even surface for painting. It's used to fill larger dents and imperfections when repairing car bodies and parts. Features: Excellent adhesion to bare steel; Easy to sand both wet and dry; Fills dents fast and easily; Good flexibility; Easy to mix and apply.",
+      "ar": "[AR_PLACEHOLDER] Numix Body Filler is a two-component material that is vacuum processed to provide a smooth and even surface for painting. It's used to fill larger dents and imperfections when repairing car bodies and parts. Features: Excellent adhesion to bare steel; Easy to sand both wet and dry; Fills dents fast and easily; Good flexibility; Easy to mix and apply."
+    },
+    "images": [
+      "/products/numix/numix-body-filler.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-body-filler-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-BODY-FILLER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "body-fillers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/putties",
+    "tdsUrl": "/numix-tds/numix-body-filler-tds.pdf",
+    "mixRatio": "100 base : 1-2.5 hardener"
+  },
+  {
+    "id": "jah-numix-fiber-putty",
+    "slug": "numix-fiber-putty-fine-coarse-fiber",
+    "name": {
+      "en": "Numix Fiber Putty Fine/Coarse Fiber",
+      "ar": "[AR_PLACEHOLDER] Numix Fiber Putty Fine/Coarse Fiber"
+    },
+    "brand": "numix",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Fiber Putty is a two-component material specifically suitable for repairing plastic and metal for filling dents and imperfections, for repairing car bodies and parts. It's reinforced with selected fiber to increase the properties and filling big dents. Features: Provides thick layers in filling of deep dents; Excellent mechanical properties; Good flexibility; Easy to mix and apply.",
+      "ar": "[AR_PLACEHOLDER] Numix Fiber Putty is a two-component material specifically suitable for repairing plastic and metal for filling dents and imperfections, for repairing car bodies and parts. It's reinforced with selected fiber to increase the properties and filling big dents. Features: Provides thick layers in filling of deep dents; Excellent mechanical properties; Good flexibility; Easy to mix and apply."
+    },
+    "images": [
+      "/products/numix/numix-fiber-putty-fine-coarse-fiber.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-fiber-putty-default",
+        "label": {
+          "en": "2KG",
+          "ar": "[AR] 2KG"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-FIBER-PUTTY",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "body-fillers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/putties",
+    "tdsUrl": "/numix-tds/numix-fiber-putty-fine-coarse-fiber-tds.pdf",
+    "mixRatio": "100 base : 1-2.5 hardener"
+  },
+  {
+    "id": "jah-numix-spot-putty",
+    "slug": "numix-spot-putty",
+    "name": {
+      "en": "Numix Spot Putty",
+      "ar": "[AR_PLACEHOLDER] Numix Spot Putty"
+    },
+    "brand": "numix",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Spot Putty is a fine-textured knifing 1K filler for minor surface imperfections and scratches and pinholes on cars and commercial vehicle bodies. Recommended for professional car repair and refinishing. Excellent wet and dry sanding properties. Features: Easily identifies the smallest scratches; Easy sanding, leaving a smooth finish; Fast drying; Can be sanded or recoated quickly.",
+      "ar": "[AR_PLACEHOLDER] Numix Spot Putty is a fine-textured knifing 1K filler for minor surface imperfections and scratches and pinholes on cars and commercial vehicle bodies. Recommended for professional car repair and refinishing. Excellent wet and dry sanding properties. Features: Easily identifies the smallest scratches; Easy sanding, leaving a smooth finish; Fast drying; Can be sanded or recoated quickly."
+    },
+    "images": [
+      "/products/numix/numix-spot-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-spot-putty-default",
+        "label": {
+          "en": "2KG",
+          "ar": "[AR] 2KG"
+        },
+        "price": 50,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-SPOT-PUTTY",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "body-fillers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/putties",
+    "tdsUrl": "/numix-tds/numix-spot-putty-tds.pdf",
+    "mixRatio": "Ready to use (1K)"
+  },
+  {
+    "id": "jah-numix-multifunctional-putty",
+    "slug": "numix-multifunctional-putty",
+    "name": {
+      "en": "Numix Multifunctional Putty",
+      "ar": "[AR_PLACEHOLDER] Numix Multifunctional Putty"
+    },
+    "brand": "numix",
+    "category": "body-fillers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Multifunctional Putty is a two pack universal putty, specifically designed for repair and filling small dents and deep irregularities in automotive industry surfaces. This product is based on a specific grade of polyester resin. The dried film has excellent sandability properties with smoothness in application. Features: Strong adhesion to bare steel; Easy to sand both wet and dry; Excellent mechanical properties; Smooth application; Easy to mix and apply.",
+      "ar": "[AR_PLACEHOLDER] Numix Multifunctional Putty is a two pack universal putty, specifically designed for repair and filling small dents and deep irregularities in automotive industry surfaces. This product is based on a specific grade of polyester resin. The dried film has excellent sandability properties with smoothness in application. Features: Strong adhesion to bare steel; Easy to sand both wet and dry; Excellent mechanical properties; Smooth application; Easy to mix and apply."
+    },
+    "images": [
+      "/products/numix/numix-multifunctional-putty.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-multifunctional-putty-default",
+        "label": {
+          "en": "2KG",
+          "ar": "[AR] 2KG"
+        },
+        "price": 60,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-MULTIFUNCTIONAL-PUTTY",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "body-fillers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/putties",
+    "tdsUrl": "/numix-tds/numix-multifunctional-putty-tds.pdf",
+    "mixRatio": "100 base : 1-2.5 hardener"
+  },
+  {
+    "id": "jah-numix-1k-base-coat",
+    "slug": "numix-1k-base-coat",
+    "name": {
+      "en": "Numix 1K Base Coat",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Base Coat"
+    },
+    "brand": "numix",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 1K Base Coat is a one-component system based on acrylic resin that consists of 33 solid colors, 10 metallic colors, and 26 pearls colors (including 5 Xirallic) and has a total of 73 toners. It can be used as a base coat for any Numix Clear Coat. Features: Easy to prepare any OEM Based formulations by using basecoat toners; Outstanding color accuracy; Easy to apply & fast drying; Excellent metallic / pearl flakes orientation; Excellent weather durability; Highly durable finish good.",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Base Coat is a one-component system based on acrylic resin that consists of 33 solid colors, 10 metallic colors, and 26 pearls colors (including 5 Xirallic) and has a total of 73 toners. It can be used as a base coat for any Numix Clear Coat. Features: Easy to prepare any OEM Based formulations by using basecoat toners; Outstanding color accuracy; Easy to apply & fast drying; Excellent metallic / pearl flakes orientation; Excellent weather durability; Highly durable finish good."
+    },
+    "images": [
+      "/products/numix/numix-1k-base-coat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-1k-base-coat-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-1K-BASE-COAT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-paints"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/basecoats",
+    "tdsUrl": "/numix-tds/numix-1k-base-coat-tds.pdf",
+    "mixRatio": "By volume 100 base coat : 80-100 thinner (202 / 204 / 206)",
+    "packNote": "1 L visible on the official small can; set photo also shows a larger can (size not stated on official TDS)"
+  },
+  {
+    "id": "jah-numix-1k-ready-mix",
+    "slug": "numix-1k-ready-mix-colors",
+    "name": {
+      "en": "Numix 1K Ready-Mix Colors",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Ready-Mix Colors"
+    },
+    "brand": "numix",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 1K Ready-Mix Colors are pre-mixed basecoat colors that meet OEM standards with excellent coverage and smooth finish. Perfect for quick color matching and professional applications. Features: All colors meet OEM standards; Excellent Coverage; Smooth finish; Good flexibility; Easy Application.",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Ready-Mix Colors are pre-mixed basecoat colors that meet OEM standards with excellent coverage and smooth finish. Perfect for quick color matching and professional applications. Features: All colors meet OEM standards; Excellent Coverage; Smooth finish; Good flexibility; Easy Application."
+    },
+    "images": [
+      "/products/numix/numix-1k-ready-mix-colors.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-1k-ready-mix-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-1K-READY-MIX",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-paints"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/basecoats",
+    "tdsUrl": "/numix-tds/numix-1k-ready-mix-colors-tds.pdf",
+    "mixRatio": "By volume 100 ready-mix : 100 thinner"
+  },
+  {
+    "id": "jah-numix-2k-topcoat",
+    "slug": "numix-2k-topcoat",
+    "name": {
+      "en": "Numix 2K Topcoat",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Topcoat"
+    },
+    "brand": "numix",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Top Coat is two-component system based on hydroxyl functional acrylic resins. It is available in 35 basic colors as a finishing coat for metallic surfaces. Product has been noted for its superior resistance against UV. Features: Excellent gloss and less polishing required; Easy to apply with no sagging; Good opacity with low consumption; Long-lasting durability; Excellent weather durability; Outstanding DOI and appearance.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Top Coat is two-component system based on hydroxyl functional acrylic resins. It is available in 35 basic colors as a finishing coat for metallic surfaces. Product has been noted for its superior resistance against UV. Features: Excellent gloss and less polishing required; Easy to apply with no sagging; Good opacity with low consumption; Long-lasting durability; Excellent weather durability; Outstanding DOI and appearance."
+    },
+    "images": [
+      "/products/numix/numix-2k-topcoat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-topcoat-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-2K-TOPCOAT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-paints"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/topcoats",
+    "tdsUrl": "/numix-tds/numix-2k-topcoat-tds.pdf",
+    "mixRatio": "By volume 2 paint : 1 hardener, thinner 20-30 (official TDS column is Mix By Volume only)"
+  },
+  {
+    "id": "jah-numix-2k-ready-mix",
+    "slug": "numix-2k-ready-mix-colors",
+    "name": {
+      "en": "Numix 2K Ready Mix Colors",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Ready Mix Colors"
+    },
+    "brand": "numix",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Base Coat is a two-component ready mix, fast-moving color systems based on OEM standards. Features: All colors meet OEM standards; Excellent coverage; Smooth finish; Easy application.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Base Coat is a two-component ready mix, fast-moving color systems based on OEM standards. Features: All colors meet OEM standards; Excellent coverage; Smooth finish; Easy application."
+    },
+    "images": [
+      "/products/numix/numix-2k-ready-mix-colors.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-ready-mix-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-2K-READY-MIX",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-paints"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/topcoats",
+    "tdsUrl": "/numix-tds/numix-2k-ready-mix-colors-tds.pdf",
+    "mixRatio": "By volume 2 paint : 1 hardener, thinner 20-30 (official TDS column is Mix By Volume only)"
+  },
+  {
+    "id": "jah-numix-1k-magic-fantasy",
+    "slug": "numix-1k-magic-fantasy",
+    "name": {
+      "en": "Numix 1K Magic Fantasy",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Magic Fantasy"
+    },
+    "brand": "numix",
+    "category": "spray-paints",
+    "subcategory": "",
+    "description": {
+      "en": "Numix magic color contains multi-layer pigment flakes which provide color film, the capability to change colors in different angles. It provides magical-like appearance when viewed from different angles and light sources. Features: Each color can display multiple shades; Long-lasting and easy to apply.",
+      "ar": "[AR_PLACEHOLDER] Numix magic color contains multi-layer pigment flakes which provide color film, the capability to change colors in different angles. It provides magical-like appearance when viewed from different angles and light sources. Features: Each color can display multiple shades; Long-lasting and easy to apply."
+    },
+    "images": [
+      "/products/numix/numix-1k-magic-fantasy.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-1k-magic-fantasy-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-1K-MAGIC-FANTASY",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-paints"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/magic-color-paint",
+    "tdsUrl": "/numix-tds/numix-1k-magic-fantasy-tds.pdf",
+    "mixRatio": "By volume 100 Magic Fantasy : 100 thinner"
+  },
+  {
+    "id": "jah-numix-1k-acrylic-primer",
+    "slug": "numix-1k-acrylic-primer",
+    "name": {
+      "en": "Numix 1K Acrylic Primer",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Acrylic Primer"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 1K Acrylic Primer is a single-component primer filler, based on a combination of acrylic resin and nitrocellulose, this product is fast drying with high filling and good sanding properties. It is suitable for all types of car refinishing. Features: Fast drying; Excellent sanding properties; Superior adhesion; Easy to apply with a good finish.",
+      "ar": "[AR_PLACEHOLDER] Numix 1K Acrylic Primer is a single-component primer filler, based on a combination of acrylic resin and nitrocellulose, this product is fast drying with high filling and good sanding properties. It is suitable for all types of car refinishing. Features: Fast drying; Excellent sanding properties; Superior adhesion; Easy to apply with a good finish."
+    },
+    "images": [
+      "/products/numix/numix-1k-acrylic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-1k-acrylic-primer-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-1K-ACRYLIC-PRIMER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/primers",
+    "tdsUrl": "/numix-tds/numix-1k-acrylic-primer-tds.pdf",
+    "mixRatio": "By volume 100 primer : 50-80 thinner; by weight 100 g primer : 34.8-55.68 g thinner 202/204, or 38-60.8 g thinner 206"
+  },
+  {
+    "id": "jah-numix-plastic-primer",
+    "slug": "numix-plastic-primer",
+    "name": {
+      "en": "Numix Plastic Primer",
+      "ar": "[AR_PLACEHOLDER] Numix Plastic Primer"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Plastic Primer is a single-component primer, designed to prepare any plastic substrate to optimize the adhesion of the subsequent paints. Features: Fast Drying; Ready to use; Provide excellent adhesion to any plastic substrate; Available in metallic and white colors which yields coverage for basecoats/topcoats.",
+      "ar": "[AR_PLACEHOLDER] Numix Plastic Primer is a single-component primer, designed to prepare any plastic substrate to optimize the adhesion of the subsequent paints. Features: Fast Drying; Ready to use; Provide excellent adhesion to any plastic substrate; Available in metallic and white colors which yields coverage for basecoats/topcoats."
+    },
+    "images": [
+      "/products/numix/numix-plastic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-plastic-primer-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 50,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-PLASTIC-PRIMER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/primers",
+    "tdsUrl": "/numix-tds/numix-plastic-primer-tds.pdf",
+    "mixRatio": "Ready to use",
+    "packNote": "1 L (official image filename: plastic primer 1 ltr)"
+  },
+  {
+    "id": "jah-numix-wash-primer",
+    "slug": "numix-wash-primer",
+    "name": {
+      "en": "Numix Wash Primer",
+      "ar": "[AR_PLACEHOLDER] Numix Wash Primer"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Wash Primer is a two-pack primer with moderate etching effect when applied to aluminum, galvanized and blast cleaned stainless steel surfaces. It creates the required anchoring on the substrate and thereby improves the adhesion of the coating to the surface. It is to be used only for bare non-ferrous metal applications. Features: Easy to apply and smooth flow; Superior adhesion and grip for undercoat; Direct to metal application.",
+      "ar": "[AR_PLACEHOLDER] Numix Wash Primer is a two-pack primer with moderate etching effect when applied to aluminum, galvanized and blast cleaned stainless steel surfaces. It creates the required anchoring on the substrate and thereby improves the adhesion of the coating to the surface. It is to be used only for bare non-ferrous metal applications. Features: Easy to apply and smooth flow; Superior adhesion and grip for undercoat; Direct to metal application."
+    },
+    "images": [
+      "/products/numix/numix-wash-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-wash-primer-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 50,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-WASH-PRIMER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/primers",
+    "tdsUrl": "/numix-tds/numix-wash-primer-tds.pdf",
+    "mixRatio": "By volume 100 primer : 25 wash primer hardener : 10-15 wash primer thinner; by weight 100 g : 21.84 g hardener : 8.95-13.42 g thinner"
+  },
+  {
+    "id": "jah-numix-epoxy-primer-non-sanding",
+    "slug": "numix-epoxy-primer-non-sanding",
+    "name": {
+      "en": "Numix Epoxy Primer Non-Sanding",
+      "ar": "[AR_PLACEHOLDER] Numix Epoxy Primer Non-Sanding"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Epoxy Primer Non-Sanding is a two-pack polyamide cured epoxy resin-based primer for protective coating systems for various substrates. Features: Fast Dry; Excellent anti-corrosive properties for atmospheric and immersed exposure conditions; Excellent adhesion; Fully cured coating is resistant to abrasion, water and splash of mild chemicals; Non-sanding.",
+      "ar": "[AR_PLACEHOLDER] Numix Epoxy Primer Non-Sanding is a two-pack polyamide cured epoxy resin-based primer for protective coating systems for various substrates. Features: Fast Dry; Excellent anti-corrosive properties for atmospheric and immersed exposure conditions; Excellent adhesion; Fully cured coating is resistant to abrasion, water and splash of mild chemicals; Non-sanding."
+    },
+    "images": [
+      "/products/numix/numix-epoxy-primer-non-sanding.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-epoxy-primer-non-sanding-default",
+        "label": {
+          "en": "3.6L",
+          "ar": "[AR] 3.6L"
+        },
+        "price": 135,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-EPOXY-PRIMER-NON-SANDING",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/primers",
+    "tdsUrl": "/numix-tds/numix-epoxy-primer-non-sanding-tds.pdf",
+    "mixRatio": "By volume 100 primer : 25 hardener : 20-30 epoxy thinner; by weight 100 g : 17 g hardener : 12-19 g epoxy thinner"
+  },
+  {
+    "id": "jah-numix-2k-non-sanding-primer",
+    "slug": "numix-2k-non-sanding-acrylic-primer",
+    "name": {
+      "en": "Numix 2K Non-Sanding Acrylic Primer",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Non-Sanding Acrylic Primer"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Non-Sanding Acrylic Primer specifically developed, mainly for automotive requirements, fast preparation, smooth finish and non-sanding. Provides a base which yields excellent top coat holdout, gloss and a D.O.I. (Distinctness of Image). Features: Easy to apply and smooth flow; Excellent filling properties; Superior adhesion and grip for topcoat; Can be used for spot, panel and overall repairs; Outstanding wet and dry sanding.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Non-Sanding Acrylic Primer specifically developed, mainly for automotive requirements, fast preparation, smooth finish and non-sanding. Provides a base which yields excellent top coat holdout, gloss and a D.O.I. (Distinctness of Image). Features: Easy to apply and smooth flow; Excellent filling properties; Superior adhesion and grip for topcoat; Can be used for spot, panel and overall repairs; Outstanding wet and dry sanding."
+    },
+    "images": [
+      "/products/numix/numix-2k-non-sanding-acrylic-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-non-sanding-primer-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 65,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-2K-NON-SANDING-PRIMER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/primers",
+    "tdsUrl": "/numix-tds/numix-2k-non-sanding-acrylic-primer-tds.pdf",
+    "mixRatio": "By volume 100 primer : 50 hardener, thinner 10-25; by weight 100 g primer : 37 g hardener : 6-16 g thinner 202/204 or 7-18 g thinner 206"
+  },
+  {
+    "id": "jah-numix-2k-express-fast-primer",
+    "slug": "numix-2k-express-fast-primer",
+    "name": {
+      "en": "Numix 2K Express Fast Primer",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Express Fast Primer"
+    },
+    "brand": "numix",
+    "category": "primers",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Express Fast Primer is a fast-drying two-component acrylic primer designed for rapid preparation and high productivity automotive refinishing. Features: Fast drying for higher productivity; Excellent filling properties; Superior adhesion for topcoat; Suitable for spot, panel and overall repairs.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Express Fast Primer is a fast-drying two-component acrylic primer designed for rapid preparation and high productivity automotive refinishing. Features: Fast drying for higher productivity; Excellent filling properties; Superior adhesion for topcoat; Suitable for spot, panel and overall repairs."
+    },
+    "images": [
+      "/products/numix/numix-2k-express-fast-primer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-express-fast-primer-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 70,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-2K-EXPRESS-FAST-PRIMER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "primers"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/primers",
+    "tdsUrl": "/numix-tds/numix-2k-express-fast-primer-tds.pdf",
+    "mixRatio": "By volume 4 primer : 1 hardener, thinner 20-30; by weight 100 g primer : 16 g hardener : 11-16 g thinner 202/204 or 12-18 g thinner 206"
+  },
+  {
+    "id": "jah-numix-2k-hs-fast-dry-clear",
+    "slug": "numix-2k-high-solid-fast-dry-clear-coat",
+    "name": {
+      "en": "Numix 2K High Solid Fast Dry Clear Coat",
+      "ar": "[AR_PLACEHOLDER] Numix 2K High Solid Fast Dry Clear Coat"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K HS Fast Dry Clear Coat is a new generation of fast drying clear coat made with acrylic polymer resins based with low VOC compatible with all standard painting systems. The product offers a high gloss level and provides impact, atmospheric, and UV resistance. It does not yellow or peel with age. Features: Increases curing by air dry without sacrificing appearance; Excellent fast dust-free time, prevents surface defects from air contamination; Mirror effect with good DOI appearance; Low consumption and high spreading rate.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K HS Fast Dry Clear Coat is a new generation of fast drying clear coat made with acrylic polymer resins based with low VOC compatible with all standard painting systems. The product offers a high gloss level and provides impact, atmospheric, and UV resistance. It does not yellow or peel with age. Features: Increases curing by air dry without sacrificing appearance; Excellent fast dust-free time, prevents surface defects from air contamination; Mirror effect with good DOI appearance; Low consumption and high spreading rate."
+    },
+    "images": [
+      "/products/numix/numix-2k-high-solid-fast-dry-clear-coat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-hs-fast-dry-clear-default",
+        "label": {
+          "en": "Clear coat + hardener",
+          "ar": "[AR] Clear coat + hardener"
+        },
+        "price": 90,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-2K-HS-FAST-DRY-CLEAR",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/clearcoats",
+    "tdsUrl": "/numix-tds/numix-2k-high-solid-fast-dry-clear-coat-tds.pdf",
+    "mixRatio": "By volume 100 clear : 50 hardener, thinner 0-5; by weight 100 g : 49 g hardener : 0-4 g thinner",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS"
+  },
+  {
+    "id": "jah-numix-2k-matt-clear",
+    "slug": "numix-2k-matt-clear-coat",
+    "name": {
+      "en": "Numix 2K Matt Clear Coat",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Matt Clear Coat"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Matt Clear Coat is a two-component top coat with excellent matting effect. This product has been noted to have a superior resistance against UV rays. Suitable for all temperatures and environments. Features: Chemical and weather resistance; Low consumption and high spreading rate; Provide maximum performance; Fast drying; Excellent matt finish.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Matt Clear Coat is a two-component top coat with excellent matting effect. This product has been noted to have a superior resistance against UV rays. Suitable for all temperatures and environments. Features: Chemical and weather resistance; Low consumption and high spreading rate; Provide maximum performance; Fast drying; Excellent matt finish."
+    },
+    "images": [
+      "/products/numix/numix-2k-matt-clear-coat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-matt-clear-default",
+        "label": {
+          "en": "Clear coat + hardener",
+          "ar": "[AR] Clear coat + hardener"
+        },
+        "price": 115,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-2K-MATT-CLEAR",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/clearcoats",
+    "tdsUrl": "/numix-tds/numix-2k-matt-clear-coat-tds.pdf",
+    "mixRatio": "By volume 100 clear : 50 hardener, thinner 10-20; by weight 100 g : 49 g hardener : 9-17 g thinner 202/204 or 9-19 g thinner 206",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS"
+  },
+  {
+    "id": "jah-numix-2k-satin-clear",
+    "slug": "numix-2k-satin-clear-coat",
+    "name": {
+      "en": "Numix 2K Satin Clear Coat",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Satin Clear Coat"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Satin Clear Coat is a two-component top coat with excellent satin finish and color retention. Product has been noted to have superior resistance to UV rays. Suitable for all temperatures and environments. Features: Chemical and weather resistance; Low consumption and high spreading rate; Provide maximum performance; Fast drying; Excellent satin finish.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Satin Clear Coat is a two-component top coat with excellent satin finish and color retention. Product has been noted to have superior resistance to UV rays. Suitable for all temperatures and environments. Features: Chemical and weather resistance; Low consumption and high spreading rate; Provide maximum performance; Fast drying; Excellent satin finish."
+    },
+    "images": [
+      "/products/numix/numix-2k-satin-clear-coat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-satin-clear-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-2K-SATIN-CLEAR",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/clearcoats",
+    "tdsUrl": "/numix-tds/numix-2k-satin-clear-coat-tds.pdf",
+    "mixRatio": "By volume 100 clear : 50 hardener, thinner 10-20; by weight 100 g : 49 g hardener : 9-17 g thinner 202/204 or 9-19 g thinner 206",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS"
+  },
+  {
+    "id": "jah-numix-2k-ultra-fast-clear",
+    "slug": "numix-2k-ultra-fast-drying-clear-coat",
+    "name": {
+      "en": "Numix 2K Ultra-Fast Drying Clear Coat",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Ultra-Fast Drying Clear Coat"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Numix 2K Ultra-Fast Drying Clear Coat is a two-component new generation of super-fast air drying clear coat for spot and full body. It achieves breakthrough results both in productivity and profitability. Features: No gloss drop; High durability and resistance to yellowing; Cure within 10 min @60°C; Very good levelling; Ultra fast drying.",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Ultra-Fast Drying Clear Coat is a two-component new generation of super-fast air drying clear coat for spot and full body. It achieves breakthrough results both in productivity and profitability. Features: No gloss drop; High durability and resistance to yellowing; Cure within 10 min @60°C; Very good levelling; Ultra fast drying."
+    },
+    "images": [
+      "/products/numix/numix-2k-ultra-fast-drying-clear-coat.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-ultra-fast-clear-default",
+        "label": {
+          "en": "Clear coat + hardener",
+          "ar": "[AR] Clear coat + hardener"
+        },
+        "price": 90,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-2K-ULTRA-FAST-CLEAR",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/clearcoats",
+    "tdsUrl": "/numix-tds/numix-2k-ultra-fast-drying-clear-coat-tds.pdf",
+    "mixRatio": "By volume 100 clear : 50 hardener, thinner 0-5; by weight 100 g : 51 g hardener : 5 g thinner",
+    "packNote": "1 L visible on the small official CLEAR COAT tin; larger tin size not stated on official TDS"
+  },
+  {
+    "id": "jah-numix-2k-texture-paint",
+    "slug": "numix-2k-texture-paint",
+    "name": {
+      "en": "Numix 2K Texture Paint",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Texture Paint"
+    },
+    "brand": "numix",
+    "category": "bed-liners",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Texture Paint is a 2K Acrylic PU System specially designed for armored cars, heavy-duty military vehicles, off road vehicles etc Features: Excellent texture; Easy application; Excellent adhesion; Excellent durability.",
+      "ar": "[AR_PLACEHOLDER] Numix Texture Paint is a 2K Acrylic PU System specially designed for armored cars, heavy-duty military vehicles, off road vehicles etc Features: Excellent texture; Easy application; Excellent adhesion; Excellent durability."
+    },
+    "images": [
+      "/products/numix/numix-2k-texture-paint.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-2k-texture-paint-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-2K-TEXTURE-PAINT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "bed-liners"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/bedliners",
+    "tdsUrl": "/numix-tds/numix-2k-texture-paint-tds.pdf",
+    "mixRatio": "Part A : Part B hardener 4:1 by volume (100:25). Mix B into A can. Optional tint: add 10-15% Numix 1K Basecoat mixture (about 80-140 g) for colour. For coarse/fine texture with HVLP, TDS also allows 10-15% thinner.",
+    "packNote": "1 L paint can (official image filename); shown with a hardener bottle whose size is not stated"
+  },
+  {
+    "id": "jah-numix-l10",
+    "slug": "numix-2k-hardener-l10",
+    "name": {
+      "en": "Numix 2K Hardener L10",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener L10"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade L10 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 10 min, tack free 20 min, hard dry 3 hours, fully cured 7 days. This is the fastest grade in the TDS table.",
+      "ar": "[AR_PLACEHOLDER] Grade L10 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 10 min, tack free 20 min, hard dry 3 hours, fully cured 7 days. This is the fastest grade in the TDS table."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-l10.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-l10-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-L10",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "l10"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "L10",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-l10-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; set photo also shows larger Top Coat Hardener tins (sizes not stated on official TDS)"
+  },
+  {
+    "id": "jah-numix-l20",
+    "slug": "numix-2k-hardener-l20",
+    "name": {
+      "en": "Numix 2K Hardener L20",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener L20"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade L20 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 15 min, tack free 1 hour, hard dry 6 hours, fully cured 7 days.",
+      "ar": "[AR_PLACEHOLDER] Grade L20 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 15 min, tack free 1 hour, hard dry 6 hours, fully cured 7 days."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-l20.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-l20-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-L20",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "l20"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "L20",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-l20-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; larger tins in the set are unstated on official TDS"
+  },
+  {
+    "id": "jah-numix-s2030",
+    "slug": "numix-2k-hardener-s2030",
+    "name": {
+      "en": "Numix 2K Hardener S2030",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener S2030"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade S2030 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 45 min, tack free 2.5 hours, hard dry 11 hours, fully cured 7 days. Other Numix TDS drying tables refer to Hardener 2030.",
+      "ar": "[AR_PLACEHOLDER] Grade S2030 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 45 min, tack free 2.5 hours, hard dry 11 hours, fully cured 7 days. Other Numix TDS drying tables refer to Hardener 2030."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-s2030.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-s2030-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-S2030",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "s2030"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "S2030",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-s2030-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; larger tins in the set are unstated on official TDS"
+  },
+  {
+    "id": "jah-numix-m30",
+    "slug": "numix-2k-hardener-m30",
+    "name": {
+      "en": "Numix 2K Hardener M30",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Hardener M30"
+    },
+    "brand": "numix",
+    "category": "clear-coats",
+    "subcategory": "",
+    "description": {
+      "en": "Grade M30 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 1 hour, tack free 3 hours, hard dry 12 hours, fully cured 7 days. This is the slowest grade in the TDS table.",
+      "ar": "[AR_PLACEHOLDER] Grade M30 in the official Numix 2K Hardeners range: a diluted aliphatic polyisocyanate hardener for Numix acrylic top-coat colours. Official TDS dry times at 25C: surface dry 1 hour, tack free 3 hours, hard dry 12 hours, fully cured 7 days. This is the slowest grade in the TDS table."
+    },
+    "images": [
+      "/products/numix/numix-2k-hardener-m30.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-m30-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-M30",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "clear-coats",
+      "m30"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "M30",
+    "sourceUrl": "https://www.numix.com/products/hardeners",
+    "tdsUrl": "/numix-tds/numix-2k-hardener-m30-tds.pdf",
+    "packNote": "0.5 L visible on the official small 2K Hardener tin; larger tins in the set are unstated on official TDS"
+  },
+  {
+    "id": "jah-numix-202",
+    "slug": "numix-2k-thinner-fast-202",
+    "name": {
+      "en": "Numix 2K Thinner Fast 202",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Thinner Fast 202"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Fast 202 grade in the official Numix 2K Thinners range: a specially formulated thinner for automotive refinishes, described as a universal solvent for 1K and 2K Numix products. Official TDS: for spot repairs or complete respray when the temperature is below 20C.",
+      "ar": "[AR_PLACEHOLDER] Fast 202 grade in the official Numix 2K Thinners range: a specially formulated thinner for automotive refinishes, described as a universal solvent for 1K and 2K Numix products. Official TDS: for spot repairs or complete respray when the temperature is below 20C."
+    },
+    "images": [
+      "/products/numix/numix-2k-thinner-fast-202.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-202-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-202",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners",
+      "202"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "202",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-2k-thinner-fast-202-tds.pdf",
+    "packNote": "1 L visible on the small official tin; larger tin size not stated on official TDS"
+  },
+  {
+    "id": "jah-numix-206",
+    "slug": "numix-2k-thinner-extra-slow-206",
+    "name": {
+      "en": "Numix 2K Thinner Extra Slow 206",
+      "ar": "[AR_PLACEHOLDER] Numix 2K Thinner Extra Slow 206"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Extra Slow 206 grade in the official Numix 2K Thinners range. Official TDS: for the repair of full vehicle panels at 30-40C.",
+      "ar": "[AR_PLACEHOLDER] Extra Slow 206 grade in the official Numix 2K Thinners range. Official TDS: for the repair of full vehicle panels at 30-40C."
+    },
+    "images": [
+      "/products/numix/numix-2k-thinner-extra-slow-206.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-206-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-206",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners",
+      "206"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "206",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-2k-thinner-extra-slow-206-tds.pdf",
+    "packNote": "1 L visible on the small official tin; larger tin size not stated on official TDS"
+  },
+  {
+    "id": "jah-numix-degreaser",
+    "slug": "numix-degreaser",
+    "name": {
+      "en": "Numix Degreaser",
+      "ar": "[AR_PLACEHOLDER] Numix Degreaser"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Degreaser is a solvent specially selected to remove grease, oil and other contaminants from bare metal, existing finishes, primer surfacer and plastic substrate. Features: General purpose cleaner; Easy surface treatment to any substrate, bare or existing refinishes.",
+      "ar": "[AR_PLACEHOLDER] Numix Degreaser is a solvent specially selected to remove grease, oil and other contaminants from bare metal, existing finishes, primer surfacer and plastic substrate. Features: General purpose cleaner; Easy surface treatment to any substrate, bare or existing refinishes."
+    },
+    "images": [
+      "/products/numix/numix-degreaser.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-degreaser-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-DEGREASER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-degreaser-tds.pdf",
+    "mixRatio": "Ready to use (surface cleaner)"
+  },
+  {
+    "id": "jah-numix-fade-out-thinner",
+    "slug": "numix-fade-out-thinner",
+    "name": {
+      "en": "Numix Fade Out Thinner",
+      "ar": "[AR_PLACEHOLDER] Numix Fade Out Thinner"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Fade Out Thinner is a clear transparent blending additive thinner that contains acrylic resin and special blend of solvent to allow easier application. Features: Specially developed to allow a smooth and invisible spot repair; Merge new or old painted surfaces.",
+      "ar": "[AR_PLACEHOLDER] Numix Fade Out Thinner is a clear transparent blending additive thinner that contains acrylic resin and special blend of solvent to allow easier application. Features: Specially developed to allow a smooth and invisible spot repair; Merge new or old painted surfaces."
+    },
+    "images": [
+      "/products/numix/numix-fade-out-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-fade-out-thinner-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 45,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-FADE-OUT-THINNER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-fade-out-thinner-tds.pdf",
+    "mixRatio": "For 2K topcoat fade-out, TDS states a blend of 10% 2K topcoat : 90% Fade Out Thinner"
+  },
+  {
+    "id": "jah-numix-retarder",
+    "slug": "numix-retarder",
+    "name": {
+      "en": "Numix Retarder",
+      "ar": "[AR_PLACEHOLDER] Numix Retarder"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Retarder is a specialized solvent additive designed to slow down the drying time of paint, allowing for better flow and leveling during application. Features: Slows drying time; Improves flow and leveling; Better application control; Professional results.",
+      "ar": "[AR_PLACEHOLDER] Numix Retarder is a specialized solvent additive designed to slow down the drying time of paint, allowing for better flow and leveling during application. Features: Slows drying time; Improves flow and leveling; Better application control; Professional results."
+    },
+    "images": [
+      "/products/numix/numix-retarder.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-retarder-default",
+        "label": {
+          "en": "1 L",
+          "ar": "[AR] 1 L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-RETARDER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-retarder-tds.pdf",
+    "mixRatio": "At over 40C add 10-30% by volume of Retarder to the specified thinner (e.g. 204 or 206), then mix as per the product TDS; or use Retarder as a full substitute for the recommended thinner"
+  },
+  {
+    "id": "jah-numix-voc-reducer-thinner",
+    "slug": "numix-voc-reducer-thinner",
+    "name": {
+      "en": "Numix VOC Reducer Thinner",
+      "ar": "[AR_PLACEHOLDER] Numix VOC Reducer Thinner"
+    },
+    "brand": "numix",
+    "category": "thinners",
+    "subcategory": "",
+    "description": {
+      "en": "Numix VOC Reducer Thinner is an environmentally friendly solvent with reduced volatile organic compounds, designed for applications where VOC compliance is required. Features: Reduced VOC content; Environmentally friendly; VOC compliance; Professional grade; Clean application.",
+      "ar": "[AR_PLACEHOLDER] Numix VOC Reducer Thinner is an environmentally friendly solvent with reduced volatile organic compounds, designed for applications where VOC compliance is required. Features: Reduced VOC content; Environmentally friendly; VOC compliance; Professional grade; Clean application."
+    },
+    "images": [
+      "/products/numix/numix-voc-reducer-thinner.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-voc-reducer-thinner-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-VOC-REDUCER-THINNER",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "thinners"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/thinners-solvents",
+    "tdsUrl": "/numix-tds/numix-voc-reducer-thinner-tds.pdf"
+  },
+  {
+    "id": "jah-numix-ma-3",
+    "slug": "numix-matting-agent-3-ma-3",
+    "name": {
+      "en": "Numix Matting Agent 3 (MA-3)",
+      "ar": "[AR_PLACEHOLDER] Numix Matting Agent 3 (MA-3)"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Matting Agent 3 is a specialized matting additive designed specifically to reduce the gloss level of Numix top coat 2K colors and clear coats. This premium matting agent provides excellent matting performance for both 2K top coat and clear coat applications. Features: Excellent matting effect for 2K top coat and clear coat; Does not affect the color; Easily soluble in Numix Product; Professional-grade matting performance; Compatible with all Numix 2K systems.",
+      "ar": "[AR_PLACEHOLDER] Numix Matting Agent 3 is a specialized matting additive designed specifically to reduce the gloss level of Numix top coat 2K colors and clear coats. This premium matting agent provides excellent matting performance for both 2K top coat and clear coat applications. Features: Excellent matting effect for 2K top coat and clear coat; Does not affect the color; Easily soluble in Numix Product; Professional-grade matting performance; Compatible with all Numix 2K systems."
+    },
+    "images": [
+      "/products/numix/numix-matting-agent-3-ma-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-ma-3-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 78,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-MA-3",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other",
+      "ma-3"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "MA-3",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-matting-agent-3-ma-3-tds.pdf",
+    "mixRatio": "2K topcoat colours: semi-gloss 50% colour + 50% MA-3; dead matt 30% colour + 70% MA-3. 2K clearcoats: semi-gloss 40% clear + 60% MA-3; dead matt 20% clear + 80% MA-3"
+  },
+  {
+    "id": "jah-numix-ma-4",
+    "slug": "numix-matting-agent-4-ma-4",
+    "name": {
+      "en": "Numix Matting Agent 4 (MA-4)",
+      "ar": "[AR_PLACEHOLDER] Numix Matting Agent 4 (MA-4)"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Matting Agent 4 is a specialized matting additive designed specifically to reduce the gloss level of Numix top coat 2K colors. This premium matting agent is formulated exclusively for 2K paint applications, providing superior matting performance. Features: Excellent matting effect for 2K paint only; Does not affect the color; Easily soluble in Numix Product; Optimized for 2K top coat applications; Professional-grade matting performance.",
+      "ar": "[AR_PLACEHOLDER] Numix Matting Agent 4 is a specialized matting additive designed specifically to reduce the gloss level of Numix top coat 2K colors. This premium matting agent is formulated exclusively for 2K paint applications, providing superior matting performance. Features: Excellent matting effect for 2K paint only; Does not affect the color; Easily soluble in Numix Product; Optimized for 2K top coat applications; Professional-grade matting performance."
+    },
+    "images": [
+      "/products/numix/numix-matting-agent-4-ma-4.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-ma-4-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-MA-4",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other",
+      "ma-4"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "MA-4",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-matting-agent-4-ma-4-tds.pdf",
+    "mixRatio": "2K topcoat colours: semi-gloss 50 colour : 50 MA-4; dead matt 30 : 70. Then mix with hardener and thinner 2:1 (TDS example: 100 topcoat : 50 hardener : 40-50 thinner)"
+  },
+  {
+    "id": "jah-numix-anti-silicone",
+    "slug": "numix-anti-silicone",
+    "name": {
+      "en": "Numix Anti-Silicone",
+      "ar": "[AR_PLACEHOLDER] Numix Anti-Silicone"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Anti-silicon is a additive specially designed for 2K polyurethane top coats. It can improve leveling and remove paint film defects such as fish eye or craters. Features: Improves levelling; Removes fish eyes.",
+      "ar": "[AR_PLACEHOLDER] Numix Anti-silicon is a additive specially designed for 2K polyurethane top coats. It can improve leveling and remove paint film defects such as fish eye or craters. Features: Improves levelling; Removes fish eyes."
+    },
+    "images": [
+      "/products/numix/numix-anti-silicone.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-anti-silicone-default",
+        "label": {
+          "en": "0.5L",
+          "ar": "[AR] 0.5L"
+        },
+        "price": 35,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-ANTI-SILICONE",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-anti-silicone-tds.pdf",
+    "mixRatio": "Add 2-3 ml by weight or 1% by volume to ready-to-spray clearcoats and topcoats only (not undercoats or basecoats)"
+  },
+  {
+    "id": "jah-numix-401",
+    "slug": "numix-plasticizer-401",
+    "name": {
+      "en": "Numix Plasticizer 401",
+      "ar": "[AR_PLACEHOLDER] Numix Plasticizer 401"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Plasticizer 401 is a specialized additive designed to improve flexibility and durability of paint films. It enhances the mechanical properties and resistance to cracking. Features: Improves flexibility; Enhanced durability; Better mechanical properties; Crack resistance; Professional grade.",
+      "ar": "[AR_PLACEHOLDER] Numix Plasticizer 401 is a specialized additive designed to improve flexibility and durability of paint films. It enhances the mechanical properties and resistance to cracking. Features: Improves flexibility; Enhanced durability; Better mechanical properties; Crack resistance; Professional grade."
+    },
+    "images": [
+      "/products/numix/numix-plasticizer-401.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-401-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-401",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other",
+      "401"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "401",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-plasticizer-401-tds.pdf",
+    "mixRatio": "Add 5-10% to a litre of paint mixture (with hardener and thinner)"
+  },
+  {
+    "id": "jah-numix-pop-peel-off-sb",
+    "slug": "numix-pop-peel-off-paint-sb",
+    "name": {
+      "en": "Numix \"POP\" Peel Off Paint (SB)",
+      "ar": "[AR_PLACEHOLDER] Numix \"POP\" Peel Off Paint (SB)"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Peel-Off is a one component easy to remove Solvent-based peel-able coating. It is used to temporarily customize your vehicles. It is easy to peel-off and safe to wash. Features: Forms a tough, yet flexible film for easy peel; Easy application; Excellent adhesion; Sand-able; High build smooth matte finish.",
+      "ar": "[AR_PLACEHOLDER] Numix Peel-Off is a one component easy to remove Solvent-based peel-able coating. It is used to temporarily customize your vehicles. It is easy to peel-off and safe to wash. Features: Forms a tough, yet flexible film for easy peel; Easy application; Excellent adhesion; Sand-able; High build smooth matte finish."
+    },
+    "images": [
+      "/products/numix/numix-pop-peel-off-paint-sb.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-pop-peel-off-sb-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-POP-PEEL-OFF-SB",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-pop-peel-off-paint-sb-tds.pdf",
+    "mixRatio": "Ready to spray"
+  },
+  {
+    "id": "jah-numix-accelerator",
+    "slug": "numix-accelerator",
+    "name": {
+      "en": "Numix Accelerator",
+      "ar": "[AR_PLACEHOLDER] Numix Accelerator"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Accelerator is an easy-to-use additive that helps clear coats and topcoats dry and harden much faster than usual. By speeding up the chemical process that makes the coating cure, it allows you to handle, polish, or move finished parts sooner. Features: Faster drying time; Great for small repairs; Improves efficiency; Easy to use.",
+      "ar": "[AR_PLACEHOLDER] Numix Accelerator is an easy-to-use additive that helps clear coats and topcoats dry and harden much faster than usual. By speeding up the chemical process that makes the coating cure, it allows you to handle, polish, or move finished parts sooner. Features: Faster drying time; Great for small repairs; Improves efficiency; Easy to use."
+    },
+    "images": [
+      "/products/numix/numix-accelerator.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-accelerator-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-ACCELERATOR",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-accelerator-tds.pdf",
+    "mixRatio": "Add 1-3% to the 2K topcoat mix"
+  },
+  {
+    "id": "jah-numix-soft-polish",
+    "slug": "numix-soft-polish",
+    "name": {
+      "en": "Numix Soft Polish",
+      "ar": "[AR_PLACEHOLDER] Numix Soft Polish"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Soft Polish is formulated for finishing and polishing painted surfaces to restore gloss and remove light imperfections after refinishing. Features: Restores gloss; Removes light imperfections; Easy application; Suitable for refinished surfaces.",
+      "ar": "[AR_PLACEHOLDER] Numix Soft Polish is formulated for finishing and polishing painted surfaces to restore gloss and remove light imperfections after refinishing. Features: Restores gloss; Removes light imperfections; Easy application; Suitable for refinished surfaces."
+    },
+    "images": [
+      "/products/numix/numix-soft-polish.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-soft-polish-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-SOFT-POLISH",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-soft-polish-tds.pdf",
+    "mixRatio": "Ready to use (apply a pea-sized amount; silicone-free water-based polish)"
+  },
+  {
+    "id": "jah-numix-guma-vinyl-guard-sb",
+    "slug": "numix-guma-vinyl-guard-s-b",
+    "name": {
+      "en": "Numix Guma Vinyl Guard (S.B)",
+      "ar": "[AR_PLACEHOLDER] Numix Guma Vinyl Guard (S.B)"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Guma Vinyl Guard is a special resin blend base undercoat which gives a tough textured undercoat to the refinishing giving extra protection against stone and gravel chipping. It has a good color retention, high resistance to severe weather conditions, good durability and flexibility. Features: Coarse texture; High coverage; Corrosion and abrasion resistance.",
+      "ar": "[AR_PLACEHOLDER] Numix Guma Vinyl Guard is a special resin blend base undercoat which gives a tough textured undercoat to the refinishing giving extra protection against stone and gravel chipping. It has a good color retention, high resistance to severe weather conditions, good durability and flexibility. Features: Coarse texture; High coverage; Corrosion and abrasion resistance."
+    },
+    "images": [
+      "/products/numix/numix-guma-vinyl-guard-s-b.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-guma-vinyl-guard-sb-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-GUMA-VINYL-GUARD-SB",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-guma-vinyl-guard-s-b-tds.pdf",
+    "mixRatio": "Ready to spray; dilute with lacquer thinner if needed for flow/viscosity"
+  },
+  {
+    "id": "jah-numix-guma-vinyl-guard-wb",
+    "slug": "numix-guma-vinyl-guard-w-b",
+    "name": {
+      "en": "Numix Guma Vinyl Guard (W.B)",
+      "ar": "[AR_PLACEHOLDER] Numix Guma Vinyl Guard (W.B)"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Guma Vinyl Guard is a special water-based material that provides optimum covering ability, designed to protect car underbody from stone chipping and corrosion. High resistance to severe weather conditions, good durability, adhesion and flexibility. Features: Coarse texture; High coverage; Corrosion and abrasion resistance.",
+      "ar": "[AR_PLACEHOLDER] Numix Guma Vinyl Guard is a special water-based material that provides optimum covering ability, designed to protect car underbody from stone chipping and corrosion. High resistance to severe weather conditions, good durability, adhesion and flexibility. Features: Coarse texture; High coverage; Corrosion and abrasion resistance."
+    },
+    "images": [
+      "/products/numix/numix-guma-vinyl-guard-w-b.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-guma-vinyl-guard-wb-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 40,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-GUMA-VINYL-GUARD-WB",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-guma-vinyl-guard-w-b-tds.pdf"
+  },
+  {
+    "id": "jah-numix-heat-resistant-paint",
+    "slug": "numix-heat-resistant-paint",
+    "name": {
+      "en": "Numix Heat Resistant Paint",
+      "ar": "[AR_PLACEHOLDER] Numix Heat Resistant Paint"
+    },
+    "brand": "numix",
+    "category": "other",
+    "subcategory": "",
+    "description": {
+      "en": "Numix Heat Resistant Paint is a specially formulated product with heat resistance up to 600°C ready to use. It is suitable for application on exhaust pipes, engine components, barbecue grills, automotive parts and industrial machinery Features: Outstanding color retention; Excellent hiding/opacity power with low consumption; Easy to apply and fast drying; Drying at ambient temperature; Excellent corrosion protection; Excellent hardening and flexibility.",
+      "ar": "[AR_PLACEHOLDER] Numix Heat Resistant Paint is a specially formulated product with heat resistance up to 600°C ready to use. It is suitable for application on exhaust pipes, engine components, barbecue grills, automotive parts and industrial machinery Features: Outstanding color retention; Excellent hiding/opacity power with low consumption; Easy to apply and fast drying; Drying at ambient temperature; Excellent corrosion protection; Excellent hardening and flexibility."
+    },
+    "images": [
+      "/products/numix/numix-heat-resistant-paint.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-heat-resistant-paint-default",
+        "label": {
+          "en": "1L",
+          "ar": "[AR] 1L"
+        },
+        "price": 95,
+        "priceOnRequest": false,
+        "sku": "JAH-NUMIX-HEAT-RESISTANT-PAINT",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "other"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/products/paint-additives",
+    "tdsUrl": "/numix-tds/numix-heat-resistant-paint-tds.pdf",
+    "mixRatio": "Ready to use"
+  },
+  {
+    "id": "jah-numix-color-swatch-box",
+    "slug": "numix-color-swatch-box",
+    "name": {
+      "en": "Numix Color Swatch Box",
+      "ar": "[AR_PLACEHOLDER] Numix Color Swatch Box"
+    },
+    "brand": "numix",
+    "category": "spray-guns",
+    "subcategory": "",
+    "description": {
+      "en": "Official Numix colour swatch box / automotive colour swatches, listed under Color Tools on numix.com as a professional colour-matching accessory.",
+      "ar": "[AR_PLACEHOLDER] Official Numix colour swatch box / automotive colour swatches, listed under Color Tools on numix.com as a professional colour-matching accessory."
+    },
+    "images": [
+      "/products/numix/numix-color-swatch-box.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-color-swatch-box-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-COLOR-SWATCH-BOX",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-guns"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/color-tools"
+  },
+  {
+    "id": "jah-numix-mixing-machine",
+    "slug": "numix-mixing-machine-system",
+    "name": {
+      "en": "Numix Mixing Machine System",
+      "ar": "[AR_PLACEHOLDER] Numix Mixing Machine System"
+    },
+    "brand": "numix",
+    "category": "spray-guns",
+    "subcategory": "",
+    "description": {
+      "en": "Official Numix mixing machine system, listed under Color Tools on numix.com for professional colour mixing.",
+      "ar": "[AR_PLACEHOLDER] Official Numix mixing machine system, listed under Color Tools on numix.com for professional colour mixing."
+    },
+    "images": [
+      "/products/numix/numix-mixing-machine-system.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-mixing-machine-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-MIXING-MACHINE",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-guns"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/color-tools"
+  },
+  {
+    "id": "jah-numix-color-software-pc",
+    "slug": "numix-color-matching-software-pc-set",
+    "name": {
+      "en": "Numix Color Matching Software (PC Set)",
+      "ar": "[AR_PLACEHOLDER] Numix Color Matching Software (PC Set)"
+    },
+    "brand": "numix",
+    "category": "spray-guns",
+    "subcategory": "",
+    "description": {
+      "en": "Official Numix colour-matching software / PC set, listed under Color Tools. Numix also publishes a color mixing system and mobile apps (Google Play and Apple App Store) for colour formulation.",
+      "ar": "[AR_PLACEHOLDER] Official Numix colour-matching software / PC set, listed under Color Tools. Numix also publishes a color mixing system and mobile apps (Google Play and Apple App Store) for colour formulation."
+    },
+    "images": [
+      "/products/numix/numix-color-matching-software-pc-set.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-color-software-pc-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-COLOR-SOFTWARE-PC",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-guns"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "sourceUrl": "https://www.numix.com/color-tools"
+  },
+  {
+    "id": "jah-numix-ma-5c",
+    "slug": "numix-ma-5c-spectrophotometer",
+    "name": {
+      "en": "Numix MA-5C Spectrophotometer",
+      "ar": "[AR_PLACEHOLDER] Numix MA-5C Spectrophotometer"
+    },
+    "brand": "numix",
+    "category": "spray-guns",
+    "subcategory": "",
+    "description": {
+      "en": "Numix MA-5C spectrophotometer for automotive colour measurement and matching, presented on numix.com as an X-Rite MA-5C device offered with the Numix system.",
+      "ar": "[AR_PLACEHOLDER] Numix MA-5C spectrophotometer for automotive colour measurement and matching, presented on numix.com as an X-Rite MA-5C device offered with the Numix system."
+    },
+    "images": [
+      "/products/numix/numix-ma-5c-spectrophotometer.webp"
+    ],
+    "variants": [
+      {
+        "id": "jah-numix-ma-5c-default",
+        "label": {
+          "en": "Standard",
+          "ar": "قياسي"
+        },
+        "price": 0,
+        "priceOnRequest": true,
+        "sku": "JAH-NUMIX-MA-5C",
+        "inStock": false
+      }
+    ],
+    "featured": false,
+    "tags": [
+      "numix",
+      "national-paints",
+      "spray-guns",
+      "ma-5c"
+    ],
+    "example": false,
+    "createdAt": "2026-12-04",
+    "numixCode": "MA-5C",
+    "sourceUrl": "https://www.numix.com/spectrophotometer"
   }
 ]
