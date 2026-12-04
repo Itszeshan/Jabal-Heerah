@@ -88,6 +88,30 @@ export default async function ProductPage({
               <dt className="text-muted">{t("category")}</dt>
               <dd className="mt-1 font-semibold">{categoryName(product.category, loc)}</dd>
             </div>
+            {product.mixRatio ? (
+              <div className="border border-line bg-white p-3 sm:col-span-2">
+                <dt className="text-muted">{t("mixRatio")}</dt>
+                <dd className="mt-1 font-semibold">{product.mixRatio}</dd>
+              </div>
+            ) : null}
+            {product.tdsUrl ? (
+              <div className="border border-line bg-white p-3 sm:col-span-2">
+                <dt className="text-muted">{t("tds")}</dt>
+                <dd className="mt-1">
+                  <a
+                    href={product.tdsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 font-semibold text-brand hover:underline"
+                  >
+                    <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    {t("downloadTds")}
+                  </a>
+                </dd>
+              </div>
+            ) : null}
           </dl>
         </section>
       </div>
